@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 
+TIMEOUT_CI="60s"
+TIMEOUT_TEST="15s"
+
 python3 find-repos.py || exit 1
 docker build . -f Sandbox.Dockerfile -t sqa-sandbox || exit 1
 
@@ -24,7 +27,7 @@ while IFS= read -r repo; do
 
   # Attempt to "execute" the code
   echo -e '\e[36mChecking...' # make docker output different
-  if docker run --rm -v "$(pwd)/$repo:/app:ro" -w /sandbox sqa-sandbox bash -c "cp -r /app/* /sandbox/ && time timeout 60s npm ci && time timeout 15s npm run test"; then
+  if docker run --rm -v "$(pwd)/$repo:/app:ro" -w /sandbox sqa-sandbox bash -c "cp -r /app/* /sandbox/ && time timeout $TIMEOUT_CI npm ci && time timeout $TIMEOUT_TEST npm run test"; then
     echo "$repo" >> RUNNABLE.md
     runnable=$((runnable + 1))
   else
