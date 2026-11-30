@@ -1,0 +1,5 @@
+ts-morph
+fast-check
+esbuild
+typescript
+@types/node
