@@ -1,11 +1,10 @@
 import glob
-import json
 import os
 import sys
 from collections import Counter
 
-DATASET_PATH = os.path.realpath("./dataset")
-OUTPUT_PATH = "candidates.json"
+DATASET_PATH = "./dataset"
+OUTPUT_PATH = "candidates.txt"
 
 def main() -> int:
     if not os.path.exists(DATASET_PATH) or not os.path.isdir(DATASET_PATH):
@@ -25,12 +24,12 @@ def main() -> int:
         if total_files == 0:
             continue
 
-        if (files_by_ext["ts"] + files_by_ext["tsx"]) / total_files >= 0.05:
+        if files_by_ext["ts"] / total_files >= 0.05:
             candidate_repos.append(repo)
     print(f"Found {len(candidate_repos)} repos w/ >= 5% TypeScript")
 
     with open(OUTPUT_PATH, "w") as f:
-        json.dump(candidate_repos, f)
+        _ = f.write("\n".join(candidate_repos))
 
     return 0
 
