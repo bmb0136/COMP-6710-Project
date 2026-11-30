@@ -39,6 +39,11 @@ export async function runGenerator(repoPath: string, outputCsvPath: string) {
 
   testCode += `\nasync function run() {\n`;
   for (const func of functions) {
+    if (func.parameterTypes.length == 0) {
+      console.warn(`Skipping parameterless function ${func.functionName}`);
+      continue;
+    }
+
     testCode += `  try {\n`;
     testCode += `    // Testing ${func.functionName}\n`;
     testCode += `    const property = ${getPropertyExpression(func)};\n`;
@@ -106,7 +111,7 @@ function getPropertyExpression(func: FunctionInfo): string {
     const methodName = isMethod ? parts[1] : func.functionName;
     const generatorArgs = func.parameterTypes.map(t => getGeneratorForType(t)).join(", ");
     const paramNames = func.parameterTypes.map((_, i) => `p${i}`).join(", ");
-    
+
     if (isMethod && className) {
         return `fc.asyncProperty(${generatorArgs}, async (${paramNames}) => { const instance = new ${className}(); await instance.${methodName}(${paramNames}); })`;
     } else {

@@ -54,6 +54,7 @@ export async function scanRepository(repoPath: string): Promise<FunctionInfo[]> 
             console.log(`    Methods in ${cls.getName()}: ${methods.length}`);
             for (const method of methods) {
                 const isMethodExported = (method as any).isExported ? (method as any).isExported() : false;
+                if (isMethodExported) { console.log("FOO"); }
                 console.log(`      Method: ${method.getName()}, isExported: ${isMethodExported}`);
                 functions.push({
                     filePath,
