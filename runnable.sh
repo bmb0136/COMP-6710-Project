@@ -15,13 +15,6 @@ while IFS= read -r repo; do
   count=$((count + 1))
   echo "Checking $repo... ($count/$total; $runnable runnable; $skipped skipped; $failed failed)"
 
-  # Skip repos that would end up downloading vscode (too slow)
-  #if grep "@vscode/test-electron" "$repo/package.json" >/dev/null 2>&1; then
-  #  echo -e "\e[31mSkipped: test require slow vscode download\e[0m"
-  #  skipped=$((skipped + 1))
-  #  continue
-  #fi
-
   # Skip repos w/o a `npm test` script
   if ! python3 check-npm-test.py "$repo"; then
     echo -e "\e[31mSkipped: no 'npm test'\e[0m"
