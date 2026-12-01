@@ -13,7 +13,7 @@ while IFS= read -r repo; do
   echo "Testing $repo..."
   printf '\e[36m'
   docker run --rm -v "$(pwd)/$repo/:/repo:ro" -v "$(pwd)/tmp/:/out" sqa-sandbox bash -c \
-    "cp -r /repo . && cd repo && timeout $TIMEOUT_CI npm ci && cd /test-gen && timeout $TIMEOUT_RUN node dist/cli.js /sandbox/repo /out/output-$i.csv; cat output.csv"
+    "cp -r /repo . && cd repo && timeout $TIMEOUT_CI npm ci && cd /test-gen && timeout $TIMEOUT_RUN node dist/cli.js /sandbox/repo /out/output-$i.csv"
   printf '\e[0m'
 done < ./RUNNABLE.md
 

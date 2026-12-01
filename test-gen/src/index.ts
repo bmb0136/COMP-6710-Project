@@ -46,9 +46,20 @@ export async function runGenerator(repoPath: string, outputCsvPath: string) {
   fs.writeFileSync(path.join(baseTempDir, "package.json"), JSON.stringify({ 
     type: "module", 
     dependencies: { "fast-check": "^4.11.0" },
-    devDependencies: { "typescript": "^5.0.0", "@types/node": "^20.0.0", "esbuild": "^0.20.0" }
+    devDependencies: { "typescript": "^5.0.0", "@types/node": "^20.0.0", "tsx": "^4.7.0" }
   }));
   execSync(`cd ${baseTempDir} && npm install`, { stdio: "ignore" });
+
+  // Handle the vscode hack once in baseTempDir
+  const vscodeDir = path.join(baseTempDir, "node_modules", "vscode");
+  fs.mkdirSync(vscodeDir, { recursive: true });
+  fs.writeFileSync(path.join(vscodeDir, "package.json"), JSON.stringify({ 
+    name: "vscode", 
+    version: "1.0.0", 
+    type: "module", 
+    main: "index.js" 
+  }));
+  fs.writeFileSync(path.join(vscodeDir, "index.js"), "export {};");
 
   const allResults: any[] = [];
 
@@ -59,20 +70,15 @@ export async function runGenerator(repoPath: string, outputCsvPath: string) {
     const groupNodeModules = path.join(groupDir, "node_modules");
     fs.mkdirSync(groupNodeModules, { recursive: true });
 
-    console.log(`Copying dependencies into ${groupNodeModules}...`);
-    // Copy base dependencies
+    console.log(`Linking dependencies into ${groupNodeModules}...`);
+    // Use hard links for speed. Repo dependencies take precedence.
     try {
-      execSync(`cp -a ${path.join(baseTempDir, "node_modules")}/. ${groupNodeModules}/`, { stdio: "ignore" });
-    } catch (e) {
-      // ignore errors if some files already exist or fail
-    }
+      execSync(`cp -al ${repoNodeModules}/. ${groupNodeModules}/`, { stdio: "ignore" });
+    } catch (e) {}
 
-    // Copy repo dependencies
     try {
-      execSync(`cp -a ${repoNodeModules}/. ${groupNodeModules}/`, { stdio: "ignore" });
-    } catch (e) {
-      // ignore errors if some files already exist or fail
-    }
+      execSync(`cp -al ${path.join(baseTempDir, "node_modules")}/. ${groupNodeModules}/`, { stdio: "ignore" });
+    } catch (e) {}
 
     let code = `import * as fc from "fast-check";\n\nasync function run() {\n`;
     for (const f of groupFunctions) {
@@ -82,35 +88,13 @@ export async function runGenerator(repoPath: string, outputCsvPath: string) {
 
     const testFile = path.join(groupDir, "tests.ts");
     fs.writeFileSync(testFile, code);
-    fs.writeFileSync(path.join(groupDir, "package.json"), JSON.stringify({ 
-      type: "module", 
-      dependencies: { "fast-check": "^4.11.0" },
-      devDependencies: { "typescript": "^5.0.0", "@types/node": "^20.0.0", "esbuild": "^0.20.0" }
-    }));
     
     const env = { ...process.env, NODE_PATH: groupNodeModules };
 
-    console.log(`Bundling tests for group ${importPath} with esbuild...`);
+    console.log(`Running tests for group ${importPath} with tsx...`);
     try {
-      const esbuildPath = path.join(groupNodeModules, ".bin", "esbuild");
-      
-      // Create a dummy vscode package to prevent ERR_MODULE_NOT_FOUND at runtime
-      const vscodeDir = path.join(groupNodeModules, "vscode");
-      fs.mkdirSync(vscodeDir, { recursive: true });
-      fs.writeFileSync(path.join(vscodeDir, "package.json"), JSON.stringify({ 
-        name: "vscode", 
-        version: "1.0.0", 
-        type: "module", 
-        main: "index.js" 
-      }));
-      fs.writeFileSync(path.join(vscodeDir, "index.js"), "export {};");
-
-      // We use esbuild to bundle the test file. 
-      // This avoids the need to type-check the entire repository.
-      // We mark 'vscode' as external and use --packages=external to treat all node_modules as external.
-      execSync(`cd ${groupDir} && ${esbuildPath} tests.ts --bundle --platform=node --format=esm --outfile=dist/tests.js --packages=external --external:vscode`, { env });
-
-      const nodeCmd = `cd ${groupDir} && node dist/tests.js`;
+      const tsxPath = path.join(groupNodeModules, ".bin", "tsx");
+      const nodeCmd = `cd ${groupDir} && ${tsxPath} tests.ts`;
       console.log(`Running command: ${nodeCmd}`);
       const output = execSync(nodeCmd, { encoding: "utf8", env });
       
@@ -123,9 +107,7 @@ export async function runGenerator(repoPath: string, outputCsvPath: string) {
               ...res,
               paramsStr
             });
-          } catch (e) {
-            // Skip lines that aren't valid JSON
-          }
+          } catch (e) {}
         }
       }
     } catch (e: any) {
@@ -136,20 +118,18 @@ export async function runGenerator(repoPath: string, outputCsvPath: string) {
   }
 
   const csvHeader = "FilePath,TestCaseName,FunctionName,Status,ExpectedValue,ProvidedValue,ErrorMessage,FailureCategory,InputParamater\n";
-  let csv = csvHeader;
-  for (const res of allResults) {
-    csv += [
-      escapeCsv(res.filePath),
-      escapeCsv(res.testCaseName),
-      escapeCsv(res.functionName),
-      escapeCsv(res.status),
-      escapeCsv(res.expectedValue),
-      escapeCsv(res.providedValue),
-      escapeCsv(res.errorMessage),
-      escapeCsv(res.failureCategory),
-      escapeCsv(res.paramsStr)
-    ].join(",") + "\n";
-  }
-  fs.writeFileSync(outputCsvPath, csv);
+  const csvRows = allResults.map(res => [
+    escapeCsv(res.filePath),
+    escapeCsv(res.testCaseName),
+    escapeCsv(res.functionName),
+    escapeCsv(res.status),
+    escapeCsv(res.expectedValue),
+    escapeCsv(res.providedValue),
+    escapeCsv(res.errorMessage),
+    escapeCsv(res.failureCategory),
+    escapeCsv(res.paramsStr)
+  ].join(",")).join("\n");
+
+  fs.writeFileSync(outputCsvPath, csvHeader + csvRows + (csvRows ? "\n" : ""));
   console.log(`Results written to ${outputCsvPath}`);
 }
