@@ -1,0 +1,2 @@
+- python3 (my env uses python 3.14)
+- docker
