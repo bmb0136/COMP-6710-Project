@@ -15,12 +15,22 @@ export interface FunctionInfo {
 
 export async function scanRepository(repoPath: string): Promise<FunctionInfo[]> {
   const project = new Project();
-  await project.addSourceFilesAtPaths([path.join(repoPath, "**/*.ts")]);
+  
+  // Use glob patterns to exclude node_modules at the file discovery level
+  await project.addSourceFilesAtPaths([
+    path.join(repoPath, "**/*.ts"),
+    `!${path.join(repoPath, "node_modules")}/**/*.ts`
+  ]);
 
   const functions: FunctionInfo[] = [];
   for (const sourceFile of project.getSourceFiles()) {
     const filePath = sourceFile.getFilePath();
-    if (filePath.endsWith(".d.ts")) continue;
+    
+    // Robust check to exclude node_modules and declaration files
+    const pathParts = filePath.split(path.sep);
+    if (pathParts.includes("node_modules") || filePath.endsWith(".d.ts")) {
+      continue;
+    }
 
     const importPath = filePath.replace(/\\/g, "/").replace(/\.ts$/, ".js");
 

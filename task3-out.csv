@@ -1,43 +1,777 @@
 FilePath,TestCaseName,FunctionName,Status,ExpectedValue,ProvidedValue,ErrorMessage,FailureCategory,InputParamater
-/sandbox/repo/node_modules/comment-parser/src/index.ts,parse_test,parse,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/comment-parser/src/index.js' imported from /tmp/test-gen-base-7MLyOs/group-Y36EQx/dist/tests.js,Error,
-/sandbox/repo/node_modules/fecha/src/fecha.ts,assign_test,assign,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/fecha/src/fecha.js' imported from /tmp/test-gen-base-7MLyOs/group-edCe97/dist/tests.js,Error,
-/sandbox/repo/node_modules/fecha/src/fecha.ts,parse_test,parse,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/fecha/src/fecha.js' imported from /tmp/test-gen-base-7MLyOs/group-edCe97/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/ReplaySubject.ts,ReplaySubject.next_test,ReplaySubject.next,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/ReplaySubject.js' imported from /tmp/test-gen-base-7MLyOs/group-mh4D5i/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/observable/merge.ts,merge_test,merge,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/observable/merge.js' imported from /tmp/test-gen-base-7MLyOs/group-Ckawlg/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/observable/of.ts,of_test,of,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/observable/of.js' imported from /tmp/test-gen-base-7MLyOs/group-FnqFXT/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/operators/bufferCount.ts,bufferCount_test,bufferCount,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/operators/bufferCount.js' imported from /tmp/test-gen-base-7MLyOs/group-6i8AvI/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/operators/defaultIfEmpty.ts,defaultIfEmpty_test,defaultIfEmpty,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/operators/defaultIfEmpty.js' imported from /tmp/test-gen-base-7MLyOs/group-h8Gmfg/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/operators/elementAt.ts,elementAt_test,elementAt,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/operators/elementAt.js' imported from /tmp/test-gen-base-7MLyOs/group-5NQu9J/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/operators/endWith.ts,endWith_test,endWith,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/operators/endWith.js' imported from /tmp/test-gen-base-7MLyOs/group-eSGybn/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/operators/mapTo.ts,mapTo_test,mapTo,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/operators/mapTo.js' imported from /tmp/test-gen-base-7MLyOs/group-BPCkdi/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/operators/mergeAll.ts,mergeAll_test,mergeAll,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/operators/mergeAll.js' imported from /tmp/test-gen-base-7MLyOs/group-wSxIJ1/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/operators/pluck.ts,pluck_test,pluck,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/operators/pluck.js' imported from /tmp/test-gen-base-7MLyOs/group-u4vvcq/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/operators/publishBehavior.ts,publishBehavior_test,publishBehavior,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/operators/publishBehavior.js' imported from /tmp/test-gen-base-7MLyOs/group-oMyc1E/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/operators/repeat.ts,repeat_test,repeat,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/operators/repeat.js' imported from /tmp/test-gen-base-7MLyOs/group-yMsmcY/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/operators/retry.ts,retry_test,retry,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/operators/retry.js' imported from /tmp/test-gen-base-7MLyOs/group-bBCy7u/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/operators/share.ts,share_test,share,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/operators/share.js' imported from /tmp/test-gen-base-7MLyOs/group-Vidwfe/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/operators/skip.ts,skip_test,skip,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/operators/skip.js' imported from /tmp/test-gen-base-7MLyOs/group-1xpEx4/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/operators/skipLast.ts,skipLast_test,skipLast,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/operators/skipLast.js' imported from /tmp/test-gen-base-7MLyOs/group-OracSD/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/operators/startWith.ts,startWith_test,startWith,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/operators/startWith.js' imported from /tmp/test-gen-base-7MLyOs/group-S1WMIW/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/operators/take.ts,take_test,take,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/operators/take.js' imported from /tmp/test-gen-base-7MLyOs/group-1084bd/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/operators/takeLast.ts,takeLast_test,takeLast,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/operators/takeLast.js' imported from /tmp/test-gen-base-7MLyOs/group-2zzFcJ/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/operators/windowCount.ts,windowCount_test,windowCount,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/operators/windowCount.js' imported from /tmp/test-gen-base-7MLyOs/group-nYrIA3/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/util/identity.ts,identity_test,identity,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/util/identity.js' imported from /tmp/test-gen-base-7MLyOs/group-luQJEB/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/util/isAsyncIterable.ts,isAsyncIterable_test,isAsyncIterable,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/util/isAsyncIterable.js' imported from /tmp/test-gen-base-7MLyOs/group-jVjAqJ/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/util/isDate.ts,isValidDate_test,isValidDate,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/util/isDate.js' imported from /tmp/test-gen-base-7MLyOs/group-qzAHaU/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/util/isFunction.ts,isFunction_test,isFunction,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/util/isFunction.js' imported from /tmp/test-gen-base-7MLyOs/group-gnXi8J/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/util/isInteropObservable.ts,isInteropObservable_test,isInteropObservable,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/util/isInteropObservable.js' imported from /tmp/test-gen-base-7MLyOs/group-hAgEb4/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/util/isIterable.ts,isIterable_test,isIterable,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/util/isIterable.js' imported from /tmp/test-gen-base-7MLyOs/group-vUukFZ/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/util/isObservable.ts,isObservable_test,isObservable,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/util/isObservable.js' imported from /tmp/test-gen-base-7MLyOs/group-S5F2bR/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/util/isPromise.ts,isPromise_test,isPromise,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/util/isPromise.js' imported from /tmp/test-gen-base-7MLyOs/group-WvpYUr/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/util/isScheduler.ts,isScheduler_test,isScheduler,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/util/isScheduler.js' imported from /tmp/test-gen-base-7MLyOs/group-qTIBbQ/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/util/reportUnhandledError.ts,reportUnhandledError_test,reportUnhandledError,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/util/reportUnhandledError.js' imported from /tmp/test-gen-base-7MLyOs/group-VMA5wO/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/util/throwUnobservableError.ts,createInvalidObservableTypeError_test,createInvalidObservableTypeError,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/util/throwUnobservableError.js' imported from /tmp/test-gen-base-7MLyOs/group-U7fEdk/dist/tests.js,Error,
-/sandbox/repo/node_modules/table/node_modules/ajv/lib/runtime/parseJson.ts,parseJson_test,parseJson,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/table/node_modules/ajv/lib/runtime/parseJson.js' imported from /tmp/test-gen-base-7MLyOs/group-lLbnN2/dist/tests.js,Error,
-/sandbox/repo/node_modules/table/node_modules/ajv/lib/runtime/parseJson.ts,parseJsonNumber_test,parseJsonNumber,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/table/node_modules/ajv/lib/runtime/parseJson.js' imported from /tmp/test-gen-base-7MLyOs/group-lLbnN2/dist/tests.js,Error,
-/sandbox/repo/node_modules/table/node_modules/ajv/lib/runtime/parseJson.ts,parseJsonString_test,parseJsonString,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/table/node_modules/ajv/lib/runtime/parseJson.js' imported from /tmp/test-gen-base-7MLyOs/group-lLbnN2/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/observable/dom/fetch.ts,fromFetch_test,fromFetch,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/observable/dom/fetch.js' imported from /tmp/test-gen-base-7MLyOs/group-ujJEd2/dist/tests.js,Error,
-/sandbox/repo/node_modules/rxjs/src/internal/observable/dom/webSocket.ts,webSocket_test,webSocket,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/rxjs/src/internal/observable/dom/webSocket.js' imported from /tmp/test-gen-base-7MLyOs/group-563Cq1/dist/tests.js,Error,
-/sandbox/repo/node_modules/table/node_modules/ajv/lib/runtime/parseJson.ts,parseJson_test,parseJson,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/table/node_modules/ajv/lib/runtime/parseJson.js' imported from /tmp/test-gen-base-mln2VB/group-eqHw9Y/dist/tests.js,Error,
-/sandbox/repo/node_modules/table/node_modules/ajv/lib/runtime/parseJson.ts,parseJsonNumber_test,parseJsonNumber,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/table/node_modules/ajv/lib/runtime/parseJson.js' imported from /tmp/test-gen-base-mln2VB/group-eqHw9Y/dist/tests.js,Error,
-/sandbox/repo/node_modules/table/node_modules/ajv/lib/runtime/parseJson.ts,parseJsonString_test,parseJsonString,Failed,N/A,N/A,Cannot find module '/sandbox/repo/node_modules/table/node_modules/ajv/lib/runtime/parseJson.js' imported from /tmp/test-gen-base-mln2VB/group-eqHw9Y/dist/tests.js,Error,
+/sandbox/repo/src/log.ts,init_test,init,Failed,N/A,N/A,PRODUCTION is not defined,ReferenceError,
+/sandbox/repo/src/log.ts,log_test,log,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -850714854, path: ""0:0"", endOnFailure: true }
+Counterexample: [[]]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/log.ts,logDebug_test,logDebug,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 1466303735, path: ""0:0"", endOnFailure: true }
+Counterexample: [0]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,0
+/sandbox/repo/src/log.ts,logError_test,logError,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 701473039, path: ""0:0"", endOnFailure: true }
+Counterexample: [undefined,{}]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,null|[object Object]
+/sandbox/repo/src/log.ts,revealLog_test,revealLog,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/commands/cancelWorkflowRun.ts,registerCancelWorkflowRun_test,registerCancelWorkflowRun,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -367578619, path: ""0:0"", endOnFailure: true }
+Counterexample: [{}]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,[object Object]
+/sandbox/repo/src/commands/openWorkflowJobLogs.ts,registerOpenWorkflowJobLogs_test,registerOpenWorkflowJobLogs,Failed,N/A,N/A,Cannot read properties of undefined (reading 'createTextEditorDecorationType'),TypeError,
+/sandbox/repo/src/commands/openWorkflowRun.ts,registerOpenWorkflowRun_test,registerOpenWorkflowRun,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 898743028, path: ""0"", endOnFailure: true }
+Counterexample: [false]
+Shrunk 0 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,false
+/sandbox/repo/src/commands/openWorkflowStepLogs.ts,registerOpenWorkflowStepLogs_test,registerOpenWorkflowStepLogs,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 45353594, path: ""0:0"", endOnFailure: true }
+Counterexample: [0]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,0
+/sandbox/repo/src/commands/rerunWorkflowRun.ts,registerReRunWorkflowRun_test,registerReRunWorkflowRun,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -2053771443, path: ""0:0"", endOnFailure: true }
+Counterexample: [[]]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/git/repository-permissions.ts,getRepositoryPermission_test,getRepositoryPermission,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/git/repository-permissions.ts,hasAdminPermission_test,hasAdminPermission,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/git/repository-permissions.ts,hasWritePermission_test,hasWritePermission,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/logs/foldingProvider.ts,WorkflowStepLogFoldingProvider.provideFoldingRanges_test,WorkflowStepLogFoldingProvider.provideFoldingRanges,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 702277529, path: ""0"", endOnFailure: true }
+Counterexample: [[]]
+Shrunk 0 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/logs/formatProvider.ts,updateDecorations_test,updateDecorations,Failed,N/A,N/A,Cannot read properties of undefined (reading 'createTextEditorDecorationType'),TypeError,
+/sandbox/repo/src/logs/logInfo.ts,cacheLogInfo_test,cacheLogInfo,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/logs/logInfo.ts,getLogInfo_test,getLogInfo,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/logs/model.ts,parseLog_test,parseLog,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/logs/parser.ts,Parser.getStates_test,Parser.getStates,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/logs/parser.ts,Parser.styleKey_test,Parser.styleKey,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -1147714502, path: ""0:0"", endOnFailure: true }
+Counterexample: [[]]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/logs/scheme.ts,buildLogURI_test,buildLogURI,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -465317103, path: ""0:0:0:0:0"", endOnFailure: true }
+Counterexample: ["""","""","""",0]
+Shrunk 4 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|||0
+/sandbox/repo/src/logs/scheme.ts,parseUri_test,parseUri,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -934846912, path: ""0:0"", endOnFailure: true }
+Counterexample: [{}]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,[object Object]
+/sandbox/repo/src/logs/symbolProvider.ts,WorkflowStepLogSymbolProvider.provideDocumentSymbols_test,WorkflowStepLogSymbolProvider.provideDocumentSymbols,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -1898744286, path: ""0:0"", endOnFailure: true }
+Counterexample: [[]]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/secrets/index.ts,encodeSecret_test,encodeSecret,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 593828846, path: ""0:0:0"", endOnFailure: true }
+Counterexample: ["""",""""]
+Shrunk 2 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|
+/sandbox/repo/src/store/workflowRun.ts,WorkflowRun.attempts_test,WorkflowRun.attempts,Failed,N/A,N/A,PRODUCTION is not defined,ReferenceError,
+/sandbox/repo/src/treeViews/icons.ts,initResources_test,initResources,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/treeViews/icons.ts,getAbsoluteIconPath_test,getAbsoluteIconPath,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 1938354597, path: ""0:0"", endOnFailure: true }
+Counterexample: [""""]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/treeViews/icons.ts,getIconForWorkflowRun_test,getIconForWorkflowRun,Failed,N/A,N/A,"Property failed after 7 tests
+{ seed: -2100626284, path: ""6"", endOnFailure: true }
+Counterexample: [null]
+Shrunk 0 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,null
+/sandbox/repo/src/treeViews/icons.ts,getIconForWorkflowStep_test,getIconForWorkflowStep,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/treeViews/icons.ts,getCodIconForWorkflowRun_test,getCodIconForWorkflowRun,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/commands/secrets/addSecret.ts,registerAddSecret_test,registerAddSecret,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -1363423940, path: ""0:0"", endOnFailure: true }
+Counterexample: [""""]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/commands/secrets/addSecret.ts,createOrUpdateRepoSecret_test,createOrUpdateRepoSecret,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 1168081770, path: ""0:0:0:0"", endOnFailure: true }
+Counterexample: [false,"""",""""]
+Shrunk 3 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,false||
+/sandbox/repo/src/commands/secrets/addSecret.ts,createOrUpdateEnvSecret_test,createOrUpdateEnvSecret,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 301688424, path: ""0:0:0:0"", endOnFailure: true }
+Counterexample: ["""","""","""",""""]
+Shrunk 3 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|||
+/sandbox/repo/src/commands/secrets/copySecret.ts,registerCopySecret_test,registerCopySecret,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -743921455, path: ""0:0"", endOnFailure: true }
+Counterexample: [[]]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/commands/secrets/deleteSecret.ts,registerDeleteSecret_test,registerDeleteSecret,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -1671344002, path: ""0:0"", endOnFailure: true }
+Counterexample: [0]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,0
+/sandbox/repo/src/commands/secrets/updateSecret.ts,registerUpdateSecret_test,registerUpdateSecret,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 1864770335, path: ""0:0"", endOnFailure: true }
+Counterexample: [0]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,0
+/sandbox/repo/src/commands/variables/addVariable.ts,registerAddVariable_test,registerAddVariable,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 555421172, path: ""0:0"", endOnFailure: true }
+Counterexample: [[]]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/commands/variables/copyVariable.ts,registerCopyVariable_test,registerCopyVariable,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -771030841, path: ""0:0"", endOnFailure: true }
+Counterexample: [0]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,0
+/sandbox/repo/src/commands/variables/deleteVariable.ts,registerDeleteVariable_test,registerDeleteVariable,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 886262865, path: ""0"", endOnFailure: true }
+Counterexample: [0]
+Shrunk 0 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,0
+/sandbox/repo/src/commands/variables/updateVariable.ts,registerUpdateVariable_test,registerUpdateVariable,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 569066076, path: ""0:0"", endOnFailure: true }
+Counterexample: [[]]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/treeViews/settings/environmentNode.ts,EnvironmentNode.getNodes_test,EnvironmentNode.getNodes,Failed,N/A,N/A,Class extends value undefined is not a constructor or null,TypeError,
+/sandbox/repo/src/treeViews/settings/settingsRepoNode.ts,getSettingNodes_test,getSettingNodes,Failed,N/A,N/A,Class extends value undefined is not a constructor or null,TypeError,
+/sandbox/repo/src/treeViews/settings/settingsRepoNode.ts,SettingsRepoNode.getSettings_test,SettingsRepoNode.getSettings,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/treeViews/shared/attemptNode.ts,AttemptNode.getTooltip_test,AttemptNode.getTooltip,Failed,N/A,N/A,Class extends value undefined is not a constructor or null,TypeError,
+/sandbox/repo/src/treeViews/shared/runTooltipHelper.ts,getStatusString_test,getStatusString,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -258406653, path: ""0:0:0"", endOnFailure: true }
+Counterexample: [[],false]
+Shrunk 2 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|false
+/sandbox/repo/src/treeViews/shared/runTooltipHelper.ts,getEventString_test,getEventString,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -553243388, path: ""0:0"", endOnFailure: true }
+Counterexample: [{}]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,[object Object]
+/sandbox/repo/src/treeViews/shared/workflowJobNode.ts,WorkflowJobNode.hasSteps_test,WorkflowJobNode.hasSteps,Failed,N/A,N/A,Class extends value undefined is not a constructor or null,TypeError,
+/sandbox/repo/src/treeViews/shared/workflowJobNode.ts,WorkflowJobNode.getSteps_test,WorkflowJobNode.getSteps,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/treeViews/shared/workflowRunNode.ts,WorkflowRunNode.updateRun_test,WorkflowRunNode.updateRun,Failed,N/A,N/A,Class extends value undefined is not a constructor or null,TypeError,
+/sandbox/repo/src/treeViews/shared/workflowRunNode.ts,WorkflowRunNode.getTooltip_test,WorkflowRunNode.getTooltip,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/errors.ts,attributePathNotExist_test,attributePathNotExist,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/errors.ts,attributePathRelative_test,attributePathRelative,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/errors.ts,withInfoLink_test,withInfoLink,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/errors.ts,setValueNotSupported_test,setValueNotSupported,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/errors.ts,errorFromEvaluate_test,errorFromEvaluate,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/errors.ts,sourceRequestIllegalHandle_test,sourceRequestIllegalHandle,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/errors.ts,sourceRequestCouldNotRetrieveContent_test,sourceRequestCouldNotRetrieveContent,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/errors.ts,pathFormat_test,pathFormat,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/errors.ts,runtimeConnectionTimeout_test,runtimeConnectionTimeout,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/errors.ts,stackFrameNotValid_test,stackFrameNotValid,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/errors.ts,noCallStackAvailable_test,noCallStackAvailable,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/errors.ts,invalidThread_test,invalidThread,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/errors.ts,exceptionInfoRequestError_test,exceptionInfoRequestError,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/errors.ts,noStoredException_test,noStoredException,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/errors.ts,failedToReadPortFromUserDataDir_test,failedToReadPortFromUserDataDir,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/errors.ts,activePortFileContentsInvalid_test,activePortFileContentsInvalid,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/executionTimingsReporter.ts,StepProgressEventsEmitter.emitStepStarted_test,StepProgressEventsEmitter.emitStepStarted,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/executionTimingsReporter.ts,StepProgressEventsEmitter.emitMilestoneReached_test,StepProgressEventsEmitter.emitMilestoneReached,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/executionTimingsReporter.ts,StepProgressEventsEmitter.emitStepCompleted_test,StepProgressEventsEmitter.emitStepCompleted,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/executionTimingsReporter.ts,StepProgressEventsEmitter.emitRequestCompleted_test,StepProgressEventsEmitter.emitRequestCompleted,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/executionTimingsReporter.ts,StepProgressEventsEmitter.on_test,StepProgressEventsEmitter.on,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 621079971, path: ""0:0"", endOnFailure: true }
+Counterexample: ["""",false]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|false
+/sandbox/repo/src/executionTimingsReporter.ts,StepProgressEventsEmitter.removeListener_test,StepProgressEventsEmitter.removeListener,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -680594336, path: ""0:0:0"", endOnFailure: true }
+Counterexample: ["""",[]]
+Shrunk 2 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|
+/sandbox/repo/src/executionTimingsReporter.ts,ExecutionTimingsReporter.generateReport_test,ExecutionTimingsReporter.generateReport,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/executionTimingsReporter.ts,ExecutionTimingsReporter.recordRequestCompleted_test,ExecutionTimingsReporter.recordRequestCompleted,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/executionTimingsReporter.ts,ExecutionTimingsReporter.subscribeTo_test,ExecutionTimingsReporter.subscribeTo,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 1305570225, path: ""0:0"", endOnFailure: true }
+Counterexample: [{}]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,[object Object]
+/sandbox/repo/src/nullLogger.ts,NullLogger.log_test,NullLogger.log,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/nullLogger.ts,NullLogger.verbose_test,NullLogger.verbose,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/nullLogger.ts,NullLogger.warn_test,NullLogger.warn,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/nullLogger.ts,NullLogger.error_test,NullLogger.error,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/remoteMapper.ts,mapRemoteClientToInternalPath_test,mapRemoteClientToInternalPath,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/remoteMapper.ts,mapInternalSourceToRemoteClient_test,mapInternalSourceToRemoteClient,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/remoteMapper.ts,isInternalRemotePath_test,isInternalRemotePath,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/test/testUtils.ts,setupUnhandledRejectionListener_test,setupUnhandledRejectionListener,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/test/testUtils.ts,removeUnhandledRejectionListener_test,removeUnhandledRejectionListener,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/test/testUtils.ts,getStackTraceResponseBody_test,getStackTraceResponseBody,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 869390923, path: ""0:0:0:0:0"", endOnFailure: true }
+Counterexample: ["""",{},[],false]
+Shrunk 4 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|[object Object]||false
+/sandbox/repo/test/testUtils.ts,registerWin32Mocks_test,registerWin32Mocks,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/test/testUtils.ts,registerOSXMocks_test,registerOSXMocks,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/test/testUtils.ts,registerLocMocks_test,registerLocMocks,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/test/testUtils.ts,pathResolve_test,pathResolve,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 80744976, path: ""0:0"", endOnFailure: true }
+Counterexample: [[]]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/test/testUtils.ts,registerMockReadFile_test,registerMockReadFile,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -118836350, path: ""0:0"", endOnFailure: true }
+Counterexample: [""""]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/test/testUtils.ts,registerMockGetURL_test,registerMockGetURL,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 986770799, path: ""0:0:0:0:0"", endOnFailure: true }
+Counterexample: ["""","""","""",{},false]
+Shrunk 4 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|||[object Object]|false
+/sandbox/repo/test/testUtils.ts,registerMockGetURLFail_test,registerMockGetURLFail,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 684625206, path: ""0:0:0:0:0"", endOnFailure: true }
+Counterexample: ["""","""","""",{}]
+Shrunk 4 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|||[object Object]
+/sandbox/repo/test/testUtils.ts,assertPromiseRejected_test,assertPromiseRejected,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 189027026, path: ""0:0"", endOnFailure: true }
+Counterexample: [[]]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/test/testUtils.ts,assertFail_test,assertFail,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 1765865589, path: ""0:0"", endOnFailure: true }
+Counterexample: [""""]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.reset_test,Breakpoints.reset,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.setBreakpoints_test,Breakpoints.setBreakpoints,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -354228907, path: ""0:0:0:0:0"", endOnFailure: true }
+Counterexample: [{},[],0,0]
+Shrunk 4 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,[object Object]||0|0
+/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.getBreakpointsLocations_test,Breakpoints.getBreakpointsLocations,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -2008555172, path: ""0:0:0:0"", endOnFailure: true }
+Counterexample: ["""",[],0]
+Shrunk 3 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,||0
+/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.onBreakpointResolved_test,Breakpoints.onBreakpointResolved,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 1637565261, path: ""0:0"", endOnFailure: true }
+Counterexample: [[],null]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|null
+/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.handleScriptParsed_test,Breakpoints.handleScriptParsed,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.resolvePendingBPs_test,Breakpoints.resolvePendingBPs,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.resolvePendingBreakpoint_test,Breakpoints.resolvePendingBreakpoint,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -676599018, path: ""0:0:0"", endOnFailure: true }
+Counterexample: [{},0]
+Shrunk 2 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,[object Object]|0
+/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.handleHitCountBreakpoints_test,Breakpoints.handleHitCountBreakpoints,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -655870808, path: ""0:0"", endOnFailure: true }
+Counterexample: [{},{}]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,[object Object]|[object Object]
+/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.setTargetFilter_test,ChromeConnection.setTargetFilter,Failed,N/A,N/A,Class extends value [object Module] is not a constructor or null,TypeError,
+/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.attach_test,ChromeConnection.attach,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 249517877, path: ""0:0:0:0:0:0"", endOnFailure: true }
+Counterexample: ["""",0,"""",0,0]
+Shrunk 5 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|0||0|0
+/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.attachToWebsocketUrl_test,ChromeConnection.attachToWebsocketUrl,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -1388424946, path: ""0:0:0"", endOnFailure: true }
+Counterexample: ["""",0]
+Shrunk 2 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|0
+/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.getAllTargets_test,ChromeConnection.getAllTargets,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 1001744834, path: ""0:0:0:0"", endOnFailure: true }
+Counterexample: ["""",0,{},""""]
+Shrunk 3 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|0|[object Object]|
+/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.run_test,ChromeConnection.run,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.close_test,ChromeConnection.close,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.onClose_test,ChromeConnection.onClose,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 556476317, path: ""0:0"", endOnFailure: true }
+Counterexample: [""""]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/chrome/chromeTargetDiscoveryStrategy.ts,removeTitleProperty_test,removeTitleProperty,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/chromeTargetDiscoveryStrategy.ts,Version.unknownVersion_test,Version.unknownVersion,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/chrome/chromeTargetDiscoveryStrategy.ts,Version.isAtLeastVersion_test,Version.isAtLeastVersion,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/chromeUtils.ts,applyPathMappingsToTargetUrlPath_test,applyPathMappingsToTargetUrlPath,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/chromeUtils.ts,applyPathMappingsToTargetUrl_test,applyPathMappingsToTargetUrl,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/chromeUtils.ts,targetUrlToClientPath_test,targetUrlToClientPath,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/chromeUtils.ts,remoteObjectToValue_test,remoteObjectToValue,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/chromeUtils.ts,getMatchingTargets_test,getMatchingTargets,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -1255255429, path: ""0:0"", endOnFailure: true }
+Counterexample: [{},""""]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,[object Object]|
+/sandbox/repo/src/chrome/chromeUtils.ts,compareVariableNames_test,compareVariableNames,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/chromeUtils.ts,remoteObjectToCallArgument_test,remoteObjectToCallArgument,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/chromeUtils.ts,descriptionFromExceptionDetails_test,descriptionFromExceptionDetails,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/chromeUtils.ts,errorMessageFromExceptionDetails_test,errorMessageFromExceptionDetails,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/chromeUtils.ts,getEvaluateName_test,getEvaluateName,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/chromeUtils.ts,selectBreakpointLocation_test,selectBreakpointLocation,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/chromeUtils.ts,isEvalScript_test,isEvalScript,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/chromeUtils.ts,getUrlRegexForBreakOnLoad_test,getUrlRegexForBreakOnLoad,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/chromeUtils.ts,isPortInUse_test,isPortInUse,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 1554355540, path: ""0:0:0:1:0:0:0:0"", endOnFailure: true }
+Counterexample: [0,"""",-1]
+Shrunk 7 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,0||0
+/sandbox/repo/src/chrome/chromeUtils.ts,getLaunchedPort_test,getLaunchedPort,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -472682034, path: ""0:0"", endOnFailure: true }
+Counterexample: [""""]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/chrome/consoleHelper.ts,formatExceptionDetails_test,formatExceptionDetails,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/consoleHelper.ts,formatConsoleArguments_test,formatConsoleArguments,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/internalSourceBreakpoint.ts,stackTraceWithoutLogpointFrame_test,stackTraceWithoutLogpointFrame,Failed,N/A,N/A,"Property failed after 2 tests
+{ seed: 1954819573, path: ""1:1:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0"", endOnFailure: true }
+Counterexample: [-1]
+Shrunk 53 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,0
+/sandbox/repo/src/chrome/scriptSkipping.ts,ScriptSkipper.init_test,ScriptSkipper.init,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -1000953817, path: ""0:0:0"", endOnFailure: true }
+Counterexample: [{},[]]
+Shrunk 2 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,[object Object]|
+/sandbox/repo/src/chrome/scriptSkipping.ts,ScriptSkipper.toggleSkipFileStatus_test,ScriptSkipper.toggleSkipFileStatus,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -400690832, path: ""0:0:0:0"", endOnFailure: true }
+Counterexample: [0,false,0]
+Shrunk 3 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,0|false|0
+/sandbox/repo/src/chrome/scriptSkipping.ts,ScriptSkipper.resolveSkipFiles_test,ScriptSkipper.resolveSkipFiles,Failed,N/A,N/A,"Property failed after 3 tests
+{ seed: -1092420959, path: ""2:0:1:1"", endOnFailure: true }
+Counterexample: [undefined,"""",[""""],false]
+Shrunk 3 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,null|||false
+/sandbox/repo/src/chrome/scriptSkipping.ts,ScriptSkipper.shouldSkipSource_test,ScriptSkipper.shouldSkipSource,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/smartStep.ts,SmartStepper.shouldSmartStep_test,SmartStepper.shouldSmartStep,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/stackFrames.ts,StackFrames.reset_test,StackFrames.reset,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/chrome/stackFrames.ts,StackFrames.getFrame_test,StackFrames.getFrame,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/stackFrames.ts,StackFrames.getStackTrace_test,StackFrames.getStackTrace,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -1397834960, path: ""0:0"", endOnFailure: true }
+Counterexample: [""""]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/chrome/stackFrames.ts,StackFrames.getScopes_test,StackFrames.getScopes,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -747523148, path: ""0:0"", endOnFailure: true }
+Counterexample: [[]]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/chrome/stackFrames.ts,StackFrames.mapCallFrame_test,StackFrames.mapCallFrame,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -1411724887, path: ""0:0:0:0:0"", endOnFailure: true }
+Counterexample: [[],[],{},""""]
+Shrunk 4 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,||[object Object]|
+/sandbox/repo/src/chrome/stackFrames.ts,StackFrames.mapFormattedException_test,StackFrames.mapFormattedException,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/stackFrames.ts,StackFrames.callFrameToStackFrame_test,StackFrames.callFrameToStackFrame,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -1450138635, path: ""0:0:0:0"", endOnFailure: true }
+Counterexample: [[],"""",""""]
+Shrunk 3 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,||
+/sandbox/repo/src/chrome/stackFrames.ts,StackFrames.lookupFrameIndex_test,StackFrames.lookupFrameIndex,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/variables.ts,isIndexedPropName_test,isIndexedPropName,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/variables.ts,getRemoteObjectPreview_test,getRemoteObjectPreview,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/variables.ts,getRemoteObjectPreview_object_test,getRemoteObjectPreview_object,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/variables.ts,getRemoteObjectPreview_primitive_test,getRemoteObjectPreview_primitive,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/variables.ts,getRemoteObjectPreview_function_test,getRemoteObjectPreview_function,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 703289681, path: ""0:0:0"", endOnFailure: true }
+Counterexample: ["""",""""]
+Shrunk 2 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|
+/sandbox/repo/src/chrome/variables.ts,getCollectionNumPropsByPreview_test,getCollectionNumPropsByPreview,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -1415206176, path: ""0:0"", endOnFailure: true }
+Counterexample: [[]]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/chrome/variables.ts,getArrayNumPropsByPreview_test,getArrayNumPropsByPreview,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -1103258197, path: ""0:0"", endOnFailure: true }
+Counterexample: [[]]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/chrome/variables.ts,createPrimitiveVariableWithValue_test,createPrimitiveVariableWithValue,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/variables.ts,createPropertyContainer_test,createPropertyContainer,Failed,N/A,N/A,"Property failed after 4 tests
+{ seed: -510428601, path: ""3:0"", endOnFailure: true }
+Counterexample: [null,""""]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,null|
+/sandbox/repo/src/chrome/variables.ts,createPrimitiveVariable_test,createPrimitiveVariable,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/variables.ts,createFunctionVariable_test,createFunctionVariable,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 1023296025, path: ""0:0:0:0:0"", endOnFailure: true }
+Counterexample: ["""",0,[],false,""""]
+Shrunk 4 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|0||false|
+/sandbox/repo/src/chrome/variables.ts,BaseVariableContainer.expand_test,BaseVariableContainer.expand,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 556483999, path: ""0:0:0:0:0"", endOnFailure: true }
+Counterexample: [[],"""",0,0]
+Shrunk 4 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,||0|0
+/sandbox/repo/src/chrome/variables.ts,BaseVariableContainer.setValue_test,BaseVariableContainer.setValue,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -1299236727, path: ""0:0:0:0"", endOnFailure: true }
+Counterexample: [{},"""",""""]
+Shrunk 3 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,[object Object]||
+/sandbox/repo/src/chrome/variables.ts,PropertyContainer.setValue_test,PropertyContainer.setValue,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 897875611, path: ""0:0:0:0"", endOnFailure: true }
+Counterexample: [[],"""",""""]
+Shrunk 3 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,||
+/sandbox/repo/src/chrome/variables.ts,LoggedObjects.expand_test,LoggedObjects.expand,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -1454012536, path: ""0:0:0:0:0"", endOnFailure: true }
+Counterexample: [[],"""",0,0]
+Shrunk 4 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,||0|0
+/sandbox/repo/src/chrome/variables.ts,ScopeContainer.expand_test,ScopeContainer.expand,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -1225979008, path: ""0:0:0:0:0"", endOnFailure: true }
+Counterexample: [{},"""",0,0]
+Shrunk 4 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,[object Object]||0|0
+/sandbox/repo/src/chrome/variables.ts,ScopeContainer.setValue_test,ScopeContainer.setValue,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -1728154918, path: ""0:0:0"", endOnFailure: true }
+Counterexample: [{},"""",""""]
+Shrunk 2 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,[object Object]||
+/sandbox/repo/src/chrome/variables.ts,ExceptionContainer.create_test,ExceptionContainer.create,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -368517027, path: ""0:0"", endOnFailure: true }
+Counterexample: [{}]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,[object Object]
+/sandbox/repo/src/chrome/variables.ts,ExceptionValueContainer.expand_test,ExceptionValueContainer.expand,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 2014161344, path: ""0:0:0:0:0"", endOnFailure: true }
+Counterexample: [[],"""",0,0]
+Shrunk 4 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,||0|0
+/sandbox/repo/src/chrome/variables.ts,VariableHandles.onPaused_test,VariableHandles.onPaused,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/chrome/variables.ts,VariableHandles.create_test,VariableHandles.create,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/variables.ts,VariableHandles.get_test,VariableHandles.get,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.getVariables_test,VariablesManager.getVariables,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 1257874911, path: ""0"", endOnFailure: true }
+Counterexample: [false]
+Shrunk 0 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,false
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.getVariablesForObjectId_test,VariablesManager.getVariablesForObjectId,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -1373196597, path: ""0:0:0:0:0:0"", endOnFailure: true }
+Counterexample: ["""","""","""",0,0]
+Shrunk 5 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|||0|0
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.onPaused_test,VariablesManager.onPaused,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.createHandle_test,VariablesManager.createHandle,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.setPropertyValue_test,VariablesManager.setPropertyValue,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -824096649, path: ""0:0"", endOnFailure: true }
+Counterexample: ["""","""",""""]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,||
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.setVariable_test,VariablesManager.setVariable,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -2032922074, path: ""0:0"", endOnFailure: true }
+Counterexample: [false]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,false
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.setVariableValue_test,VariablesManager.setVariableValue,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 1345928529, path: ""0:0:0:0:0"", endOnFailure: true }
+Counterexample: ["""",0,"""",""""]
+Shrunk 4 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|0||
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.createObjectVariable_test,VariablesManager.createObjectVariable,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 377701601, path: ""0:0:0:0"", endOnFailure: true }
+Counterexample: ["""",false,"""",{}]
+Shrunk 3 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|false||[object Object]
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.propertyDescriptorToVariable_test,VariablesManager.propertyDescriptorToVariable,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.remoteObjectToVariable_test,VariablesManager.remoteObjectToVariable,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/sourceMaps/sourceMap.ts,SourceMap.generatedPath_test,SourceMap.generatedPath,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/sourceMaps/sourceMap.ts,SourceMap.doesOriginateFrom_test,SourceMap.doesOriginateFrom,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -525079568, path: ""0:0"", endOnFailure: true }
+Counterexample: [""""]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/sourceMaps/sourceMap.ts,SourceMap.authoredPositionFor_test,SourceMap.authoredPositionFor,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 1674365105, path: ""0:0:0"", endOnFailure: true }
+Counterexample: [0,0]
+Shrunk 2 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,0|0
+/sandbox/repo/src/sourceMaps/sourceMap.ts,SourceMap.generatedPositionFor_test,SourceMap.generatedPositionFor,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -1307538857, path: ""0:0:0:0"", endOnFailure: true }
+Counterexample: ["""",0,0]
+Shrunk 3 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|0|0
+/sandbox/repo/src/sourceMaps/sourceMap.ts,SourceMap.sourceContentFor_test,SourceMap.sourceContentFor,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -1387940660, path: ""0:0"", endOnFailure: true }
+Counterexample: [""""]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/sourceMaps/sourceMapFactory.ts,SourceMapFactory.getMapForGeneratedPath_test,SourceMapFactory.getMapForGeneratedPath,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.getGeneratedPathFromAuthoredPath_test,SourceMaps.getGeneratedPathFromAuthoredPath,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.mapToGenerated_test,SourceMaps.mapToGenerated,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.mapToAuthored_test,SourceMaps.mapToAuthored,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.allMappedSources_test,SourceMaps.allMappedSources,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.allSourcePathDetails_test,SourceMaps.allSourcePathDetails,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.sourceContentFor_test,SourceMaps.sourceContentFor,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.processNewSourceMap_test,SourceMaps.processNewSourceMap,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,resolveRelativeToFile_test,resolveRelativeToFile,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,getComputedSourceRoot_test,getComputedSourceRoot,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,getAspNetFallbackCount_test,getAspNetFallbackCount,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,applySourceMapPathOverrides_test,applySourceMapPathOverrides,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 643792044, path: ""0:0"", endOnFailure: true }
+Counterexample: ["""",undefined,false]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|null|false
+/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,resolveMapPath_test,resolveMapPath,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,getFullSourceEntry_test,getFullSourceEntry,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.launch_test,BasePathTransformer.launch,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.attach_test,BasePathTransformer.attach,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.setBreakpoints_test,BasePathTransformer.setBreakpoints,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.clearTargetContext_test,BasePathTransformer.clearTargetContext,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.scriptParsed_test,BasePathTransformer.scriptParsed,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.breakpointResolved_test,BasePathTransformer.breakpointResolved,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.stackTraceResponse_test,BasePathTransformer.stackTraceResponse,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.fixSource_test,BasePathTransformer.fixSource,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.getTargetPathFromClientPath_test,BasePathTransformer.getTargetPathFromClientPath,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.getClientPathFromTargetPath_test,BasePathTransformer.getClientPathFromTargetPath,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.launch_test,BaseSourceMapTransformer.launch,Failed,N/A,N/A,"Property failed after 4 tests
+{ seed: -1164057204, path: ""3"", endOnFailure: true }
+Counterexample: [undefined]
+Shrunk 0 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,null
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.attach_test,BaseSourceMapTransformer.attach,Failed,N/A,N/A,"Property failed after 6 tests
+{ seed: 226942819, path: ""5"", endOnFailure: true }
+Counterexample: [undefined]
+Shrunk 0 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,null
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.clearTargetContext_test,BaseSourceMapTransformer.clearTargetContext,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.setBreakpoints_test,BaseSourceMapTransformer.setBreakpoints,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.setBreakpointsResponse_test,BaseSourceMapTransformer.setBreakpointsResponse,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.stackTraceResponse_test,BaseSourceMapTransformer.stackTraceResponse,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.fixSourceLocation_test,BaseSourceMapTransformer.fixSourceLocation,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.scriptParsed_test,BaseSourceMapTransformer.scriptParsed,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.breakpointResolved_test,BaseSourceMapTransformer.breakpointResolved,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.scopesResponse_test,BaseSourceMapTransformer.scopesResponse,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.mapToGenerated_test,BaseSourceMapTransformer.mapToGenerated,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.mapToAuthored_test,BaseSourceMapTransformer.mapToAuthored,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.getGeneratedPathFromAuthoredPath_test,BaseSourceMapTransformer.getGeneratedPathFromAuthoredPath,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.allSources_test,BaseSourceMapTransformer.allSources,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.allSourcePathDetails_test,BaseSourceMapTransformer.allSourcePathDetails,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.setBreakpoints_test,LineColTransformer.setBreakpoints,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 1374625394, path: ""0:0"", endOnFailure: true }
+Counterexample: [""""]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.setBreakpointsResponse_test,LineColTransformer.setBreakpointsResponse,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 576253386, path: ""0:0"", endOnFailure: true }
+Counterexample: [[]]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.stackTraceResponse_test,LineColTransformer.stackTraceResponse,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 1171603058, path: ""0:0"", endOnFailure: true }
+Counterexample: [0]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,0
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.breakpointResolved_test,LineColTransformer.breakpointResolved,Failed,N/A,N/A,"Property failed after 5 tests
+{ seed: 1589420652, path: ""4:0"", endOnFailure: true }
+Counterexample: [0]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,0
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.scopeResponse_test,LineColTransformer.scopeResponse,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 182550588, path: ""0"", endOnFailure: true }
+Counterexample: [[]]
+Shrunk 0 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.mappedExceptionStack_test,LineColTransformer.mappedExceptionStack,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.convertClientLocationToDebugger_test,LineColTransformer.convertClientLocationToDebugger,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.convertDebuggerLocationToClient_test,LineColTransformer.convertDebuggerLocationToClient,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.convertClientLineToDebugger_test,LineColTransformer.convertClientLineToDebugger,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -2119970954, path: ""0:0"", endOnFailure: true }
+Counterexample: [0]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,0
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.convertDebuggerLineToClient_test,LineColTransformer.convertDebuggerLineToClient,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 1132036955, path: ""0:0"", endOnFailure: true }
+Counterexample: [0]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,0
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.convertClientColumnToDebugger_test,LineColTransformer.convertClientColumnToDebugger,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -1300697348, path: ""0:0"", endOnFailure: true }
+Counterexample: [0]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,0
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.convertDebuggerColumnToClient_test,LineColTransformer.convertDebuggerColumnToClient,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 122448369, path: ""0:0"", endOnFailure: true }
+Counterexample: [0]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,0
+/sandbox/repo/src/transformers/remotePathTransformer.ts,RemotePathTransformer.launch_test,RemotePathTransformer.launch,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/remotePathTransformer.ts,RemotePathTransformer.attach_test,RemotePathTransformer.attach,Failed,N/A,N/A,"Property failed after 2 tests
+{ seed: -586405353, path: ""1"", endOnFailure: true }
+Counterexample: [undefined]
+Shrunk 0 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,null
+/sandbox/repo/src/transformers/remotePathTransformer.ts,RemotePathTransformer.scriptParsed_test,RemotePathTransformer.scriptParsed,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/remotePathTransformer.ts,RemotePathTransformer.stackTraceResponse_test,RemotePathTransformer.stackTraceResponse,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -2065308114, path: ""0:0"", endOnFailure: true }
+Counterexample: [0]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,0
+/sandbox/repo/src/transformers/remotePathTransformer.ts,RemotePathTransformer.fixSource_test,RemotePathTransformer.fixSource,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/remotePathTransformer.ts,RemotePathTransformer.getClientPathFromTargetPath_test,RemotePathTransformer.getClientPathFromTargetPath,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/remotePathTransformer.ts,RemotePathTransformer.getTargetPathFromClientPath_test,RemotePathTransformer.getTargetPathFromClientPath,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.launch_test,UrlPathTransformer.launch,Failed,N/A,N/A,"Property failed after 9 tests
+{ seed: 2075000808, path: ""8"", endOnFailure: true }
+Counterexample: [undefined]
+Shrunk 0 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,null
+/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.attach_test,UrlPathTransformer.attach,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.setBreakpoints_test,UrlPathTransformer.setBreakpoints,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.clearTargetContext_test,UrlPathTransformer.clearTargetContext,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.scriptParsed_test,UrlPathTransformer.scriptParsed,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.stackTraceResponse_test,UrlPathTransformer.stackTraceResponse,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -833589060, path: ""0:0"", endOnFailure: true }
+Counterexample: [0]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,0
+/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.fixSource_test,UrlPathTransformer.fixSource,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.getTargetPathFromClientPath_test,UrlPathTransformer.getTargetPathFromClientPath,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.getClientPathFromTargetPath_test,UrlPathTransformer.getClientPathFromTargetPath,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/test/mocks/debugProtocolMocks.ts,getMockChromeConnectionApi_test,getMockChromeConnectionApi,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/test/mocks/transformerMocks.ts,getMockLineNumberTransformer_test,getMockLineNumberTransformer,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/test/mocks/transformerMocks.ts,getMockSourceMapTransformer_test,getMockSourceMapTransformer,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/test/mocks/transformerMocks.ts,getMockPathTransformer_test,getMockPathTransformer,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,
+/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPMultiplexor.addChannel_test,CRDPMultiplexor.addChannel,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -130391638, path: ""0:0"", endOnFailure: true }
+Counterexample: [""""]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPMultiplexor.send_test,CRDPMultiplexor.send,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 1890606808, path: ""0:0"", endOnFailure: true }
+Counterexample: [false,""""]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,false|
+/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPMultiplexor.addListenerOfNonMultiplexedEvent_test,CRDPMultiplexor.addListenerOfNonMultiplexedEvent,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: -682599994, path: ""0:0:0"", endOnFailure: true }
+Counterexample: ["""",{}]
+Shrunk 2 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|[object Object]
+/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPMultiplexor.removeListenerOfNonMultiplexedEvent_test,CRDPMultiplexor.removeListenerOfNonMultiplexedEvent,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 750539881, path: ""0:0:0"", endOnFailure: true }
+Counterexample: ["""",0]
+Shrunk 2 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|0
+/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPChannel.callMessageCallbacks_test,CRDPChannel.callMessageCallbacks,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPChannel.callDomainMessageCallbacks_test,CRDPChannel.callDomainMessageCallbacks,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPChannel.send_test,CRDPChannel.send,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 51634384, path: ""0:0"", endOnFailure: true }
+Counterexample: [""""]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,
+/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPChannel.on_test,CRDPChannel.on,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 1164264442, path: ""0:0"", endOnFailure: true }
+Counterexample: ["""",""""]
+Shrunk 1 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|
+/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPChannel.removeListener_test,CRDPChannel.removeListener,Failed,N/A,N/A,"Property failed after 1 tests
+{ seed: 567513011, path: ""0:0:0"", endOnFailure: true }
+Counterexample: ["""",0]
+Shrunk 2 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run",Error,|0
+/sandbox/repo/src/chrome/crdpMultiplexing/webSocketToLikeSocketProxy.ts,WebSocketToLikeSocketProxy.start_test,WebSocketToLikeSocketProxy.start,Failed,N/A,N/A,asyncProperty expects at least two parameters,Error,

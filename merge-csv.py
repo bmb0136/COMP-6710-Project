@@ -1,5 +1,6 @@
-import sys
 import csv
+import glob
+import sys
 from typing import Any
 
 def main(files: list[str]) -> int:
@@ -8,9 +9,19 @@ def main(files: list[str]) -> int:
         print("Output is written to stdout")
         return 1
 
+    expanded_paths = [
+        x
+        for pattern in files
+        for x in (
+            glob.glob(pattern)
+            if "*" in pattern else
+            [pattern]
+        )
+    ]
+
     rows: list[dict[str | Any, str | Any]] = []  # pyright: ignore[reportExplicitAny]
     fieldnames: list[str] = []
-    for path in files:
+    for path in expanded_paths:
         with open(path) as f:
             reader = csv.DictReader(f)
             for k in (reader.fieldnames or []):
