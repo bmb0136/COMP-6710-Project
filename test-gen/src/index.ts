@@ -1,5 +1,5 @@
 import { scanRepository, type FunctionInfo } from "./scanner.js";
-import { generateTestCode } from "./generator.js";
+import { generateTestCode, type TestMode } from "./generator.js";
 import * as path from "path";
 import * as fs from "fs";
 import { execSync } from "child_process";
@@ -13,7 +13,23 @@ function escapeCsv(val: any): string {
   return s;
 }
 
-export async function runGenerator(repoPath: string, outputCsvPath: string, mode: "task3" | "task4" = "task3") {
+function extractLineNumber(stack: string, targetFilePath: string): string {
+  if (!stack) return "NA";
+  const lines = stack.split('\n');
+  for (const line of lines) {
+    // Look for a line that mentions the target file and has a line number
+    // Format: at FunctionName (/path/to/file.ts:123:45)
+    if (line.includes(targetFilePath)) {
+      const match = line.match(/:(\d+):/);
+      if (match) {
+        return match[1];
+      }
+    }
+  }
+  return "NA";
+}
+
+export async function runGenerator(repoPath: string, outputCsvPath: string, mode: TestMode = "task3") {
   const functions = await scanRepository(repoPath);
   console.log(`Found ${functions.length} functions in ${repoPath} (mode: ${mode})`);
   if (functions.length === 0) return;
@@ -117,19 +133,49 @@ export async function runGenerator(repoPath: string, outputCsvPath: string, mode
     }
   }
 
-  const csvHeader = "FilePath,TestCaseName,FunctionName,Status,ExpectedValue,ProvidedValue,ErrorMessage,FailureCategory,InputParamater\n";
-  const csvRows = allResults.map(res => [
-    escapeCsv(res.filePath),
-    escapeCsv(res.testCaseName),
-    escapeCsv(res.functionName),
-    escapeCsv(res.status),
-    escapeCsv(res.expectedValue),
-    escapeCsv(res.providedValue),
-    escapeCsv(res.errorMessage),
-    escapeCsv(res.failureCategory),
-    escapeCsv(res.paramsStr)
-  ].join(",")).join("\n");
+  if (mode === "task4") {
+    const fileSummary: Record<string, { found: boolean, location: string, consequence: string }> = {};
+    
+    // Initialize all tested files as not found
+    for (const res of allResults) {
+      if (!fileSummary[res.filePath]) {
+        fileSummary[res.filePath] = { found: false, location: "NA", consequence: "NA" };
+      }
+    }
 
-  fs.writeFileSync(outputCsvPath, csvHeader + csvRows + (csvRows ? "\n" : ""));
-  console.log(`Results written to ${outputCsvPath}`);
+    for (const res of allResults) {
+      if (res.status === "Failed" && !fileSummary[res.filePath].found) {
+        fileSummary[res.filePath].found = true;
+        fileSummary[res.filePath].location = extractLineNumber(res.stack || "", res.filePath);
+        fileSummary[res.filePath].consequence = res.errorMessage;
+      }
+    }
+
+    const csvHeader = "FilePath,Found,Location,ObservedConsequence\n";
+    const csvRows = Object.entries(fileSummary).map(([filePath, summary]) => [
+      escapeCsv(filePath),
+      summary.found ? "Y" : "N",
+      escapeCsv(summary.location),
+      escapeCsv(summary.consequence)
+    ].join(",")).join("\n");
+
+    fs.writeFileSync(outputCsvPath, csvHeader + csvRows + (csvRows ? "\n" : ""));
+    console.log(`Results written to ${outputCsvPath}`);
+  } else {
+    const csvHeader = "FilePath,TestCaseName,FunctionName,Status,ExpectedValue,ProvidedValue,ErrorMessage,FailureCategory,InputParamater\n";
+    const csvRows = allResults.map(res => [
+      escapeCsv(res.filePath),
+      escapeCsv(res.testCaseName),
+      escapeCsv(res.functionName),
+      escapeCsv(res.status),
+      escapeCsv(res.expectedValue),
+      escapeCsv(res.providedValue),
+      escapeCsv(res.errorMessage),
+      escapeCsv(res.failureCategory),
+      escapeCsv(res.paramsStr)
+    ].join(",")).join("\n");
+
+    fs.writeFileSync(outputCsvPath, csvHeader + csvRows + (csvRows ? "\n" : ""));
+    console.log(`Results written to ${outputCsvPath}`);
+  }
 }

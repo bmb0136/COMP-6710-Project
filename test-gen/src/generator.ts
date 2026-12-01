@@ -51,7 +51,6 @@ export function generateTestCode(func: FunctionInfo, mode: TestMode): string {
     await s.waitFor(Promise.allSettled(calls));
   })`;
   } else {
-    // Task 3 mode: Standard async property testing without scheduler
     property = `fc.asyncProperty(${propertyGenerators}, async (${propertyArgs.join(", ")}) => {
     ${classInstantiation}
     ${callExpression}
@@ -67,7 +66,18 @@ export function generateTestCode(func: FunctionInfo, mode: TestMode): string {
       await fc.assert(property, { numRuns: 10 });
       console.log(JSON.stringify({ status: "Passed", filePath: "${func.filePath}", testCaseName: "${func.functionName}_test", functionName: "${func.functionName}", expectedValue: "N/A", providedValue: "N/A", errorMessage: "N/A", failureCategory: "N/A", parameters: [] }));
     } catch (e: any) {
-      console.log(JSON.stringify({ status: "Failed", filePath: "${func.filePath}", testCaseName: "${func.functionName}_test", functionName: "${func.functionName}", expectedValue: "N/A", providedValue: "N/A", errorMessage: e.message.split('\\n')[0], failureCategory: e.name, parameters: [] }));
+      console.log(JSON.stringify({ 
+        status: "Failed", 
+        filePath: "${func.filePath}", 
+        testCaseName: "${func.functionName}_test", 
+        functionName: "${func.functionName}", 
+        expectedValue: "N/A", 
+        providedValue: "N/A", 
+        errorMessage: e.message, 
+        stack: e.stack,
+        failureCategory: e.name, 
+        parameters: [] 
+      }));
     }
   }
   `;
