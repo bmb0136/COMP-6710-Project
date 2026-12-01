@@ -13,9 +13,9 @@ function escapeCsv(val: any): string {
   return s;
 }
 
-export async function runGenerator(repoPath: string, outputCsvPath: string) {
+export async function runGenerator(repoPath: string, outputCsvPath: string, mode: "task3" | "task4" = "task3") {
   const functions = await scanRepository(repoPath);
-  console.log(`Found ${functions.length} functions in ${repoPath}`);
+  console.log(`Found ${functions.length} functions in ${repoPath} (mode: ${mode})`);
   if (functions.length === 0) return;
 
   // Ensure node_modules exists in the repo
@@ -82,7 +82,7 @@ export async function runGenerator(repoPath: string, outputCsvPath: string) {
 
     let code = `import * as fc from "fast-check";\n\nasync function run() {\n`;
     for (const f of groupFunctions) {
-      code += generateTestCode(f);
+      code += generateTestCode(f, mode);
     }
     code += `}\nrun().catch(console.error);\n`;
 

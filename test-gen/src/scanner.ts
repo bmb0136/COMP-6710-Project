@@ -40,18 +40,18 @@ export async function scanRepository(repoPath: string): Promise<FunctionInfo[]> 
         functions.push({
           filePath,
           importPath,
-          functionName: name || "default",
+          functionName: name || "defaultFunc",
           parameterTypes: func.getParameters().map(p => p.getType().getText()),
           isAsync: func.isAsync(),
           isDefaultExport: !name,
-          exportedName: name || "default"
+          exportedName: name || "defaultFunc"
         });
       }
     }
 
     for (const cls of sourceFile.getClasses()) {
       if (cls.isExported()) {
-        const className = cls.getName();
+        const className = cls.getName() || "DefaultClass";
         const isDefaultExport = cls.isDefaultExport();
         for (const method of cls.getMethods()) {
           const isPublic = method.getModifiers().some(m => m.getText() === 'public') || method.getModifiers().length === 0;

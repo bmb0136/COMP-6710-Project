@@ -1,10 +1,13 @@
 import { runGenerator } from "./index.js";
 import * as path from "path";
 
-const args = process.argv.slice(2);
-if (args.length < 2) {
-  console.log("Usage: node src/cli.js <repo_path> <output_csv_path>");
+const repoPath = process.argv[2];
+const outputCsvPath = process.argv[3];
+const mode = (process.argv[4] as "task3" | "task4") || "task3";
+
+if (!repoPath || !outputCsvPath) {
+  console.error("Usage: node cli.js <repoPath> <outputCsvPath> [mode]");
   process.exit(1);
 }
 
-runGenerator(path.resolve(args[0]), path.resolve(args[1])).catch(console.error);
+runGenerator(path.resolve(repoPath), path.resolve(outputCsvPath), mode).catch(console.error);
