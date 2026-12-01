@@ -1,132 +1,126 @@
-import { scanRepository, FunctionInfo } from "./scanner.js";
+import { scanRepository, type FunctionInfo } from "./scanner.js";
+import { generateTestCode } from "./generator.js";
 import * as path from "path";
 import * as fs from "fs";
 import { execSync } from "child_process";
 import * as os from "os";
 
+function escapeCsv(val: any): string {
+  const s = typeof val === 'string' ? val : String(val);
+  if (s.includes(',') || s.includes('"') || s.includes('\n')) {
+    return `"${s.replace(/"/g, '""')}"`;
+  }
+  return s;
+}
+
 export async function runGenerator(repoPath: string, outputCsvPath: string) {
   const functions = await scanRepository(repoPath);
-  console.log(`Found ${functions.length} functions to test.`);
+  if (functions.length === 0) return;
 
-  if (functions.length === 0) {
-    console.log("No functions found. Exiting.");
-    return;
-  }
-
-  const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), "test-gen-"));
-  console.log(`Created temp directory: ${tempDir}`);
-
-  const importsByFile = new Map<string, Set<string>>();
-  for (const func of functions) {
-    const isMethod = func.functionName.includes(".");
-    const [className, methodName] = isMethod ? func.functionName.split(".") : [null, func.functionName];
-    
-    const importPath = func.filePath.replace(/\\/g, "/").replace(/\.ts$/, ".js");
-    if (!importsByFile.has(importPath)) importsByFile.set(importPath, new Set());
-    
-    if (isMethod && className) {
-        importsByFile.get(importPath)!.add(className);
-    } else {
-        importsByFile.get(importPath)!.add(func.functionName);
+  // Group functions by importPath to isolate compilation errors
+  const groups: Record<string, FunctionInfo[]> = {};
+  for (const f of functions) {
+    if (!groups[f.importPath]) {
+      groups[f.importPath] = [];
     }
+    groups[f.importPath].push(f);
   }
 
-  let testCode = `import * as fc from "fast-check";\n`;
-  for (const [importPath, names] of importsByFile.entries()) {
-    const nameList = Array.from(names).join(", ");
-    testCode += `import { ${nameList} } from "${importPath}";\n`;
-  }
+  const baseTempDir = fs.mkdtempSync(path.join(os.tmpdir(), "test-gen-base-"));
+  console.log(`Installing common dependencies in ${baseTempDir}...`);
+  
+  fs.writeFileSync(path.join(baseTempDir, "package.json"), JSON.stringify({ 
+    type: "module", 
+    dependencies: { "fast-check": "^4.11.0" },
+    devDependencies: { "typescript": "^5.0.0" }
+  }));
+  execSync(`cd ${baseTempDir} && npm install`, { stdio: "ignore" });
 
-  testCode += `\nasync function run() {\n`;
-  for (const func of functions) {
-    if (func.parameterTypes.length == 0) {
-      console.warn(`Skipping parameterless function ${func.functionName}`);
-      continue;
+  const allResults: any[] = [];
+
+  for (const importPath in groups) {
+    const groupFunctions = groups[importPath];
+    const groupDir = fs.mkdtempSync(path.join(baseTempDir, "group-"));
+    
+    // Symlink node_modules from baseTempDir to groupDir
+    try {
+      fs.symlinkSync(path.join(baseTempDir, "node_modules"), path.join(groupDir, "node_modules"), 'dir');
+    } catch (e) {
+      // If symlink fails, we might need to fallback to copy or something, but symlink should work on Linux
     }
 
-    testCode += `  try {\n`;
-    testCode += `    // Testing ${func.functionName}\n`;
-    testCode += `    const property = ${getPropertyExpression(func)};\n`;
-    testCode += `    await fc.assert(property, { numRuns: 10 });\n`;
-    testCode += `    console.log(JSON.stringify({ status: "Passed", filePath: "${func.filePath}", testCaseName: "${func.functionName}_test", functionName: "${func.functionName}", expectedValue: "N/A", providedValue: "N/A", errorMessage: "N/A", failureCategory: "N/A", parameters: ${JSON.stringify(func.parameterTypes)} }));\n`;
-    testCode += `  } catch (e: any) {\n`;
-    testCode += `    console.log(JSON.stringify({ status: "Failed", filePath: "${func.filePath}", testCaseName: "${func.functionName}_test", functionName: "${func.functionName}", expectedValue: "N/A", providedValue: "N/A", errorMessage: e.message.split('\\n')[0], failureCategory: e.name, parameters: ${JSON.stringify(func.parameterTypes)} }));\n`;
-    testCode += `  }\n`;
-  }
-  testCode += `}\n\nrun().catch(err => console.error(err));\n`;
+    let code = `import * as fc from "fast-check";\n\nasync function run() {\n`;
+    for (const f of groupFunctions) {
+      code += generateTestCode(f);
+    }
+    code += `}\nrun().catch(console.error);\n`;
 
-  fs.writeFileSync(path.join(tempDir, "tests.ts"), testCode);
-  fs.writeFileSync(path.join(tempDir, "package.json"), JSON.stringify({ type: "module", dependencies: { "fast-check": "^4.11.0" } }));
-
-  console.log("Installing dependencies in temp directory...");
-  execSync(`cd ${tempDir} && npm install`, { stdio: "inherit" });
-
-  console.log("Running tests...");
-  try {
-    const esbuildCmd = `cd ${tempDir} && ${path.join(process.cwd(), "node_modules", ".bin", "esbuild")} tests.ts --bundle --platform=node --format=esm --outfile=dist/tests.js --external:fast-check`;
-    execSync(esbuildCmd, { stdio: "inherit" });
+    const testFile = path.join(groupDir, "tests.ts");
+    fs.writeFileSync(testFile, code);
+    fs.writeFileSync(path.join(groupDir, "package.json"), JSON.stringify({ 
+      type: "module", 
+      dependencies: { "fast-check": "^4.11.0" },
+      devDependencies: { "typescript": "^5.0.0" }
+    }));
     
-    const nodeCmd = `cd ${tempDir} && node dist/tests.js`;
-    console.log(`Running command: ${nodeCmd}`);
-    const output = execSync(nodeCmd, { encoding: "utf8", stdio: ["ignore", "pipe", "inherit"] });
-    
-    const lines = output.split("\n");
-    const csvHeader = "FilePath,TestCaseName,FunctionName,Status,ExpectedValue,ProvidedValue,ErrorMessage,FailureCategory,InputParamater\n";
-    let csvContent = csvHeader;
+    fs.writeFileSync(path.join(groupDir, "tsconfig.json"), JSON.stringify({
+      compilerOptions: {
+        experimentalDecorators: true,
+        emitDecoratorMetadata: true,
+        module: "NodeNext",
+        moduleResolution: "NodeNext",
+        target: "ESNext",
+        esModuleInterop: true,
+        skipLibCheck: true,
+        outDir: "dist"
+      }
+    }));
 
-    for (const line of lines) {
+    const repoNodeModules = path.join(repoPath, "node_modules");
+    const env = { ...process.env, NODE_PATH: repoNodeModules };
+
+    console.log(`Compiling tests for group ${importPath}...`);
+    try {
+      const tscPath = path.join(groupDir, "node_modules", ".bin", "tsc");
+      execSync(`cd ${groupDir} && ${tscPath} --project tsconfig.json`, { stdio: "ignore", env });
+
+      const nodeCmd = `cd ${groupDir} && node dist/tests.js`;
+      const output = execSync(nodeCmd, { encoding: "utf8", env });
+      
+      for (const line of output.split("\n")) {
         if (line.trim().startsWith("{")) {
-            try {
-                const res = JSON.parse(line);
-                for (const param of res.parameters) {
-                    const row = [
-                        res.filePath,
-                        res.testCaseName,
-                        res.functionName,
-                        res.status,
-                        res.expectedValue,
-                        res.providedValue,
-                        res.errorMessage,
-                        res.failureCategory,
-                        param
-                    ].join(",");
-                    csvContent += row + "\n";
-                }
-            } catch (e) {
-                // skip
-            }
+          try {
+            const res = JSON.parse(line);
+            const paramsStr = Array.isArray(res.parameters) ? res.parameters.map((p: any) => String(p)).join("|") : String(res.parameters);
+            allResults.push({
+              ...res,
+              paramsStr
+            });
+          } catch (e) {
+            // Skip lines that aren't valid JSON
+          }
         }
+      }
+    } catch (e: any) {
+      console.error(`Failed processing group ${importPath}: ${e.message}`);
     }
-    fs.writeFileSync(outputCsvPath, csvContent);
-    console.log(`Results written to ${outputCsvPath}`);
-  } catch (e: any) {
-    console.error("Error running tests:", e.message);
   }
-}
 
-function getPropertyExpression(func: FunctionInfo): string {
-    const isMethod = func.functionName.includes(".");
-    const parts = func.functionName.split(".");
-    const className = isMethod ? parts[0] : null;
-    const methodName = isMethod ? parts[1] : func.functionName;
-    const generatorArgs = func.parameterTypes.map(t => getGeneratorForType(t)).join(", ");
-    const paramNames = func.parameterTypes.map((_, i) => `p${i}`).join(", ");
-
-    if (isMethod && className) {
-        return `fc.asyncProperty(${generatorArgs}, async (${paramNames}) => { const instance = new ${className}(); await instance.${methodName}(${paramNames}); })`;
-    } else {
-        return func.isAsync 
-            ? `fc.asyncProperty(${generatorArgs}, async (${paramNames}) => { await ${func.functionName}(${paramNames}); })`
-            : `fc.property(${generatorArgs}, (${paramNames}) => { ${func.functionName}(${paramNames}); })`;
-    }
-}
-
-function getGeneratorForType(type: string): string {
-    if (type === "string") return "fc.string()";
-    if (type === "number") return "fc.integer({ min: 0, max: 1000 })";
-    if (type === "boolean") return "fc.boolean()";
-    if (type === "string[]") return "fc.array(fc.string())";
-    if (type === "number[]") return "fc.array(fc.integer({ min: 0, max: 1000 }))";
-    if (type === "boolean[]") return "fc.array(fc.boolean())";
-    return "fc.anything()";
+  const csvHeader = "FilePath,TestCaseName,FunctionName,Status,ExpectedValue,ProvidedValue,ErrorMessage,FailureCategory,InputParamater\n";
+  let csv = csvHeader;
+  for (const res of allResults) {
+    csv += [
+      escapeCsv(res.filePath),
+      escapeCsv(res.testCaseName),
+      escapeCsv(res.functionName),
+      escapeCsv(res.status),
+      escapeCsv(res.expectedValue),
+      escapeCsv(res.providedValue),
+      escapeCsv(res.errorMessage),
+      escapeCsv(res.failureCategory),
+      escapeCsv(res.paramsStr)
+    ].join(",") + "\n";
+  }
+  fs.writeFileSync(outputCsvPath, csv);
+  console.log(`Results written to ${outputCsvPath}`);
 }

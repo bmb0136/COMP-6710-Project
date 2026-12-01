@@ -1,71 +1,66 @@
 import { Project } from "ts-morph";
 import * as path from "path";
-import { existsSync } from "fs";
 
 export interface FunctionInfo {
   filePath: string;
+  importPath: string;
   functionName: string;
   parameterTypes: string[];
   isAsync: boolean;
+  isDefaultExport?: boolean;
+  exportedName?: string;
+  className?: string;
+  isMethod?: boolean;
 }
 
 export async function scanRepository(repoPath: string): Promise<FunctionInfo[]> {
   const project = new Project();
-  
-  const globPattern = path.join(repoPath, "**/*.ts");
-  console.log(`Adding files with pattern: ${globPattern}`);
-  await project.addSourceFilesAtPaths([globPattern]);
-
-  console.log(`Source files found: ${project.getSourceFiles().length}`);
+  await project.addSourceFilesAtPaths([path.join(repoPath, "**/*.ts")]);
 
   const functions: FunctionInfo[] = [];
-
   for (const sourceFile of project.getSourceFiles()) {
     const filePath = sourceFile.getFilePath();
-    
-    if (filePath.endsWith(".d.ts")) {
-        continue;
+    if (filePath.endsWith(".d.ts")) continue;
+
+    const importPath = filePath.replace(/\\/g, "/").replace(/\.ts$/, ".js");
+
+    for (const func of sourceFile.getFunctions()) {
+      if (func.isExported()) {
+        const name = func.getName();
+        functions.push({
+          filePath,
+          importPath,
+          functionName: name || "default",
+          parameterTypes: func.getParameters().map(p => p.getType().getText()),
+          isAsync: func.isAsync(),
+          isDefaultExport: !name,
+          exportedName: name || "default"
+        });
+      }
     }
 
-    console.log(`Scanning file: ${filePath}`);
-
-    const allFunctions = sourceFile.getFunctions();
-    console.log(`Functions in ${filePath}: ${allFunctions.length}`);
-    for (const func of allFunctions) {
-        const isExported = (func as any).isExported ? (func as any).isExported() : false;
-        console.log(`  Function: ${func.getName()}, isExported: ${isExported}`);
-        if (isExported) {
+    for (const cls of sourceFile.getClasses()) {
+      if (cls.isExported()) {
+        const className = cls.getName();
+        const isDefaultExport = cls.isDefaultExport();
+        for (const method of cls.getMethods()) {
+          const isPublic = method.getModifiers().some(m => m.getText() === 'public') || method.getModifiers().length === 0;
+          if (isPublic) {
             functions.push({
-                filePath,
-                functionName: func.getName() || "anonymous",
-                parameterTypes: func.getParameters().map(p => p.getType().getText()),
-                isAsync: func.isAsync()
+              filePath,
+              importPath,
+              functionName: `${className}.${method.getName()}`,
+              parameterTypes: method.getParameters().map(p => p.getType().getText()),
+              isAsync: method.isAsync(),
+              className: className,
+              isMethod: true,
+              exportedName: className,
+              isDefaultExport: isDefaultExport
             });
+          }
         }
-    }
-
-    const allClasses = sourceFile.getClasses();
-    console.log(`Classes in ${filePath}: ${allClasses.length}`);
-    for (const cls of allClasses) {
-        const isClassExported = cls.isExported();
-        console.log(`  Class: ${cls.getName()}, isExported: ${isClassExported}`);
-        if (isClassExported) {
-            const methods = cls.getMethods();
-            console.log(`    Methods in ${cls.getName()}: ${methods.length}`);
-            for (const method of methods) {
-                const isMethodExported = (method as any).isExported ? (method as any).isExported() : false;
-                if (isMethodExported) { console.log("FOO"); }
-                console.log(`      Method: ${method.getName()}, isExported: ${isMethodExported}`);
-                functions.push({
-                    filePath,
-                    functionName: `${cls.getName()}.${method.getName()}`,
-                    parameterTypes: method.getParameters().map(p => p.getType().getText()),
-                    isAsync: method.isAsync()
-                });
-            }
-        }
+      }
     }
   }
-
   return functions;
 }
