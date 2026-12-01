@@ -16,5 +16,5 @@ while IFS= read -r repo; do
   printf '\e[0m'
 done < ./RUNNABLE.md
 
-python3 merge-csv.py "$data_folder/*.csv" > task3-out.csv
+python3 merge-csv.py "$data_folder/"*.csv > task3-out.csv
 
