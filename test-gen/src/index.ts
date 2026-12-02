@@ -7,7 +7,7 @@ import * as os from "os";
 
 function escapeCsv(val: any): string {
   const s = typeof val === 'string' ? val : String(val);
-  if (s.includes(',') || s.includes('\"') || s.includes('\\n')) {
+  if (s.includes(',') || s.includes('"') || s.includes('\n')) {
     return `\"${s.replace(/\"/g, '\"\"')}\"`;
   }
   return s;
@@ -94,7 +94,7 @@ export async function runGenerator(repoPath: string, outputCsvPath: string, mode
     for (const f of groupFunctions) {
       code += generateTestCode(f, mode);
     }
-    code += `}\nrun().catch(console.error);\n`;
+    code += `}\nrun().then(() => process.exit(0)).catch((e) => { console.error(e); process.exit(1); });\n`;
 
     const testFile = path.join(groupDir, "tests.ts");
     fs.writeFileSync(testFile, code);
@@ -106,7 +106,7 @@ export async function runGenerator(repoPath: string, outputCsvPath: string, mode
       const tsxPath = path.join(groupNodeModules, ".bin", "tsx");
       const nodeCmd = `cd ${groupDir} && ${tsxPath} tests.ts`;
       console.log(`Running command: ${nodeCmd}`);
-      const output = execSync(nodeCmd, { encoding: "utf8", env });
+      const output = execSync(nodeCmd, { encoding: "utf8", env, timeout: 15000 });
       
       for (const line of output.split("\n")) {
         if (line.trim().startsWith("{")) {

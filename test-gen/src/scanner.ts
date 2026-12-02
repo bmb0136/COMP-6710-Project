@@ -6,6 +6,7 @@ export interface FunctionInfo {
   importPath: string;
   functionName: string;
   parameterTypes: string[];
+  returnType: string;
   isAsync: boolean;
   isDefaultExport?: boolean;
   exportedName?: string;
@@ -42,6 +43,7 @@ export async function scanRepository(repoPath: string): Promise<FunctionInfo[]> 
           importPath,
           functionName: name || "defaultFunc",
           parameterTypes: func.getParameters().map(p => p.getType().getText()),
+          returnType: func.getReturnType().getText(),
           isAsync: func.isAsync(),
           isDefaultExport: !name,
           exportedName: name || "defaultFunc"
@@ -61,6 +63,7 @@ export async function scanRepository(repoPath: string): Promise<FunctionInfo[]> 
               importPath,
               functionName: `${className}.${method.getName()}`,
               parameterTypes: method.getParameters().map(p => p.getType().getText()),
+              returnType: method.getReturnType().getText(),
               isAsync: method.isAsync(),
               className: className,
               isMethod: true,

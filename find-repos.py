@@ -16,8 +16,8 @@ def main() -> int:
     for repo in glob.glob(os.path.join(DATASET_PATH, "*"), recursive=False):
         files_by_ext = Counter([
             extension
-            for file in glob.glob(os.path.join(repo, "**", "*"))
-            if (extension := os.path.splitext(file)[1].lower()[1:])
+            for file in glob.glob(os.path.join(repo, "**", "*"), recursive=True)
+            if os.path.isfile(file) and (extension := os.path.splitext(file)[1].lower()[1:])
         ])
 
         total_files = sum(files_by_ext.values())

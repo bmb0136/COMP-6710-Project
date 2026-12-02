@@ -28,7 +28,7 @@ def main(files: list[str]) -> int:
                 if k not in fieldnames:
                     fieldnames.append(k)
             for row in reader:
-                rows.append(row)
+                rows.append({ k: str(v).replace("\n", " ").strip() for k, v in row.items() })
 
     writer = csv.DictWriter(sys.stdout, fieldnames)
     writer.writeheader()

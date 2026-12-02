@@ -3,7 +3,7 @@
 TIMEOUT_CI="120s"
 TIMEOUT_RUN="120s"
 
-mkdir tmp 
+mkdir tmp3
 
 docker build . -f Sandbox.Dockerfile -t sqa-sandbox || exit 1
 
@@ -12,11 +12,11 @@ while IFS= read -r repo; do
   i=$((i + 1))
   echo "Testing $repo..."
   printf '\e[36m'
-  docker run --rm -v "$(pwd)/$repo/:/repo:ro" -v "$(pwd)/tmp/:/out" sqa-sandbox bash -c \
-    "cp -r /repo . && cd repo && timeout $TIMEOUT_CI npm ci && cd /test-gen && timeout $TIMEOUT_RUN node dist/cli.js /sandbox/repo /out/output-$i.csv"
+  docker run --rm -v "$(pwd)/$repo/:/repo:ro" -v "$(pwd)/tmp3/:/out" sqa-sandbox bash -c \
+    "mkdir -p '$repo' && cp -r /repo/ '$repo' && cd '$repo/repo' && timeout $TIMEOUT_CI npm ci && cd /test-gen && timeout $TIMEOUT_RUN node dist/cli.js '/sandbox/$repo/repo' /out/output-$i.csv"
   printf '\e[0m'
 done < ./RUNNABLE.md
 
-python3 merge-csv.py tmp/*.csv > task3-out.csv
+python3 merge-csv.py tmp3/*.csv > task3-out.csv
 
-rm -rf tmp
+#rm -rf tmp3

@@ -1,5 +1,15 @@
 # SQA Research Project
 
+Runnable repos:
+- DonJayamanne-gitHistoryVSCode
+- amir9480-vscode-laravel-extra-intellisense
+- stylelint-vscode-stylelint
+- github-vscode-github-actions
+- microsoft-vscode-azure-account
+- burkeholland-simple-react-snippets
+- Microsoft-vscode-chrome-debug-core
+- firsttris-vscode-jest-runner
+
 ## How to use
 
 - Extract the dataset into the `dataset/` subfolder. Each subfolder of `dataset/` should be a repo.
