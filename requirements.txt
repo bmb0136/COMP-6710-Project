@@ -1,2 +1,4 @@
+- bash
 - python3 (my env uses python 3.14)
+  - only uses builtins, no extra packages required
 - docker

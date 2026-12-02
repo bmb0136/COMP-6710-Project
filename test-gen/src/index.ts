@@ -17,8 +17,6 @@ function extractLineNumber(stack: string, targetFilePath: string): string {
   if (!stack) return "NA";
   const lines = stack.split('\n');
   for (const line of lines) {
-    // Look for a line that mentions the target file and has a line number
-    // Format: at FunctionName (/path/to/file.ts:123:45)
     if (line.includes(targetFilePath)) {
       const match = line.match(/:(\d+):/);
       if (match) {
@@ -34,7 +32,6 @@ export async function runGenerator(repoPath: string, outputCsvPath: string, mode
   console.log(`Found ${functions.length} functions in ${repoPath} (mode: ${mode})`);
   if (functions.length === 0) return;
 
-  // Ensure node_modules exists in the repo
   const repoNodeModules = path.join(repoPath, "node_modules");
   if (!fs.existsSync(repoNodeModules)) {
     console.log("node_modules not found in repo, running npm install...");
@@ -45,7 +42,6 @@ export async function runGenerator(repoPath: string, outputCsvPath: string, mode
     }
   }
 
-  // Group functions by importPath to isolate compilation errors
   const groups: Record<string, FunctionInfo[]> = {};
   for (const f of functions) {
     if (!groups[f.importPath]) {
@@ -66,7 +62,6 @@ export async function runGenerator(repoPath: string, outputCsvPath: string, mode
   }));
   execSync(`cd ${baseTempDir} && npm install`, { stdio: "ignore" });
 
-  // Handle the vscode hack once in baseTempDir
   const vscodeDir = path.join(baseTempDir, "node_modules", "vscode");
   fs.mkdirSync(vscodeDir, { recursive: true });
   fs.writeFileSync(path.join(vscodeDir, "package.json"), JSON.stringify({ 
@@ -87,7 +82,6 @@ export async function runGenerator(repoPath: string, outputCsvPath: string, mode
     fs.mkdirSync(groupNodeModules, { recursive: true });
 
     console.log(`Linking dependencies into ${groupNodeModules}...`);
-    // Use hard links for speed. Repo dependencies take precedence.
     try {
       execSync(`cp -al ${repoNodeModules}/. ${groupNodeModules}/`, { stdio: "ignore" });
     } catch (e) {}
@@ -136,7 +130,6 @@ export async function runGenerator(repoPath: string, outputCsvPath: string, mode
   if (mode === "task4") {
     const fileSummary: Record<string, { found: boolean, location: string, consequence: string }> = {};
     
-    // Initialize all tested files as not found
     for (const res of allResults) {
       if (!fileSummary[res.filePath]) {
         fileSummary[res.filePath] = { found: false, location: "NA", consequence: "NA" };
@@ -163,19 +156,54 @@ export async function runGenerator(repoPath: string, outputCsvPath: string, mode
     console.log(`Results written to ${outputCsvPath}`);
   } else {
     const csvHeader = "FilePath,TestCaseName,FunctionName,Status,ExpectedValue,ProvidedValue,ErrorMessage,FailureCategory,InputParamater\n";
-    const csvRows = allResults.map(res => [
-      escapeCsv(res.filePath),
-      escapeCsv(res.testCaseName),
-      escapeCsv(res.functionName),
-      escapeCsv(res.status),
-      escapeCsv(res.expectedValue),
-      escapeCsv(res.providedValue),
-      escapeCsv(res.errorMessage),
-      escapeCsv(res.failureCategory),
-      escapeCsv(res.paramsStr)
-    ].join(",")).join("\n");
+    const task3Rows: string[] = [];
 
-    fs.writeFileSync(outputCsvPath, csvHeader + csvRows + (csvRows ? "\n" : ""));
+    const resultsByFunc: Record<string, any[]> = {};
+    for (const res of allResults) {
+      const key = `${res.filePath}:${res.functionName}`;
+      if (!resultsByFunc[key]) resultsByFunc[key] = [];
+      resultsByFunc[key].push(res);
+    }
+
+    for (const f of functions) {
+      const key = f.isMethod ? `${f.filePath}:${f.functionName}` : `${f.filePath}:${f.exportedName}`;
+      const resList = resultsByFunc[key] || [];
+      const numParams = f.parameterTypes.length;
+      
+      if (resList.length > 0) {
+        const res = resList[0]; 
+        if (numParams === 0) {
+          task3Rows.push([
+            escapeCsv(res.filePath),
+            escapeCsv(res.testCaseName),
+            escapeCsv(res.functionName),
+            escapeCsv(res.status),
+            escapeCsv(res.expectedValue),
+            escapeCsv(res.providedValue),
+            escapeCsv(res.errorMessage),
+            escapeCsv(res.failureCategory),
+            escapeCsv(res.paramsStr)
+          ].join(","));
+        } else {
+          for (let i = 0; i < numParams; i++) {
+            const val = (res.parameters && res.parameters[i] !== undefined) ? res.parameters[i] : "N/A";
+            task3Rows.push([
+              escapeCsv(res.filePath),
+              escapeCsv(res.testCaseName),
+              escapeCsv(res.functionName),
+              escapeCsv(res.status),
+              escapeCsv(res.expectedValue),
+              escapeCsv(res.providedValue),
+              escapeCsv(res.errorMessage),
+              escapeCsv(res.failureCategory),
+              escapeCsv(val)
+            ].join(","));
+          }
+        }
+      }
+    }
+
+    fs.writeFileSync(outputCsvPath, csvHeader + task3Rows.join("\n") + (task3Rows.length ? "\n" : ""));
     console.log(`Results written to ${outputCsvPath}`);
   }
 }

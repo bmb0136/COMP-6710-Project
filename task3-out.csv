@@ -1,284 +1,13 @@
 FilePath,TestCaseName,FunctionName,Status,ExpectedValue,ProvidedValue,ErrorMessage,FailureCategory,InputParamater
-/sandbox/repo/src/extension.ts,activate_test,activate,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/logger.ts,getLogChannel_test,getLogChannel,Failed,N/A,N/A,Cannot read properties of undefined (reading 'getConfiguration'),TypeError,
-/sandbox/repo/src/logger.ts,logError_test,logError,Failed,N/A,N/A,Cannot read properties of undefined (reading 'getConfiguration'),TypeError,
-/sandbox/repo/src/logger.ts,logInfo_test,logInfo,Failed,N/A,N/A,Cannot read properties of undefined (reading 'getConfiguration'),TypeError,
-/sandbox/repo/src/logger.ts,logDebug_test,logDebug,Failed,N/A,N/A,Cannot read properties of undefined (reading 'getConfiguration'),TypeError,
-/sandbox/repo/src/logger.ts,showInfo_test,showInfo,Failed,N/A,N/A,Cannot read properties of undefined (reading 'getConfiguration'),TypeError,
-/sandbox/repo/test/common.ts,waitForCondition_test,waitForCondition,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/test/mocks.ts,TestServiceContainer.add_test,TestServiceContainer.add,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/test/mocks.ts,TestServiceContainer.addSingleton_test,TestServiceContainer.addSingleton,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/test/mocks.ts,TestServiceContainer.addSingletonInstance_test,TestServiceContainer.addSingletonInstance,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/test/mocks.ts,TestServiceContainer.get_test,TestServiceContainer.get,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/test/mocks.ts,TestServiceContainer.getAll_test,TestServiceContainer.getAll,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/adapter/helpers.ts,Helpers.GetLogArguments_test,Helpers.GetLogArguments,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/adapter/helpers.ts,Helpers.GetCommitInfoFormatCode_test,Helpers.GetCommitInfoFormatCode,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/adapter/serviceRegistry.ts,registerTypes_test,registerTypes,Failed,N/A,N/A,Transform failed with 1 error:,TransformError,
-/sandbox/repo/src/application/applicationShell.ts,ApplicationShell.showInformationMessage_test,ApplicationShell.showInformationMessage,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/application/applicationShell.ts,ApplicationShell.showWarningMessage_test,ApplicationShell.showWarningMessage,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/application/applicationShell.ts,ApplicationShell.showErrorMessage_test,ApplicationShell.showErrorMessage,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/application/applicationShell.ts,ApplicationShell.showQuickPick_test,ApplicationShell.showQuickPick,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/application/applicationShell.ts,ApplicationShell.showOpenDialog_test,ApplicationShell.showOpenDialog,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/application/applicationShell.ts,ApplicationShell.showSaveDialog_test,ApplicationShell.showSaveDialog,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/application/applicationShell.ts,ApplicationShell.showInputBox_test,ApplicationShell.showInputBox,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/application/commandManager.ts,CommandManager.registerCommand_test,CommandManager.registerCommand,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/application/commandManager.ts,CommandManager.registerTextEditorCommand_test,CommandManager.registerTextEditorCommand,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/application/commandManager.ts,CommandManager.executeCommand_test,CommandManager.executeCommand,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/application/commandManager.ts,CommandManager.getCommands_test,CommandManager.getCommands,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/application/disposableRegistry.ts,DisposableRegistry.register_test,DisposableRegistry.register,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/application/disposableRegistry.ts,DisposableRegistry.dispose_test,DisposableRegistry.dispose,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/application/documentManager.ts,DocumentManager.openTextDocument_test,DocumentManager.openTextDocument,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/application/documentManager.ts,DocumentManager.showTextDocument_test,DocumentManager.showTextDocument,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/application/serviceRegistry.ts,registerTypes_test,registerTypes,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/application/stateStore.ts,WorkspaceMementoStore.has_test,WorkspaceMementoStore.has,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/application/stateStore.ts,WorkspaceMementoStore.set_test,WorkspaceMementoStore.set,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/application/stateStore.ts,WorkspaceMementoStore.get_test,WorkspaceMementoStore.get,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/application/stateStore.ts,WorkspaceStateStoreFactory.createStore_test,WorkspaceStateStoreFactory.createStore,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/application/stateStore.ts,GlobalStateStoreFactory.createStore_test,GlobalStateStoreFactory.createStore,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/application/workspace.ts,WorkspaceService.getConfiguration_test,WorkspaceService.getConfiguration,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/application/workspace.ts,WorkspaceService.asRelativePath_test,WorkspaceService.asRelativePath,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/application/workspace.ts,WorkspaceService.createFileSystemWatcher_test,WorkspaceService.createFileSystemWatcher,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/application/workspace.ts,WorkspaceService.findFiles_test,WorkspaceService.findFiles,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/commandFactories/commitFactory.ts,CommitCommandFactory.createCommands_test,CommitCommandFactory.createCommands,Failed,N/A,N/A,Transform failed with 7 errors:,TransformError,
-/sandbox/repo/src/commandFactories/fileCommitFactory.ts,FileCommitCommandFactory.createCommands_test,FileCommitCommandFactory.createCommands,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/commandFactories/fileCommitFactory.ts,FileCommitCommandFactory.getDefaultFileCommand_test,FileCommitCommandFactory.getDefaultFileCommand,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/commandFactories/serviceRegistry.ts,registerTypes_test,registerTypes,Failed,N/A,N/A,Transform failed with 7 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/gitHistory.ts,GitHistoryCommandHandler.viewFileHistory_test,GitHistoryCommandHandler.viewFileHistory,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/gitHistory.ts,GitHistoryCommandHandler.viewLineHistory_test,GitHistoryCommandHandler.viewLineHistory,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/gitHistory.ts,GitHistoryCommandHandler.viewBranchHistory_test,GitHistoryCommandHandler.viewBranchHistory,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/gitHistory.ts,GitHistoryCommandHandler.viewHistory_test,GitHistoryCommandHandler.viewHistory,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/handlerManager.ts,CommandHandlerManager.registerHandlers_test,CommandHandlerManager.registerHandlers,Failed,N/A,N/A,Transform failed with 3 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/registration.ts,command_test,command,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/commandHandlers/registration.ts,CommandHandlerRegister.register_test,CommandHandlerRegister.register,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commandHandlers/registration.ts,CommandHandlerRegister.getHandlers_test,CommandHandlerRegister.getHandlers,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commandHandlers/registration.ts,CommandHandlerRegister.dispose_test,CommandHandlerRegister.dispose,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/commandHandlers/serviceRegistry.ts,registerTypes_test,registerTypes,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/commands/baseCommand.ts,BaseCommand.execute_test,BaseCommand.execute,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/baseCommand.ts,BaseCommand.preExecute_test,BaseCommand.preExecute,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/commands/baseCommitCommand.ts,BaseCommitCommand.execute_test,BaseCommitCommand.execute,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/baseCommitCommand.ts,BaseCommitCommand.preExecute_test,BaseCommitCommand.preExecute,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/commands/baseFileCommitCommand.ts,BaseFileCommitCommand.execute_test,BaseFileCommitCommand.execute,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/baseFileCommitCommand.ts,BaseFileCommitCommand.preExecute_test,BaseFileCommitCommand.preExecute,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/common/cache.ts,cache_test,cache,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/common/cache.ts,CacheRegister.get_test,CacheRegister.get,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/common/cache.ts,CacheRegister.add_test,CacheRegister.add,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/common/cache.ts,CacheRegister.dispose_test,CacheRegister.dispose,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/common/constants.ts,isTestEnvironment_test,isTestEnvironment,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/common/enumHelper.ts,EnumEx.getNamesAndValues_test,EnumEx.getNamesAndValues,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/common/enumHelper.ts,EnumEx.getNames_test,EnumEx.getNames,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/common/enumHelper.ts,EnumEx.getValues_test,EnumEx.getValues,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/common/helpers.ts,createTemporaryFile_test,createTemporaryFile,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/common/helpers.ts,formatDate_test,formatDate,Failed,N/A,N/A,Property failed after 3 tests,Error,
-/sandbox/repo/src/common/helpers.ts,asyncFilter_test,asyncFilter,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/common/helpers.ts,noop_test,noop,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/common/log.ts,Logger.dispose_test,Logger.dispose,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/common/log.ts,Logger.log_test,Logger.log,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/common/log.ts,Logger.error_test,Logger.error,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/common/log.ts,Logger.trace_test,Logger.trace,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/common/telemetry.ts,isTelemetryDisabled_test,isTelemetryDisabled,Failed,N/A,N/A,Cannot read properties of undefined (reading 'parse'),TypeError,
-/sandbox/repo/src/common/telemetry.ts,getTelemetryReporter_test,getTelemetryReporter,Failed,N/A,N/A,Cannot read properties of undefined (reading 'parse'),TypeError,
-/sandbox/repo/src/common/telemetry.ts,clearTelemetryReporter_test,clearTelemetryReporter,Failed,N/A,N/A,Cannot read properties of undefined (reading 'parse'),TypeError,
-/sandbox/repo/src/common/telemetry.ts,sendTelemetryEvent_test,sendTelemetryEvent,Failed,N/A,N/A,Cannot read properties of undefined (reading 'parse'),TypeError,
-/sandbox/repo/src/common/telemetry.ts,captureTelemetry_test,captureTelemetry,Failed,N/A,N/A,Cannot read properties of undefined (reading 'parse'),TypeError,
-/sandbox/repo/src/common/telemetry.ts,sendTelemetryWhenDone_test,sendTelemetryWhenDone,Failed,N/A,N/A,Cannot read properties of undefined (reading 'parse'),TypeError,
-/sandbox/repo/src/common/uiLogger.ts,OutputPanelLogger.dispose_test,OutputPanelLogger.dispose,Failed,N/A,N/A,Cannot read properties of undefined (reading 'getConfiguration'),TypeError,
-/sandbox/repo/src/common/uiLogger.ts,OutputPanelLogger.log_test,OutputPanelLogger.log,Failed,N/A,N/A,Cannot read properties of undefined (reading 'getConfiguration'),TypeError,
-/sandbox/repo/src/common/uiLogger.ts,OutputPanelLogger.error_test,OutputPanelLogger.error,Failed,N/A,N/A,Cannot read properties of undefined (reading 'getConfiguration'),TypeError,
-/sandbox/repo/src/common/uiLogger.ts,OutputPanelLogger.trace_test,OutputPanelLogger.trace,Failed,N/A,N/A,Cannot read properties of undefined (reading 'getConfiguration'),TypeError,
-/sandbox/repo/src/common/uiLogger.ts,OutputPanelLogger.formatArgs_test,OutputPanelLogger.formatArgs,Failed,N/A,N/A,Cannot read properties of undefined (reading 'getConfiguration'),TypeError,
-/sandbox/repo/src/common/uiService.ts,UiService.getBranchSelection_test,UiService.getBranchSelection,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/common/uiService.ts,UiService.selectFileCommitCommandAction_test,UiService.selectFileCommitCommandAction,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/common/uiService.ts,UiService.selectCommitCommandAction_test,UiService.selectCommitCommandAction,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/formatters/commitFormatter.ts,CommitViewFormatter.format_test,CommitViewFormatter.format,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/formatters/commitFormatter.ts,CommitViewFormatter.formatAuthor_test,CommitViewFormatter.formatAuthor,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/ioc/container.ts,ServiceContainer.get_test,ServiceContainer.get,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/ioc/container.ts,ServiceContainer.getAll_test,ServiceContainer.getAll,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/ioc/index.ts,getServiceContainer_test,getServiceContainer,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/ioc/index.ts,setServiceContainer_test,setServiceContainer,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/ioc/serviceManager.ts,ServiceManager.add_test,ServiceManager.add,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/ioc/serviceManager.ts,ServiceManager.addSingleton_test,ServiceManager.addSingleton,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/ioc/serviceManager.ts,ServiceManager.addSingletonInstance_test,ServiceManager.addSingletonInstance,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/ioc/serviceManager.ts,ServiceManager.get_test,ServiceManager.get,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/ioc/serviceManager.ts,ServiceManager.getAll_test,ServiceManager.getAll,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/nodes/factory.ts,StandardNodeFactory.createDirectoryNode_test,StandardNodeFactory.createDirectoryNode,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/nodes/factory.ts,StandardNodeFactory.createFileNode_test,StandardNodeFactory.createFileNode,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/nodes/factory.ts,ComparisonNodeFactory.createDirectoryNode_test,ComparisonNodeFactory.createDirectoryNode,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/nodes/factory.ts,ComparisonNodeFactory.createFileNode_test,ComparisonNodeFactory.createFileNode,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/nodes/nodeBuilder.ts,NodeBuilder.buildTree_test,NodeBuilder.buildTree,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/nodes/nodeBuilder.ts,NodeBuilder.buildList_test,NodeBuilder.buildList,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/nodes/nodeBuilder.ts,NodeBuilder.getTreeItem_test,NodeBuilder.getTreeItem,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/nodes/nodeBuilder.ts,NodeBuilder.buildDirectoryTreeItem_test,NodeBuilder.buildDirectoryTreeItem,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/nodes/nodeBuilder.ts,NodeBuilder.buildFileTreeItem_test,NodeBuilder.buildFileTreeItem,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/nodes/serviceRegistry.ts,registerTypes_test,registerTypes,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/platform/fileSystem.ts,FileSystem.objectExistsAsync_test,FileSystem.objectExistsAsync,Failed,N/A,N/A,Transform failed with 1 error:,TransformError,
-/sandbox/repo/src/platform/fileSystem.ts,FileSystem.fileExistsAsync_test,FileSystem.fileExistsAsync,Failed,N/A,N/A,Transform failed with 1 error:,TransformError,
-/sandbox/repo/src/platform/fileSystem.ts,FileSystem.directoryExistsAsync_test,FileSystem.directoryExistsAsync,Failed,N/A,N/A,Transform failed with 1 error:,TransformError,
-/sandbox/repo/src/platform/fileSystem.ts,FileSystem.createDirectoryAsync_test,FileSystem.createDirectoryAsync,Failed,N/A,N/A,Transform failed with 1 error:,TransformError,
-/sandbox/repo/src/platform/fileSystem.ts,FileSystem.getSubDirectoriesAsync_test,FileSystem.getSubDirectoriesAsync,Failed,N/A,N/A,Transform failed with 1 error:,TransformError,
-/sandbox/repo/src/platform/fileSystem.ts,FileSystem.arePathsSame_test,FileSystem.arePathsSame,Failed,N/A,N/A,Transform failed with 1 error:,TransformError,
-/sandbox/repo/src/platform/serviceRegistry.ts,registerTypes_test,registerTypes,Failed,N/A,N/A,Transform failed with 1 error:,TransformError,
-/sandbox/repo/src/server/apiController.ts,ApiController.getLogEntries_test,ApiController.getLogEntries,Failed,N/A,N/A,Cannot read properties of undefined (reading 'parse'),TypeError,
-/sandbox/repo/src/server/apiController.ts,ApiController.getBranches_test,ApiController.getBranches,Failed,N/A,N/A,Cannot read properties of undefined (reading 'parse'),TypeError,
-/sandbox/repo/src/server/apiController.ts,ApiController.getAuthors_test,ApiController.getAuthors,Failed,N/A,N/A,Cannot read properties of undefined (reading 'parse'),TypeError,
-/sandbox/repo/src/server/apiController.ts,ApiController.getCommit_test,ApiController.getCommit,Failed,N/A,N/A,Cannot read properties of undefined (reading 'parse'),TypeError,
-/sandbox/repo/src/server/apiController.ts,ApiController.getAvatars_test,ApiController.getAvatars,Failed,N/A,N/A,Cannot read properties of undefined (reading 'parse'),TypeError,
-/sandbox/repo/src/server/apiController.ts,ApiController.doActionRef_test,ApiController.doActionRef,Failed,N/A,N/A,Cannot read properties of undefined (reading 'parse'),TypeError,
-/sandbox/repo/src/server/apiController.ts,ApiController.doAction_test,ApiController.doAction,Failed,N/A,N/A,Cannot read properties of undefined (reading 'parse'),TypeError,
-/sandbox/repo/src/server/apiController.ts,ApiController.doActionFile_test,ApiController.doActionFile,Failed,N/A,N/A,Cannot read properties of undefined (reading 'parse'),TypeError,
-/sandbox/repo/src/server/htmlViewer.ts,HtmlViewer.dispose_test,HtmlViewer.dispose,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/viewers/commitViewer.ts,CommitViewer.showCommitTree_test,CommitViewer.showCommitTree,Failed,N/A,N/A,Transform failed with 3 errors:,TransformError,
-/sandbox/repo/src/viewers/commitViewer.ts,CommitViewer.showCommit_test,CommitViewer.showCommit,Failed,N/A,N/A,Transform failed with 3 errors:,TransformError,
-/sandbox/repo/src/viewers/commitViewer.ts,CommitViewer.showFilesView_test,CommitViewer.showFilesView,Failed,N/A,N/A,Transform failed with 3 errors:,TransformError,
-/sandbox/repo/src/viewers/commitViewer.ts,CommitViewer.showFolderView_test,CommitViewer.showFolderView,Failed,N/A,N/A,Transform failed with 3 errors:,TransformError,
-/sandbox/repo/src/viewers/commitViewer.ts,CommitViewer.getTreeItem_test,CommitViewer.getTreeItem,Failed,N/A,N/A,Transform failed with 3 errors:,TransformError,
-/sandbox/repo/src/viewers/commitViewer.ts,CommitViewer.getChildren_test,CommitViewer.getChildren,Failed,N/A,N/A,Transform failed with 3 errors:,TransformError,
-/sandbox/repo/src/viewers/commitViewerFactory.ts,CommitViewerFactory.getCommitViewer_test,CommitViewerFactory.getCommitViewer,Failed,N/A,N/A,Transform failed with 7 errors:,TransformError,
-/sandbox/repo/src/viewers/commitViewerFactory.ts,CommitViewerFactory.getCompareCommitViewer_test,CommitViewerFactory.getCompareCommitViewer,Failed,N/A,N/A,Transform failed with 7 errors:,TransformError,
-/sandbox/repo/src/viewers/serviceRegistry.ts,registerTypes_test,registerTypes,Failed,N/A,N/A,Transform failed with 7 errors:,TransformError,
-/sandbox/repo/test/extension/repoSetup.ts,getRepoName_test,getRepoName,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/test/extension/repoSetup.ts,getLocalPath_test,getLocalPath,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/test/extension/repoSetup.ts,cloneRepo_test,cloneRepo,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/test/extension/repoSetup.ts,checkoutRemote_test,checkoutRemote,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/test/extension/repoSetup.ts,createBranch_test,createBranch,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/test/extension/repoSetup.ts,resetRepo_test,resetRepo,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/test/extension/repoSetup.ts,createTag_test,createTag,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/test/extension/repoSetup.ts,changeBranch_test,changeBranch,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/test/extension/repoSetup.ts,setupDefaultRepo_test,setupDefaultRepo,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/test/extension/testRunner.ts,run_test,run,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/browser/src/actions/copyText.ts,defaultFunc_test,defaultFunc,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/browser/src/middleware/logger.ts,loggerMiddleware_test,loggerMiddleware,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/browser/src/store/index.ts,configureStore_test,configureStore,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/adapter/avatar/base.ts,BaseAvatarProvider.getAvatars_test,BaseAvatarProvider.getAvatars,Failed,N/A,N/A,Transform failed with 1 error:,TransformError,
-/sandbox/repo/src/adapter/avatar/base.ts,BaseAvatarProvider.supported_test,BaseAvatarProvider.supported,Failed,N/A,N/A,Transform failed with 1 error:,TransformError,
-/sandbox/repo/src/adapter/exec/gitCommandExec.ts,GitCommandExecutor.exec_test,GitCommandExecutor.exec,Failed,N/A,N/A,Transform failed with 1 error:,TransformError,
-/sandbox/repo/src/adapter/parsers/serviceRegistry.ts,registerTypes_test,registerTypes,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/adapter/repository/factory.ts,GitServiceFactory.getIndex_test,GitServiceFactory.getIndex,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/factory.ts,GitServiceFactory.getService_test,GitServiceFactory.getService,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/factory.ts,GitServiceFactory.repositoryPicker_test,GitServiceFactory.repositoryPicker,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/factory.ts,GitServiceFactory.createGitService_test,GitServiceFactory.createGitService,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.getHashCode_test,Git.getHashCode,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.getGitRoot_test,Git.getGitRoot,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.getGitRelativePath_test,Git.getGitRelativePath,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.getHeadHashes_test,Git.getHeadHashes,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.getDetachedHash_test,Git.getDetachedHash,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.getBranches_test,Git.getBranches,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.getCurrentBranch_test,Git.getCurrentBranch,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.getAuthors_test,Git.getAuthors,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.getOriginType_test,Git.getOriginType,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.getOriginUrl_test,Git.getOriginUrl,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.getRefsContainingCommit_test,Git.getRefsContainingCommit,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.getLogEntries_test,Git.getLogEntries,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.getCommit_test,Git.getCommit,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.getCommitFile_test,Git.getCommitFile,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.getDifferences_test,Git.getDifferences,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.getPreviousCommitHashForFile_test,Git.getPreviousCommitHashForFile,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.cherryPick_test,Git.cherryPick,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.reset_test,Git.reset,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.checkout_test,Git.checkout,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.revertCommit_test,Git.revertCommit,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.createBranch_test,Git.createBranch,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.createTag_test,Git.createTag,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.removeTag_test,Git.removeTag,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.removeBranch_test,Git.removeBranch,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.removeRemoteBranch_test,Git.removeRemoteBranch,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.merge_test,Git.merge,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/git.ts,Git.rebase_test,Git.rebase,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/adapter/repository/gitArgsService.ts,GitArgsService.getCommitArgs_test,GitArgsService.getCommitArgs,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/adapter/repository/gitArgsService.ts,GitArgsService.getCommitParentHashesArgs_test,GitArgsService.getCommitParentHashesArgs,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/adapter/repository/gitArgsService.ts,GitArgsService.getCommitWithNumStatArgs_test,GitArgsService.getCommitWithNumStatArgs,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/adapter/repository/gitArgsService.ts,GitArgsService.getCommitNameStatusArgs_test,GitArgsService.getCommitNameStatusArgs,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/adapter/repository/gitArgsService.ts,GitArgsService.getCommitWithNumStatArgsForMerge_test,GitArgsService.getCommitWithNumStatArgsForMerge,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/adapter/repository/gitArgsService.ts,GitArgsService.getCommitNameStatusArgsForMerge_test,GitArgsService.getCommitNameStatusArgsForMerge,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/adapter/repository/gitArgsService.ts,GitArgsService.getObjectHashArgs_test,GitArgsService.getObjectHashArgs,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/adapter/repository/gitArgsService.ts,GitArgsService.getAuthorsArgs_test,GitArgsService.getAuthorsArgs,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/adapter/repository/gitArgsService.ts,GitArgsService.getDiffCommitWithNumStatArgs_test,GitArgsService.getDiffCommitWithNumStatArgs,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/adapter/repository/gitArgsService.ts,GitArgsService.getDiffCommitNameStatusArgs_test,GitArgsService.getDiffCommitNameStatusArgs,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/adapter/repository/gitArgsService.ts,GitArgsService.getPreviousCommitHashForFileArgs_test,GitArgsService.getPreviousCommitHashForFileArgs,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/adapter/repository/gitArgsService.ts,GitArgsService.getLogArgs_test,GitArgsService.getLogArgs,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/adapter/repository/gitRemoteService.ts,GitRemoteService.getBranchesConfiguredForPullForRemote_test,GitRemoteService.getBranchesConfiguredForPullForRemote,Failed,N/A,N/A,Cannot read properties of undefined (reading 'parse'),TypeError,
-/sandbox/repo/src/adapter/repository/gitRemoteService.ts,GitRemoteService.getOriginType_test,GitRemoteService.getOriginType,Failed,N/A,N/A,Cannot read properties of undefined (reading 'parse'),TypeError,
-/sandbox/repo/src/adapter/repository/gitRemoteService.ts,GitRemoteService.getOriginUrl_test,GitRemoteService.getOriginUrl,Failed,N/A,N/A,Cannot read properties of undefined (reading 'parse'),TypeError,
-/sandbox/repo/src/adapter/repository/serviceRegistry.ts,registerTypes_test,registerTypes,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/commit/commitViewExplorer.ts,GitCommitViewExplorerCommandHandler.hideCommitView_test,GitCommitViewExplorerCommandHandler.hideCommitView,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/commit/commitViewExplorer.ts,GitCommitViewExplorerCommandHandler.showCommitView_test,GitCommitViewExplorerCommandHandler.showCommitView,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/commit/commitViewExplorer.ts,GitCommitViewExplorerCommandHandler.showFilesView_test,GitCommitViewExplorerCommandHandler.showFilesView,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/commit/commitViewExplorer.ts,GitCommitViewExplorerCommandHandler.showFolderView_test,GitCommitViewExplorerCommandHandler.showFolderView,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/commit/compare.ts,GitCompareCommitCommandHandler.select_test,GitCompareCommitCommandHandler.select,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/commit/compare.ts,GitCompareCommitCommandHandler.compare_test,GitCompareCommitCommandHandler.compare,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/commit/compareViewExplorer.ts,GitCompareCommitViewExplorerCommandHandler.hide_test,GitCompareCommitViewExplorerCommandHandler.hide,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/commit/compareViewExplorer.ts,GitCompareCommitViewExplorerCommandHandler.show_test,GitCompareCommitViewExplorerCommandHandler.show,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/commit/compareViewExplorer.ts,GitCompareCommitViewExplorerCommandHandler.showFilesView_test,GitCompareCommitViewExplorerCommandHandler.showFilesView,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/commit/compareViewExplorer.ts,GitCompareCommitViewExplorerCommandHandler.showFolderView_test,GitCompareCommitViewExplorerCommandHandler.showFolderView,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/commit/gitCheckout.ts,GitCheckoutCommandHandler.checkoutCommit_test,GitCheckoutCommandHandler.checkoutCommit,Failed,N/A,N/A,Transform failed with 3 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/commit/gitCherryPick.ts,GitCherryPickCommandHandler.cherryPickCommit_test,GitCherryPickCommandHandler.cherryPickCommit,Failed,N/A,N/A,Transform failed with 3 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/commit/gitCommit.ts,GitCommitCommandHandler.doSomethingWithCommit_test,GitCommitCommandHandler.doSomethingWithCommit,Failed,N/A,N/A,Transform failed with 3 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/commit/gitCommit.ts,GitCommitCommandHandler.createTagFromCommit_test,GitCommitCommandHandler.createTagFromCommit,Failed,N/A,N/A,Transform failed with 3 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/commit/gitCommit.ts,GitCommitCommandHandler.createBranchFromCommit_test,GitCommitCommandHandler.createBranchFromCommit,Failed,N/A,N/A,Transform failed with 3 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/commit/gitCommit.ts,GitCommitCommandHandler.onCommitSelected_test,GitCommitCommandHandler.onCommitSelected,Failed,N/A,N/A,Transform failed with 3 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/commit/gitCommitDetails.ts,GitCommitViewDetailsCommandHandler.viewDetails_test,GitCommitViewDetailsCommandHandler.viewDetails,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/commit/gitCommitDetails.ts,GitCommitViewDetailsCommandHandler.viewCommitTree_test,GitCommitViewDetailsCommandHandler.viewCommitTree,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/commit/gitMerge.ts,GitMergeCommandHandler.merge_test,GitMergeCommandHandler.merge,Failed,N/A,N/A,Transform failed with 3 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/commit/gitRebase.ts,GitRebaseCommandHandler.rebase_test,GitRebaseCommandHandler.rebase,Failed,N/A,N/A,Transform failed with 3 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/commit/revert.ts,GitRevertCommandHandler.revertCommit_test,GitRevertCommandHandler.revertCommit,Failed,N/A,N/A,Transform failed with 3 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/file/file.ts,FileCommandHandler.openFile_test,FileCommandHandler.openFile,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/file/mimeTypes.ts,isTextFile_test,isTextFile,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commandHandlers/fileCommit/fileCompare.ts,GitCompareFileCommitCommandHandler.select_test,GitCompareFileCommitCommandHandler.select,Failed,N/A,N/A,Transform failed with 3 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/fileCommit/fileCompare.ts,GitCompareFileCommitCommandHandler.compare_test,GitCompareFileCommitCommandHandler.compare,Failed,N/A,N/A,Transform failed with 3 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/fileCommit/fileHistory.ts,GitFileHistoryCommandHandler.viewFile_test,GitFileHistoryCommandHandler.viewFile,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/fileCommit/fileHistory.ts,GitFileHistoryCommandHandler.compareFileWithWorkspace_test,GitFileHistoryCommandHandler.compareFileWithWorkspace,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/fileCommit/fileHistory.ts,GitFileHistoryCommandHandler.compareFileWithPrevious_test,GitFileHistoryCommandHandler.compareFileWithPrevious,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/fileCommit/fileHistory.ts,GitFileHistoryCommandHandler.viewPreviousFile_test,GitFileHistoryCommandHandler.viewPreviousFile,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/fileCommit/fileHistory.ts,GitFileHistoryCommandHandler.compareFileAcrossCommits_test,GitFileHistoryCommandHandler.compareFileAcrossCommits,Failed,N/A,N/A,Transform failed with 4 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/ref/gitRef.ts,GitRefCommandHandler.removeTagFromCommit_test,GitRefCommandHandler.removeTagFromCommit,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/ref/gitRef.ts,GitRefCommandHandler.removeBranchFromCommit_test,GitRefCommandHandler.removeBranchFromCommit,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/commandHandlers/ref/gitRef.ts,GitRefCommandHandler.removeRemoteFromCommit_test,GitRefCommandHandler.removeRemoteFromCommit,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/src/commands/commit/checkout.ts,CheckoutCommand.execute_test,CheckoutCommand.execute,Failed,N/A,N/A,Cannot read properties of undefined (reading 'logEntry'),TypeError,
-/sandbox/repo/src/commands/commit/cherryPick.ts,CherryPickCommand.execute_test,CherryPickCommand.execute,Failed,N/A,N/A,Cannot read properties of undefined (reading 'logEntry'),TypeError,
-/sandbox/repo/src/commands/commit/compare.ts,CompareCommand.preExecute_test,CompareCommand.preExecute,Failed,N/A,N/A,Cannot read properties of undefined (reading 'selectedCommit'),TypeError,
-/sandbox/repo/src/commands/commit/compare.ts,CompareCommand.execute_test,CompareCommand.execute,Failed,N/A,N/A,Cannot read properties of undefined (reading 'selectedCommit'),TypeError,
-/sandbox/repo/src/commands/commit/createBranch.ts,CreateBranchCommand.execute_test,CreateBranchCommand.execute,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/commit/createTag.ts,CreateTagCommand.execute_test,CreateTagCommand.execute,Failed,N/A,N/A,Cannot read properties of undefined (reading 'logEntry'),TypeError,
-/sandbox/repo/src/commands/commit/hideCommitViewExplorer.ts,HideCommitViewExplorerCommand.execute_test,HideCommitViewExplorerCommand.execute,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/commit/merge.ts,MergeCommand.execute_test,MergeCommand.execute,Failed,N/A,N/A,Cannot read properties of undefined (reading 'logEntry'),TypeError,
-/sandbox/repo/src/commands/commit/rebase.ts,RebaseCommand.execute_test,RebaseCommand.execute,Failed,N/A,N/A,Cannot read properties of undefined (reading 'logEntry'),TypeError,
-/sandbox/repo/src/commands/commit/revert.ts,RevertCommand.execute_test,RevertCommand.execute,Failed,N/A,N/A,Cannot read properties of undefined (reading 'logEntry'),TypeError,
-/sandbox/repo/src/commands/commit/selectForComparion.ts,SelectForComparison.execute_test,SelectForComparison.execute,Failed,N/A,N/A,Cannot read properties of undefined (reading 'logEntry'),TypeError,
-/sandbox/repo/src/commands/commit/viewDetails.ts,ViewDetailsCommand.preExecute_test,ViewDetailsCommand.preExecute,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/commands/commit/viewDetails.ts,ViewDetailsCommand.execute_test,ViewDetailsCommand.execute,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/fileCommit/compareFile.ts,CompareFileCommand.preExecute_test,CompareFileCommand.preExecute,Failed,N/A,N/A,Cannot read properties of undefined (reading 'selectedCommit'),TypeError,
-/sandbox/repo/src/commands/fileCommit/compareFile.ts,CompareFileCommand.execute_test,CompareFileCommand.execute,Failed,N/A,N/A,Cannot read properties of undefined (reading 'selectedCommit'),TypeError,
-/sandbox/repo/src/commands/fileCommit/compareFileAcrossCommits.ts,CompareFileWithAcrossCommitCommand.preExecute_test,CompareFileWithAcrossCommitCommand.preExecute,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/fileCommit/compareFileAcrossCommits.ts,CompareFileWithAcrossCommitCommand.execute_test,CompareFileWithAcrossCommitCommand.execute,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/fileCommit/compareFileWithPrevious.ts,CompareFileWithPreviousCommand.preExecute_test,CompareFileWithPreviousCommand.preExecute,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/fileCommit/compareFileWithPrevious.ts,CompareFileWithPreviousCommand.execute_test,CompareFileWithPreviousCommand.execute,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/fileCommit/compareFileWithWorkspace.ts,CompareFileWithWorkspaceCommand.preExecute_test,CompareFileWithWorkspaceCommand.preExecute,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/fileCommit/compareFileWithWorkspace.ts,CompareFileWithWorkspaceCommand.execute_test,CompareFileWithWorkspaceCommand.execute,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/fileCommit/fileHistory.ts,ViewFileHistoryCommand.execute_test,ViewFileHistoryCommand.execute,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/fileCommit/selectFileForComparison.ts,SelectFileForComparison.preExecute_test,SelectFileForComparison.preExecute,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/commands/fileCommit/selectFileForComparison.ts,SelectFileForComparison.execute_test,SelectFileForComparison.execute,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/fileCommit/viewFile.ts,ViewFileCommand.preExecute_test,ViewFileCommand.preExecute,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/fileCommit/viewFile.ts,ViewFileCommand.execute_test,ViewFileCommand.execute,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/fileCommit/viewPreviousFile.ts,ViewPreviousFileCommand.preExecute_test,ViewPreviousFileCommand.preExecute,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/fileCommit/viewPreviousFile.ts,ViewPreviousFileCommand.execute_test,ViewPreviousFileCommand.execute,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/test/non-extension/__mocks__/vscode-mock.ts,initialize_test,initialize,Failed,N/A,N/A,Transform failed with 5 errors:,TransformError,
-/sandbox/repo/browser/src/components/LogView/gitmojify.ts,gitmojify_test,gitmojify,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/adapter/parsers/actionDetails/parser.ts,ActionDetailsParser.parse_test,ActionDetailsParser.parse,Failed,N/A,N/A,Reflect.hasOwnMetadata is not a function,TypeError,
-/sandbox/repo/src/adapter/parsers/fileStat/parser.ts,FileStatParser.parse_test,FileStatParser.parse,Failed,N/A,N/A,Transform failed with 1 error:,TransformError,
-/sandbox/repo/src/adapter/parsers/fileStatStatus/parser.ts,FileStatStatusParser.canParse_test,FileStatStatusParser.canParse,Failed,N/A,N/A,Transform failed with 1 error:,TransformError,
-/sandbox/repo/src/adapter/parsers/fileStatStatus/parser.ts,FileStatStatusParser.parse_test,FileStatStatusParser.parse,Failed,N/A,N/A,Transform failed with 1 error:,TransformError,
-/sandbox/repo/src/adapter/parsers/log/parser.ts,LogParser.parse_test,LogParser.parse,Failed,N/A,N/A,Transform failed with 2 errors:,TransformError,
-/sandbox/repo/test/non-extension/__mocks__/vsc/telemetryReporter.ts,vscMockTelemetryReporter.sendTelemetryEvent_test,vscMockTelemetryReporter.sendTelemetryEvent,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/test/non-extension/__mocks__/vsc/uuid.ts,v4_test,v4,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/test/non-extension/__mocks__/vsc/uuid.ts,isUUID_test,isUUID,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/test/non-extension/__mocks__/vsc/uuid.ts,parse_test,parse,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/test/non-extension/__mocks__/vsc/uuid.ts,generateUuid_test,generateUuid,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/browser/src/components/LogView/BranchGraph/svgGenerator.ts,drawGitGraph_test,drawGitGraph,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/extension/extension.ts,activate_test,activate,Failed,N/A,N/A,Class extends value undefined is not a constructor or null,TypeError,
+/sandbox/repo/src/extension/extension.ts,activate_test,activate,Failed,N/A,N/A,Class extends value undefined is not a constructor or null,TypeError,N/A
 /sandbox/repo/src/extension/extension.ts,deactivate_test,deactivate,Failed,N/A,N/A,Class extends value undefined is not a constructor or null,TypeError,
-/sandbox/repo/src/server/create-logger.ts,createLogger_test,createLogger,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/utils/errors.ts,serializeErrors_test,serializeErrors,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/utils/iterables.ts,isIterable_test,isIterable,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/utils/iterables.ts,isIterableObject_test,isIterableObject,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/server/create-logger.ts,createLogger_test,createLogger,Failed,N/A,N/A,Property failed after 8 tests,Error,null
+/sandbox/repo/src/server/create-logger.ts,createLogger_test,createLogger,Failed,N/A,N/A,Property failed after 8 tests,Error,
+/sandbox/repo/src/server/create-logger.ts,createLogger_test,createLogger,Failed,N/A,N/A,Property failed after 8 tests,Error,
+/sandbox/repo/src/utils/errors.ts,serializeErrors_test,serializeErrors,Passed,N/A,N/A,N/A,N/A,[object Object]
+/sandbox/repo/src/utils/iterables.ts,isIterable_test,isIterable,Passed,N/A,N/A,N/A,N/A,"1534.7418908279524,,-3.8117536060700596e-271,6832042008981605,KzxNOhx,,.h$N,7.00133933891867e-227,true,[object Object],/nAOEv"
+/sandbox/repo/src/utils/iterables.ts,isIterableObject_test,isIterableObject,Passed,N/A,N/A,N/A,N/A,0`LUM$IR
+/sandbox/repo/src/utils/sets.ts,intersect_test,intersect,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
 /sandbox/repo/src/utils/sets.ts,intersect_test,intersect,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/test/integration/connection-manager.ts,ConnectionManager.initialize_test,ConnectionManager.initialize,Passed,N/A,N/A,N/A,N/A,
 /sandbox/repo/test/unit/server-mocks.ts,getConnection_test,getConnection,Failed,N/A,N/A,Property failed after 1 tests,Error,
@@ -289,203 +18,156 @@ FilePath,TestCaseName,FunctionName,Status,ExpectedValue,ProvidedValue,ErrorMessa
 /sandbox/repo/test/unit/server-mocks.ts,getStylelintRunner_test,getStylelintRunner,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/test/unit/server-mocks.ts,getOptions_test,getOptions,Passed,N/A,N/A,N/A,N/A,
 /sandbox/repo/test/unit/server-mocks.ts,getContext_test,getContext,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/server/modules/auto-fix.ts,AutoFixModule.onInitialize_test,AutoFixModule.onInitialize,Failed,N/A,N/A,Cannot destructure property 'context' of 'undefined' as it is undefined.,TypeError,
-/sandbox/repo/src/server/modules/auto-fix.ts,AutoFixModule.dispose_test,AutoFixModule.dispose,Failed,N/A,N/A,Cannot destructure property 'context' of 'undefined' as it is undefined.,TypeError,
-/sandbox/repo/src/server/modules/auto-fix.ts,AutoFixModule.onDidRegisterHandlers_test,AutoFixModule.onDidRegisterHandlers,Failed,N/A,N/A,Cannot destructure property 'context' of 'undefined' as it is undefined.,TypeError,
-/sandbox/repo/src/server/modules/completion.ts,CompletionModule.dispose_test,CompletionModule.dispose,Failed,N/A,N/A,Cannot destructure property 'context' of 'undefined' as it is undefined.,TypeError,
-/sandbox/repo/src/server/modules/completion.ts,CompletionModule.onInitialize_test,CompletionModule.onInitialize,Failed,N/A,N/A,Cannot destructure property 'context' of 'undefined' as it is undefined.,TypeError,
-/sandbox/repo/src/server/modules/completion.ts,CompletionModule.onDidRegisterHandlers_test,CompletionModule.onDidRegisterHandlers,Failed,N/A,N/A,Cannot destructure property 'context' of 'undefined' as it is undefined.,TypeError,
-/sandbox/repo/src/server/modules/old-stylelint-warning.ts,OldStylelintWarningModule.dispose_test,OldStylelintWarningModule.dispose,Failed,N/A,N/A,Cannot destructure property 'context' of 'undefined' as it is undefined.,TypeError,
-/sandbox/repo/src/server/modules/old-stylelint-warning.ts,OldStylelintWarningModule.onInitialize_test,OldStylelintWarningModule.onInitialize,Failed,N/A,N/A,Cannot destructure property 'context' of 'undefined' as it is undefined.,TypeError,
-/sandbox/repo/src/server/modules/old-stylelint-warning.ts,OldStylelintWarningModule.onDidRegisterHandlers_test,OldStylelintWarningModule.onDidRegisterHandlers,Failed,N/A,N/A,Cannot destructure property 'context' of 'undefined' as it is undefined.,TypeError,
-/sandbox/repo/src/server/modules/validator.ts,ValidatorModule.dispose_test,ValidatorModule.dispose,Failed,N/A,N/A,Cannot destructure property 'context' of 'undefined' as it is undefined.,TypeError,
-/sandbox/repo/src/server/modules/validator.ts,ValidatorModule.getDiagnostics_test,ValidatorModule.getDiagnostics,Failed,N/A,N/A,Cannot destructure property 'context' of 'undefined' as it is undefined.,TypeError,
-/sandbox/repo/src/server/modules/validator.ts,ValidatorModule.onInitialize_test,ValidatorModule.onInitialize,Failed,N/A,N/A,Cannot destructure property 'context' of 'undefined' as it is undefined.,TypeError,
-/sandbox/repo/src/server/modules/validator.ts,ValidatorModule.onDidRegisterHandlers_test,ValidatorModule.onDidRegisterHandlers,Failed,N/A,N/A,Cannot destructure property 'context' of 'undefined' as it is undefined.,TypeError,
+/sandbox/repo/src/server/modules/auto-fix.ts,AutoFixModule.onInitialize_test,AutoFixModule.onInitialize,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/server/modules/auto-fix.ts,AutoFixModule.dispose_test,AutoFixModule.dispose,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/server/modules/auto-fix.ts,AutoFixModule.onDidRegisterHandlers_test,AutoFixModule.onDidRegisterHandlers,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/server/modules/completion.ts,CompletionModule.dispose_test,CompletionModule.dispose,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/server/modules/completion.ts,CompletionModule.onInitialize_test,CompletionModule.onInitialize,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/server/modules/completion.ts,CompletionModule.onDidRegisterHandlers_test,CompletionModule.onDidRegisterHandlers,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/server/modules/old-stylelint-warning.ts,OldStylelintWarningModule.dispose_test,OldStylelintWarningModule.dispose,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/server/modules/old-stylelint-warning.ts,OldStylelintWarningModule.onInitialize_test,OldStylelintWarningModule.onInitialize,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/server/modules/old-stylelint-warning.ts,OldStylelintWarningModule.onDidRegisterHandlers_test,OldStylelintWarningModule.onDidRegisterHandlers,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/server/modules/validator.ts,ValidatorModule.dispose_test,ValidatorModule.dispose,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/server/modules/validator.ts,ValidatorModule.getDiagnostics_test,ValidatorModule.getDiagnostics,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/server/modules/validator.ts,ValidatorModule.onInitialize_test,ValidatorModule.onInitialize,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/server/modules/validator.ts,ValidatorModule.onDidRegisterHandlers_test,ValidatorModule.onDidRegisterHandlers,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/src/utils/documents/create-text-edits.ts,createTextEdits_test,createTextEdits,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/utils/documents/create-text-edits.ts,createTextEdits_test,createTextEdits,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/utils/documents/get-disable-type.ts,getDisableType_test,getDisableType,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
 /sandbox/repo/src/utils/documents/get-disable-type.ts,getDisableType_test,getDisableType,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/utils/documents/get-fixes.ts,getFixes_test,getFixes,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/utils/documents/get-fixes.ts,getFixes_test,getFixes,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/utils/documents/get-fixes.ts,getFixes_test,getFixes,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/src/utils/documents/get-fixes.ts,getFixes_test,getFixes,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/src/utils/documents/get-workspace-folder.ts,getWorkspaceFolder_test,getWorkspaceFolder,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/utils/documents/get-workspace-folder.ts,getWorkspaceFolder_test,getWorkspaceFolder,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/src/utils/functions/get-first-return-value.ts,getFirstReturnValue_test,getFirstReturnValue,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/utils/functions/get-first-return-value.ts,getFirstResolvedValue_test,getFirstResolvedValue,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/utils/functions/lazy-call.ts,lazyCall_test,lazyCall,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/utils/functions/lazy-call.ts,lazyCallAsync_test,lazyCallAsync,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/utils/logging/error-formatter.ts,ErrorFormatter.transform_test,ErrorFormatter.transform,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/utils/functions/get-first-return-value.ts,getFirstResolvedValue_test,getFirstResolvedValue,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/utils/functions/lazy-call.ts,lazyCall_test,lazyCall,Passed,N/A,N/A,N/A,N/A,[object Object]
+/sandbox/repo/src/utils/functions/lazy-call.ts,lazyCallAsync_test,lazyCallAsync,Passed,N/A,N/A,N/A,N/A,-4507219689509385
+/sandbox/repo/src/utils/logging/error-formatter.ts,ErrorFormatter.transform_test,ErrorFormatter.transform,Passed,N/A,N/A,N/A,N/A,[object Object]
 /sandbox/repo/src/utils/logging/language-server-formatter.ts,LanguageServerFormatter.transform_test,LanguageServerFormatter.transform,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/utils/logging/language-server-transport.ts,LanguageServerTransport.log_test,LanguageServerTransport.log,Failed,N/A,N/A,Cannot read properties of undefined (reading 'connection'),TypeError,
+/sandbox/repo/src/utils/logging/language-server-transport.ts,LanguageServerTransport.log_test,LanguageServerTransport.log,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/utils/logging/language-server-transport.ts,LanguageServerTransport.log_test,LanguageServerTransport.log,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
 /sandbox/repo/src/utils/lsp/command-manager.ts,CommandManager.dispose_test,CommandManager.dispose,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/utils/lsp/command-manager.ts,CommandManager.on_test,CommandManager.on,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/utils/lsp/command-manager.ts,CommandManager.on_test,CommandManager.on,Passed,N/A,N/A,N/A,N/A,g)KV9
+/sandbox/repo/src/utils/lsp/command-manager.ts,CommandManager.on_test,CommandManager.on,Passed,N/A,N/A,N/A,N/A,[object Object]
 /sandbox/repo/src/utils/lsp/command-manager.ts,CommandManager.register_test,CommandManager.register,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/utils/lsp/create-disable-completion-item.ts,createDisableCompletionItem_test,createDisableCompletionItem,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/utils/lsp/create-disable-completion-item.ts,createDisableCompletionItem_test,createDisableCompletionItem,Passed,N/A,N/A,N/A,N/A,"2329123005596141,\WA6Z@,,true,5071572169093931,-3124790391732124,false,-cKdvWu,-2.4485959336735793e-69,"
+/sandbox/repo/src/utils/lsp/create-disable-completion-item.ts,createDisableCompletionItem_test,createDisableCompletionItem,Passed,N/A,N/A,N/A,N/A,bS4`x x
+/sandbox/repo/src/utils/lsp/create-disable-rule-file-code-action.ts,createDisableRuleFileCodeAction_test,createDisableRuleFileCodeAction,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
 /sandbox/repo/src/utils/lsp/create-disable-rule-file-code-action.ts,createDisableRuleFileCodeAction_test,createDisableRuleFileCodeAction,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/utils/lsp/create-disable-rule-line-code-action.ts,createDisableRuleLineCodeAction_test,createDisableRuleLineCodeAction,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/utils/lsp/display-error.ts,displayError_test,displayError,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/utils/lsp/create-disable-rule-line-code-action.ts,createDisableRuleLineCodeAction_test,createDisableRuleLineCodeAction,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
+/sandbox/repo/src/utils/lsp/create-disable-rule-line-code-action.ts,createDisableRuleLineCodeAction_test,createDisableRuleLineCodeAction,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
+/sandbox/repo/src/utils/lsp/create-disable-rule-line-code-action.ts,createDisableRuleLineCodeAction_test,createDisableRuleLineCodeAction,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
+/sandbox/repo/src/utils/lsp/display-error.ts,displayError_test,displayError,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
+/sandbox/repo/src/utils/lsp/display-error.ts,displayError_test,displayError,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
 /sandbox/repo/src/utils/lsp/notification-manager.ts,NotificationManager.dispose_test,NotificationManager.dispose,Passed,N/A,N/A,N/A,N/A,
 /sandbox/repo/src/utils/lsp/notification-manager.ts,NotificationManager.on_test,NotificationManager.on,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/utils/objects/is-object.ts,isObject_test,isObject,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/utils/objects/merge-assign.ts,mergeAssign_test,mergeAssign,Failed,N/A,N/A,Property failed after 3 tests,Error,
-/sandbox/repo/src/utils/objects/merge-options-with-defaults.ts,mergeOptionsWithDefaults_test,mergeOptionsWithDefaults,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/utils/packages/find-package-root.ts,findPackageRoot_test,findPackageRoot,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/utils/stylelint/build-stylelint-options.ts,buildStylelintOptions_test,buildStylelintOptions,Failed,N/A,N/A,Property failed after 9 tests,Error,
-/sandbox/repo/src/utils/stylelint/formatting-options-to-rules.ts,formattingOptionsToRules_test,formattingOptionsToRules,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/utils/stylelint/get-disable-diagnostic-rule.ts,getDisableDiagnosticRule_test,getDisableDiagnosticRule,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/utils/stylelint/is-disable-report-rule.ts,isDisableReportRule_test,isDisableReportRule,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/utils/lsp/notification-manager.ts,NotificationManager.on_test,NotificationManager.on,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
+/sandbox/repo/src/utils/objects/is-object.ts,isObject_test,isObject,Passed,N/A,N/A,N/A,N/A,",3.888550829539124e-162,7347061197479193,2.918292009256406e-104,-9.450057705241266e-88,false,S,,-3.778173106243012e+110"
+/sandbox/repo/src/utils/objects/merge-assign.ts,mergeAssign_test,mergeAssign,Failed,N/A,N/A,Property failed after 3 tests,Error,null
+/sandbox/repo/src/utils/objects/merge-assign.ts,mergeAssign_test,mergeAssign,Failed,N/A,N/A,Property failed after 3 tests,Error,0
+/sandbox/repo/src/utils/objects/merge-assign.ts,mergeAssign_test,mergeAssign,Failed,N/A,N/A,Property failed after 3 tests,Error,[object Object]
+/sandbox/repo/src/utils/objects/merge-options-with-defaults.ts,mergeOptionsWithDefaults_test,mergeOptionsWithDefaults,Passed,N/A,N/A,N/A,N/A,"-1.3437498892697893e-17,true,-K?""jl,3.950230136069602e+224,[object Object],false,-1.370418580147521,-2.9766545612941635e-284,[object Object]"
+/sandbox/repo/src/utils/objects/merge-options-with-defaults.ts,mergeOptionsWithDefaults_test,mergeOptionsWithDefaults,Passed,N/A,N/A,N/A,N/A,[object Object]
+/sandbox/repo/src/utils/packages/find-package-root.ts,findPackageRoot_test,findPackageRoot,Passed,N/A,N/A,N/A,N/A,A$l
+/sandbox/repo/src/utils/packages/find-package-root.ts,findPackageRoot_test,findPackageRoot,Passed,N/A,N/A,N/A,N/A,1oX$y3!&
+/sandbox/repo/src/utils/stylelint/build-stylelint-options.ts,buildStylelintOptions_test,buildStylelintOptions,Passed,N/A,N/A,N/A,N/A,kG
+/sandbox/repo/src/utils/stylelint/build-stylelint-options.ts,buildStylelintOptions_test,buildStylelintOptions,Passed,N/A,N/A,N/A,N/A,"""OW"
+/sandbox/repo/src/utils/stylelint/build-stylelint-options.ts,buildStylelintOptions_test,buildStylelintOptions,Passed,N/A,N/A,N/A,N/A,[object Object]
+/sandbox/repo/src/utils/stylelint/build-stylelint-options.ts,buildStylelintOptions_test,buildStylelintOptions,Passed,N/A,N/A,N/A,N/A,[object Object]
+/sandbox/repo/src/utils/stylelint/formatting-options-to-rules.ts,formattingOptionsToRules_test,formattingOptionsToRules,Failed,N/A,N/A,Property failed after 7 tests,Error,null
+/sandbox/repo/src/utils/stylelint/get-disable-diagnostic-rule.ts,getDisableDiagnosticRule_test,getDisableDiagnosticRule,Passed,N/A,N/A,N/A,N/A,"2.693771719164875e+257,[object Object],true,"
+/sandbox/repo/src/utils/stylelint/is-disable-report-rule.ts,isDisableReportRule_test,isDisableReportRule,Passed,N/A,N/A,N/A,N/A,false
 /sandbox/repo/src/utils/stylelint/process-linter-result.ts,processLinterResult_test,processLinterResult,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/utils/stylelint/process-linter-result.ts,processLinterResult_test,processLinterResult,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
+/sandbox/repo/src/utils/stylelint/warning-to-diagnostic.ts,warningToDiagnostic_test,warningToDiagnostic,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
 /sandbox/repo/src/utils/stylelint/warning-to-diagnostic.ts,warningToDiagnostic_test,warningToDiagnostic,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/extension.ts,activate_test,activate,Failed,N/A,N/A,"Package subpath './utils/cache' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/extension.ts,deactivate_test,deactivate,Failed,N/A,N/A,"Package subpath './utils/cache' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/log.ts,init_test,init,Failed,N/A,N/A,PRODUCTION is not defined,ReferenceError,
-/sandbox/repo/src/log.ts,log_test,log,Failed,N/A,N/A,PRODUCTION is not defined,ReferenceError,
-/sandbox/repo/src/log.ts,logDebug_test,logDebug,Failed,N/A,N/A,PRODUCTION is not defined,ReferenceError,
-/sandbox/repo/src/log.ts,logError_test,logError,Failed,N/A,N/A,PRODUCTION is not defined,ReferenceError,
-/sandbox/repo/src/log.ts,revealLog_test,revealLog,Failed,N/A,N/A,PRODUCTION is not defined,ReferenceError,
-/sandbox/repo/src/api/api.ts,getClient_test,getClient,Failed,N/A,N/A,"Package subpath './commands' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/api/canReachGitHubAPI.ts,canReachGitHubAPI_test,canReachGitHubAPI,Failed,N/A,N/A,"Package subpath './utils/cache' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/api/handleSamlError.ts,handleSamlError_test,handleSamlError,Failed,N/A,N/A,"Package subpath './commands' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/auth/auth.ts,newSession_test,newSession,Failed,N/A,N/A,"Package subpath './commands' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/auth/auth.ts,getSession_test,getSession,Failed,N/A,N/A,"Package subpath './commands' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/commands/cancelWorkflowRun.ts,registerCancelWorkflowRun_test,registerCancelWorkflowRun,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/openWorkflowFile.ts,registerOpenWorkflowFile_test,registerOpenWorkflowFile,Failed,N/A,N/A,"No ""exports"" main defined in /sandbox/repo/node_modules/@actions/workflow-parser/package.json",Error,
-/sandbox/repo/src/commands/openWorkflowJobLogs.ts,registerOpenWorkflowJobLogs_test,registerOpenWorkflowJobLogs,Failed,N/A,N/A,Cannot read properties of undefined (reading 'createTextEditorDecorationType'),TypeError,
-/sandbox/repo/src/commands/openWorkflowRun.ts,registerOpenWorkflowRun_test,registerOpenWorkflowRun,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/openWorkflowStepLogs.ts,registerOpenWorkflowStepLogs_test,registerOpenWorkflowStepLogs,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/pinWorkflow.ts,registerPinWorkflow_test,registerPinWorkflow,Failed,N/A,N/A,"Package subpath './commands' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/commands/rerunWorkflowRun.ts,registerReRunWorkflowRun_test,registerReRunWorkflowRun,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/signIn.ts,registerSignIn_test,registerSignIn,Failed,N/A,N/A,"Package subpath './commands' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/commands/triggerWorkflowRun.ts,registerTriggerWorkflowRun_test,registerTriggerWorkflowRun,Failed,N/A,N/A,"Package subpath './utils/cache' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/commands/unpinWorkflow.ts,registerUnPinWorkflow_test,registerUnPinWorkflow,Failed,N/A,N/A,"Package subpath './commands' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/configuration/configuration.ts,initConfiguration_test,initConfiguration,Failed,N/A,N/A,"Package subpath './commands' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/configuration/configuration.ts,onPinnedWorkflowsChange_test,onPinnedWorkflowsChange,Failed,N/A,N/A,"Package subpath './commands' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/configuration/configuration.ts,getPinnedWorkflows_test,getPinnedWorkflows,Failed,N/A,N/A,"Package subpath './commands' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/configuration/configuration.ts,pinWorkflow_test,pinWorkflow,Failed,N/A,N/A,"Package subpath './commands' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/configuration/configuration.ts,unpinWorkflow_test,unpinWorkflow,Failed,N/A,N/A,"Package subpath './commands' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/configuration/configuration.ts,isPinnedWorkflowsRefreshEnabled_test,isPinnedWorkflowsRefreshEnabled,Failed,N/A,N/A,"Package subpath './commands' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/configuration/configuration.ts,pinnedWorkflowsRefreshInterval_test,pinnedWorkflowsRefreshInterval,Failed,N/A,N/A,"Package subpath './commands' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/configuration/configuration.ts,getRemoteName_test,getRemoteName,Failed,N/A,N/A,"Package subpath './commands' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/configuration/configuration.ts,useEnterprise_test,useEnterprise,Failed,N/A,N/A,"Package subpath './commands' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/configuration/configuration.ts,getGitHubApiUri_test,getGitHubApiUri,Failed,N/A,N/A,"Package subpath './commands' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/external/protocol.ts,Protocol.getHostName_test,Protocol.getHostName,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/external/protocol.ts,Protocol.getRepositoryName_test,Protocol.getRepositoryName,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/external/protocol.ts,Protocol.getOwnerName_test,Protocol.getOwnerName,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/external/protocol.ts,Protocol.normalizeUri_test,Protocol.normalizeUri,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/external/protocol.ts,Protocol.toString_test,Protocol.toString,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/external/protocol.ts,Protocol.update_test,Protocol.update,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/external/protocol.ts,Protocol.equals_test,Protocol.equals,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/external/ssh.ts,resolverFromConfig_test,resolverFromConfig,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/git/repository-permissions.ts,getRepositoryPermission_test,getRepositoryPermission,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/git/repository-permissions.ts,hasAdminPermission_test,hasAdminPermission,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/git/repository-permissions.ts,hasWritePermission_test,hasWritePermission,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/git/repository.ts,getGitHead_test,getGitHead,Failed,N/A,N/A,"Package subpath './utils/cache' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/git/repository.ts,getGitHubUrls_test,getGitHubUrls,Failed,N/A,N/A,"Package subpath './utils/cache' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/git/repository.ts,getGitHubContext_test,getGitHubContext,Failed,N/A,N/A,"Package subpath './utils/cache' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/git/repository.ts,resetGitHubContext_test,resetGitHubContext,Failed,N/A,N/A,"Package subpath './utils/cache' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/git/repository.ts,getGitHubContextForRepo_test,getGitHubContextForRepo,Failed,N/A,N/A,"Package subpath './utils/cache' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/git/repository.ts,getGitHubContextForWorkspaceUri_test,getGitHubContextForWorkspaceUri,Failed,N/A,N/A,"Package subpath './utils/cache' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/git/repository.ts,getGitHubContextForDocumentUri_test,getGitHubContextForDocumentUri,Failed,N/A,N/A,"Package subpath './utils/cache' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/git/repository.ts,getCurrentBranch_test,getCurrentBranch,Failed,N/A,N/A,"Package subpath './utils/cache' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/logs/foldingProvider.ts,WorkflowStepLogFoldingProvider.provideFoldingRanges_test,WorkflowStepLogFoldingProvider.provideFoldingRanges,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/logs/formatProvider.ts,updateDecorations_test,updateDecorations,Failed,N/A,N/A,Cannot read properties of undefined (reading 'createTextEditorDecorationType'),TypeError,
-/sandbox/repo/src/logs/logInfo.ts,cacheLogInfo_test,cacheLogInfo,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/logs/logInfo.ts,getLogInfo_test,getLogInfo,Failed,N/A,N/A,Property failed after 2 tests,Error,
-/sandbox/repo/src/logs/model.ts,parseLog_test,parseLog,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/logs/parser.ts,Parser.getStates_test,Parser.getStates,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/logs/parser.ts,Parser.styleKey_test,Parser.styleKey,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/logs/scheme.ts,buildLogURI_test,buildLogURI,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/logs/scheme.ts,parseUri_test,parseUri,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/logs/symbolProvider.ts,WorkflowStepLogSymbolProvider.provideDocumentSymbols_test,WorkflowStepLogSymbolProvider.provideDocumentSymbols,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/pinnedWorkflows/pinnedWorkflows.ts,initPinnedWorkflows_test,initPinnedWorkflows,Failed,N/A,N/A,"Package subpath './commands' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/secrets/index.ts,encodeSecret_test,encodeSecret,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/store/store.ts,RunStore.getRun_test,RunStore.getRun,Failed,N/A,N/A,PRODUCTION is not defined,ReferenceError,
-/sandbox/repo/src/store/store.ts,RunStore.addRun_test,RunStore.addRun,Failed,N/A,N/A,PRODUCTION is not defined,ReferenceError,
-/sandbox/repo/src/store/store.ts,RunStore.pollRun_test,RunStore.pollRun,Failed,N/A,N/A,PRODUCTION is not defined,ReferenceError,
-/sandbox/repo/src/store/workflowRun.ts,WorkflowRun.attempts_test,WorkflowRun.attempts,Failed,N/A,N/A,PRODUCTION is not defined,ReferenceError,
-/sandbox/repo/src/tracker/workflowDocumentTracker.ts,initWorkflowDocumentTracking_test,initWorkflowDocumentTracking,Failed,N/A,N/A,Cannot read properties of undefined (reading 'createTextEditorDecorationType'),TypeError,
-/sandbox/repo/src/tracker/workspaceTracker.ts,initWorkspaceChangeTracker_test,initWorkspaceChangeTracker,Failed,N/A,N/A,"Package subpath './utils/cache' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/treeViews/currentBranch.ts,CurrentBranchTreeProvider.getTreeItem_test,CurrentBranchTreeProvider.getTreeItem,Failed,N/A,N/A,"Package subpath './utils/cache' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/treeViews/icons.ts,initResources_test,initResources,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/treeViews/icons.ts,getAbsoluteIconPath_test,getAbsoluteIconPath,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/treeViews/icons.ts,getIconForWorkflowRun_test,getIconForWorkflowRun,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/treeViews/icons.ts,getIconForWorkflowStep_test,getIconForWorkflowStep,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/treeViews/icons.ts,getCodIconForWorkflowRun_test,getCodIconForWorkflowRun,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/treeViews/settings.ts,SettingsTreeProvider.getTreeItem_test,SettingsTreeProvider.getTreeItem,Failed,N/A,N/A,"Package subpath './utils/cache' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/treeViews/treeViews.ts,initTreeViews_test,initTreeViews,Failed,N/A,N/A,"Package subpath './utils/cache' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/treeViews/workflows.ts,WorkflowsTreeProvider.getTreeItem_test,WorkflowsTreeProvider.getTreeItem,Failed,N/A,N/A,"Package subpath './utils/cache' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/workflow/languageServer.ts,initLanguageServer_test,initLanguageServer,Failed,N/A,N/A,"Package subpath './commands' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/workflow/languageServer.ts,deactivateLanguageServer_test,deactivateLanguageServer,Failed,N/A,N/A,"Package subpath './commands' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/workflow/languageServer.ts,executeCacheClearCommand_test,executeCacheClearCommand,Failed,N/A,N/A,"Package subpath './commands' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/workflow/workflow.ts,getContextStringForWorkflow_test,getContextStringForWorkflow,Failed,N/A,N/A,"No ""exports"" main defined in /sandbox/repo/node_modules/@actions/workflow-parser/package.json",Error,
-/sandbox/repo/src/workflow/workflow.ts,getWorkflowUri_test,getWorkflowUri,Failed,N/A,N/A,"No ""exports"" main defined in /sandbox/repo/node_modules/@actions/workflow-parser/package.json",Error,
-/sandbox/repo/src/workflow/workflow.ts,parseWorkflowFile_test,parseWorkflowFile,Failed,N/A,N/A,"No ""exports"" main defined in /sandbox/repo/node_modules/@actions/workflow-parser/package.json",Error,
-/sandbox/repo/src/commands/secrets/addSecret.ts,registerAddSecret_test,registerAddSecret,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/secrets/addSecret.ts,createOrUpdateRepoSecret_test,createOrUpdateRepoSecret,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/secrets/addSecret.ts,createOrUpdateEnvSecret_test,createOrUpdateEnvSecret,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/secrets/copySecret.ts,registerCopySecret_test,registerCopySecret,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/secrets/deleteSecret.ts,registerDeleteSecret_test,registerDeleteSecret,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/secrets/updateSecret.ts,registerUpdateSecret_test,registerUpdateSecret,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/variables/addVariable.ts,registerAddVariable_test,registerAddVariable,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/variables/copyVariable.ts,registerCopyVariable_test,registerCopyVariable,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/variables/deleteVariable.ts,registerDeleteVariable_test,registerDeleteVariable,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/commands/variables/updateVariable.ts,registerUpdateVariable_test,registerUpdateVariable,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/treeViews/settings/environmentNode.ts,EnvironmentNode.getNodes_test,EnvironmentNode.getNodes,Failed,N/A,N/A,Class extends value undefined is not a constructor or null,TypeError,
-/sandbox/repo/src/treeViews/settings/settingsRepoNode.ts,getSettingNodes_test,getSettingNodes,Failed,N/A,N/A,Class extends value undefined is not a constructor or null,TypeError,
-/sandbox/repo/src/treeViews/settings/settingsRepoNode.ts,SettingsRepoNode.getSettings_test,SettingsRepoNode.getSettings,Failed,N/A,N/A,Class extends value undefined is not a constructor or null,TypeError,
-/sandbox/repo/src/treeViews/shared/attemptNode.ts,AttemptNode.getTooltip_test,AttemptNode.getTooltip,Failed,N/A,N/A,Class extends value undefined is not a constructor or null,TypeError,
-/sandbox/repo/src/treeViews/shared/runTooltipHelper.ts,getStatusString_test,getStatusString,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/treeViews/shared/runTooltipHelper.ts,getEventString_test,getEventString,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/treeViews/shared/workflowJobNode.ts,WorkflowJobNode.hasSteps_test,WorkflowJobNode.hasSteps,Failed,N/A,N/A,Class extends value undefined is not a constructor or null,TypeError,
-/sandbox/repo/src/treeViews/shared/workflowJobNode.ts,WorkflowJobNode.getSteps_test,WorkflowJobNode.getSteps,Failed,N/A,N/A,Class extends value undefined is not a constructor or null,TypeError,
-/sandbox/repo/src/treeViews/shared/workflowRunNode.ts,WorkflowRunNode.updateRun_test,WorkflowRunNode.updateRun,Failed,N/A,N/A,Class extends value undefined is not a constructor or null,TypeError,
-/sandbox/repo/src/treeViews/shared/workflowRunNode.ts,WorkflowRunNode.getTooltip_test,WorkflowRunNode.getTooltip,Failed,N/A,N/A,Class extends value undefined is not a constructor or null,TypeError,
-/sandbox/repo/src/treeViews/workflows/workflowNode.ts,WorkflowNode.updateContextValue_test,WorkflowNode.updateContextValue,Failed,N/A,N/A,"Package subpath './commands' is not defined by ""exports"" in /sandbox/repo/node_modules/@actions/languageserver/package.json",Error,
-/sandbox/repo/src/treeViews/workflows/workflowsRepoNode.ts,getWorkflowNodes_test,getWorkflowNodes,Failed,N/A,N/A,PRODUCTION is not defined,ReferenceError,
 /sandbox/repo/src/extension.ts,activate_test,activate,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/src/extension.ts,deactivate_test,deactivate,Passed,N/A,N/A,N/A,N/A,
 /sandbox/repo/src/errors.ts,attributePathNotExist_test,attributePathNotExist,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/errors.ts,attributePathNotExist_test,attributePathNotExist,Passed,N/A,N/A,N/A,N/A,e7cqr
+/sandbox/repo/src/errors.ts,attributePathRelative_test,attributePathRelative,Passed,N/A,N/A,N/A,N/A,V@>iF
 /sandbox/repo/src/errors.ts,attributePathRelative_test,attributePathRelative,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/errors.ts,withInfoLink_test,withInfoLink,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/errors.ts,withInfoLink_test,withInfoLink,Passed,N/A,N/A,N/A,N/A,-2147483648
+/sandbox/repo/src/errors.ts,withInfoLink_test,withInfoLink,Passed,N/A,N/A,N/A,N/A,TXLU
+/sandbox/repo/src/errors.ts,withInfoLink_test,withInfoLink,Passed,N/A,N/A,N/A,N/A,710976581013569
+/sandbox/repo/src/errors.ts,withInfoLink_test,withInfoLink,Passed,N/A,N/A,N/A,N/A,-326355972
 /sandbox/repo/src/errors.ts,setValueNotSupported_test,setValueNotSupported,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/errors.ts,errorFromEvaluate_test,errorFromEvaluate,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/errors.ts,errorFromEvaluate_test,errorFromEvaluate,Passed,N/A,N/A,N/A,N/A, %
 /sandbox/repo/src/errors.ts,sourceRequestIllegalHandle_test,sourceRequestIllegalHandle,Passed,N/A,N/A,N/A,N/A,
 /sandbox/repo/src/errors.ts,sourceRequestCouldNotRetrieveContent_test,sourceRequestCouldNotRetrieveContent,Passed,N/A,N/A,N/A,N/A,
 /sandbox/repo/src/errors.ts,pathFormat_test,pathFormat,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/errors.ts,runtimeConnectionTimeout_test,runtimeConnectionTimeout,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/errors.ts,runtimeConnectionTimeout_test,runtimeConnectionTimeout,Passed,N/A,N/A,N/A,N/A,-507375586
+/sandbox/repo/src/errors.ts,runtimeConnectionTimeout_test,runtimeConnectionTimeout,Passed,N/A,N/A,N/A,N/A,T[\M}
 /sandbox/repo/src/errors.ts,stackFrameNotValid_test,stackFrameNotValid,Passed,N/A,N/A,N/A,N/A,
 /sandbox/repo/src/errors.ts,noCallStackAvailable_test,noCallStackAvailable,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/errors.ts,invalidThread_test,invalidThread,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/errors.ts,invalidThread_test,invalidThread,Passed,N/A,N/A,N/A,N/A,1920048138
 /sandbox/repo/src/errors.ts,exceptionInfoRequestError_test,exceptionInfoRequestError,Passed,N/A,N/A,N/A,N/A,
 /sandbox/repo/src/errors.ts,noStoredException_test,noStoredException,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/errors.ts,failedToReadPortFromUserDataDir_test,failedToReadPortFromUserDataDir,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/errors.ts,activePortFileContentsInvalid_test,activePortFileContentsInvalid,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/executionTimingsReporter.ts,StepProgressEventsEmitter.emitStepStarted_test,StepProgressEventsEmitter.emitStepStarted,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/executionTimingsReporter.ts,StepProgressEventsEmitter.emitMilestoneReached_test,StepProgressEventsEmitter.emitMilestoneReached,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/executionTimingsReporter.ts,StepProgressEventsEmitter.emitStepCompleted_test,StepProgressEventsEmitter.emitStepCompleted,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/executionTimingsReporter.ts,StepProgressEventsEmitter.emitRequestCompleted_test,StepProgressEventsEmitter.emitRequestCompleted,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/errors.ts,failedToReadPortFromUserDataDir_test,failedToReadPortFromUserDataDir,Passed,N/A,N/A,N/A,N/A,6j1vzx*s
+/sandbox/repo/src/errors.ts,failedToReadPortFromUserDataDir_test,failedToReadPortFromUserDataDir,Passed,N/A,N/A,N/A,N/A,"~#*8""\,,KK"
+/sandbox/repo/src/errors.ts,activePortFileContentsInvalid_test,activePortFileContentsInvalid,Passed,N/A,N/A,N/A,N/A,"OruPN,),>"
+/sandbox/repo/src/errors.ts,activePortFileContentsInvalid_test,activePortFileContentsInvalid,Passed,N/A,N/A,N/A,N/A,#C+
+/sandbox/repo/src/executionTimingsReporter.ts,StepProgressEventsEmitter.emitStepStarted_test,StepProgressEventsEmitter.emitStepStarted,Passed,N/A,N/A,N/A,N/A,=shA>3wiE+
+/sandbox/repo/src/executionTimingsReporter.ts,StepProgressEventsEmitter.emitMilestoneReached_test,StepProgressEventsEmitter.emitMilestoneReached,Passed,N/A,N/A,N/A,N/A,E\B
+/sandbox/repo/src/executionTimingsReporter.ts,StepProgressEventsEmitter.emitStepCompleted_test,StepProgressEventsEmitter.emitStepCompleted,Passed,N/A,N/A,N/A,N/A,$>1`|(0D`
+/sandbox/repo/src/executionTimingsReporter.ts,StepProgressEventsEmitter.emitRequestCompleted_test,StepProgressEventsEmitter.emitRequestCompleted,Passed,N/A,N/A,N/A,N/A,;#QE
+/sandbox/repo/src/executionTimingsReporter.ts,StepProgressEventsEmitter.emitRequestCompleted_test,StepProgressEventsEmitter.emitRequestCompleted,Passed,N/A,N/A,N/A,N/A,-1169982915
+/sandbox/repo/src/executionTimingsReporter.ts,StepProgressEventsEmitter.emitRequestCompleted_test,StepProgressEventsEmitter.emitRequestCompleted,Passed,N/A,N/A,N/A,N/A,2
+/sandbox/repo/src/executionTimingsReporter.ts,StepProgressEventsEmitter.on_test,StepProgressEventsEmitter.on,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/src/executionTimingsReporter.ts,StepProgressEventsEmitter.on_test,StepProgressEventsEmitter.on,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/src/executionTimingsReporter.ts,StepProgressEventsEmitter.removeListener_test,StepProgressEventsEmitter.removeListener,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/executionTimingsReporter.ts,StepProgressEventsEmitter.removeListener_test,StepProgressEventsEmitter.removeListener,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/src/executionTimingsReporter.ts,ExecutionTimingsReporter.generateReport_test,ExecutionTimingsReporter.generateReport,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/executionTimingsReporter.ts,ExecutionTimingsReporter.recordRequestCompleted_test,ExecutionTimingsReporter.recordRequestCompleted,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/executionTimingsReporter.ts,ExecutionTimingsReporter.subscribeTo_test,ExecutionTimingsReporter.subscribeTo,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/nullLogger.ts,NullLogger.log_test,NullLogger.log,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/nullLogger.ts,NullLogger.verbose_test,NullLogger.verbose,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/nullLogger.ts,NullLogger.warn_test,NullLogger.warn,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/nullLogger.ts,NullLogger.error_test,NullLogger.error,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/remoteMapper.ts,mapRemoteClientToInternalPath_test,mapRemoteClientToInternalPath,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/remoteMapper.ts,mapInternalSourceToRemoteClient_test,mapInternalSourceToRemoteClient,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/remoteMapper.ts,isInternalRemotePath_test,isInternalRemotePath,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/executionTimingsReporter.ts,ExecutionTimingsReporter.recordRequestCompleted_test,ExecutionTimingsReporter.recordRequestCompleted,Passed,N/A,N/A,N/A,N/A,&I~;\N{/
+/sandbox/repo/src/executionTimingsReporter.ts,ExecutionTimingsReporter.recordRequestCompleted_test,ExecutionTimingsReporter.recordRequestCompleted,Passed,N/A,N/A,N/A,N/A,21
+/sandbox/repo/src/executionTimingsReporter.ts,ExecutionTimingsReporter.recordRequestCompleted_test,ExecutionTimingsReporter.recordRequestCompleted,Passed,N/A,N/A,N/A,N/A,586590701
+/sandbox/repo/src/executionTimingsReporter.ts,ExecutionTimingsReporter.subscribeTo_test,ExecutionTimingsReporter.subscribeTo,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
+/sandbox/repo/src/nullLogger.ts,NullLogger.log_test,NullLogger.log,Passed,N/A,N/A,N/A,N/A,applyn
+/sandbox/repo/src/nullLogger.ts,NullLogger.log_test,NullLogger.log,Passed,N/A,N/A,N/A,N/A,null
+/sandbox/repo/src/nullLogger.ts,NullLogger.verbose_test,NullLogger.verbose,Passed,N/A,N/A,N/A,N/A,AvR@~J`
+/sandbox/repo/src/nullLogger.ts,NullLogger.warn_test,NullLogger.warn,Passed,N/A,N/A,N/A,N/A,.
+/sandbox/repo/src/nullLogger.ts,NullLogger.error_test,NullLogger.error,Passed,N/A,N/A,N/A,N/A,rI!8_p[G
+/sandbox/repo/src/remoteMapper.ts,mapRemoteClientToInternalPath_test,mapRemoteClientToInternalPath,Passed,N/A,N/A,N/A,N/A,/R#>3[+oC}
+/sandbox/repo/src/remoteMapper.ts,mapInternalSourceToRemoteClient_test,mapInternalSourceToRemoteClient,Passed,N/A,N/A,N/A,N/A,936830634696673900000
+/sandbox/repo/src/remoteMapper.ts,mapInternalSourceToRemoteClient_test,mapInternalSourceToRemoteClient,Passed,N/A,N/A,N/A,N/A,)
+/sandbox/repo/src/remoteMapper.ts,isInternalRemotePath_test,isInternalRemotePath,Passed,N/A,N/A,N/A,N/A,VQ:Y>vk
 /sandbox/repo/test/testUtils.ts,setupUnhandledRejectionListener_test,setupUnhandledRejectionListener,Passed,N/A,N/A,N/A,N/A,
 /sandbox/repo/test/testUtils.ts,removeUnhandledRejectionListener_test,removeUnhandledRejectionListener,Passed,N/A,N/A,N/A,N/A,
 /sandbox/repo/test/testUtils.ts,getStackTraceResponseBody_test,getStackTraceResponseBody,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/test/testUtils.ts,getStackTraceResponseBody_test,getStackTraceResponseBody,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
+/sandbox/repo/test/testUtils.ts,getStackTraceResponseBody_test,getStackTraceResponseBody,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/test/testUtils.ts,getStackTraceResponseBody_test,getStackTraceResponseBody,Failed,N/A,N/A,Property failed after 1 tests,Error,false
 /sandbox/repo/test/testUtils.ts,registerWin32Mocks_test,registerWin32Mocks,Passed,N/A,N/A,N/A,N/A,
 /sandbox/repo/test/testUtils.ts,registerOSXMocks_test,registerOSXMocks,Passed,N/A,N/A,N/A,N/A,
 /sandbox/repo/test/testUtils.ts,registerLocMocks_test,registerLocMocks,Passed,N/A,N/A,N/A,N/A,
 /sandbox/repo/test/testUtils.ts,pathResolve_test,pathResolve,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/test/testUtils.ts,registerMockReadFile_test,registerMockReadFile,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/test/testUtils.ts,registerMockReadFile_test,registerMockReadFile,Passed,N/A,N/A,N/A,N/A,ik]?_Ka
 /sandbox/repo/test/testUtils.ts,registerMockGetURL_test,registerMockGetURL,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/test/testUtils.ts,registerMockGetURL_test,registerMockGetURL,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/test/testUtils.ts,registerMockGetURL_test,registerMockGetURL,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/test/testUtils.ts,registerMockGetURL_test,registerMockGetURL,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/test/testUtils.ts,registerMockGetURL_test,registerMockGetURL,Failed,N/A,N/A,Property failed after 1 tests,Error,false
+/sandbox/repo/test/testUtils.ts,registerMockGetURLFail_test,registerMockGetURLFail,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/test/testUtils.ts,registerMockGetURLFail_test,registerMockGetURLFail,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/test/testUtils.ts,registerMockGetURLFail_test,registerMockGetURLFail,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/test/testUtils.ts,registerMockGetURLFail_test,registerMockGetURLFail,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/test/testUtils.ts,assertPromiseRejected_test,assertPromiseRejected,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/test/testUtils.ts,assertFail_test,assertFail,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/testSupport/src/debugClient.ts,setBreakpointOnStart_test,setBreakpointOnStart,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,
-/sandbox/repo/testSupport/src/debugClient.ts,setBreakpoint_test,setBreakpoint,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,
+/sandbox/repo/testSupport/src/debugClient.ts,setBreakpointOnStart_test,setBreakpointOnStart,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,N/A
+/sandbox/repo/testSupport/src/debugClient.ts,setBreakpointOnStart_test,setBreakpointOnStart,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,N/A
+/sandbox/repo/testSupport/src/debugClient.ts,setBreakpointOnStart_test,setBreakpointOnStart,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,N/A
+/sandbox/repo/testSupport/src/debugClient.ts,setBreakpointOnStart_test,setBreakpointOnStart,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,N/A
+/sandbox/repo/testSupport/src/debugClient.ts,setBreakpointOnStart_test,setBreakpointOnStart,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,N/A
+/sandbox/repo/testSupport/src/debugClient.ts,setBreakpointOnStart_test,setBreakpointOnStart,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,N/A
+/sandbox/repo/testSupport/src/debugClient.ts,setBreakpoint_test,setBreakpoint,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,N/A
+/sandbox/repo/testSupport/src/debugClient.ts,setBreakpoint_test,setBreakpoint,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,N/A
+/sandbox/repo/testSupport/src/debugClient.ts,setBreakpoint_test,setBreakpoint,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,N/A
+/sandbox/repo/testSupport/src/debugClient.ts,setBreakpoint_test,setBreakpoint,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,N/A
+/sandbox/repo/testSupport/src/debugClient.ts,setBreakpoint_test,setBreakpoint,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,N/A
+/sandbox/repo/testSupport/src/debugClient.ts,setBreakpoint_test,setBreakpoint,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,N/A
 /sandbox/repo/testSupport/src/debugClient.ts,ExtendedDebugClient.continueRequest_test,ExtendedDebugClient.continueRequest,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,
 /sandbox/repo/testSupport/src/debugClient.ts,ExtendedDebugClient.nextRequest_test,ExtendedDebugClient.nextRequest,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,
 /sandbox/repo/testSupport/src/debugClient.ts,ExtendedDebugClient.stepOutRequest_test,ExtendedDebugClient.stepOutRequest,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,
@@ -495,259 +177,422 @@ FilePath,TestCaseName,FunctionName,Status,ExpectedValue,ProvidedValue,ErrorMessa
 /sandbox/repo/testSupport/src/debugClient.ts,ExtendedDebugClient.nextAndStop_test,ExtendedDebugClient.nextAndStop,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,
 /sandbox/repo/testSupport/src/debugClient.ts,ExtendedDebugClient.stepOutAndStop_test,ExtendedDebugClient.stepOutAndStop,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,
 /sandbox/repo/testSupport/src/debugClient.ts,ExtendedDebugClient.stepInAndStop_test,ExtendedDebugClient.stepInAndStop,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,
-/sandbox/repo/testSupport/src/debugClient.ts,ExtendedDebugClient.waitForEvent_test,ExtendedDebugClient.waitForEvent,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,
-/sandbox/repo/testSupport/src/debugClient.ts,ExtendedDebugClient.hitBreakpointUnverified_test,ExtendedDebugClient.hitBreakpointUnverified,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,
-/sandbox/repo/testSupport/src/testSetup.ts,setup_test,setup,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,
+/sandbox/repo/testSupport/src/debugClient.ts,ExtendedDebugClient.waitForEvent_test,ExtendedDebugClient.waitForEvent,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,N/A
+/sandbox/repo/testSupport/src/debugClient.ts,ExtendedDebugClient.hitBreakpointUnverified_test,ExtendedDebugClient.hitBreakpointUnverified,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,N/A
+/sandbox/repo/testSupport/src/debugClient.ts,ExtendedDebugClient.hitBreakpointUnverified_test,ExtendedDebugClient.hitBreakpointUnverified,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,N/A
+/sandbox/repo/testSupport/src/debugClient.ts,ExtendedDebugClient.hitBreakpointUnverified_test,ExtendedDebugClient.hitBreakpointUnverified,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,N/A
+/sandbox/repo/testSupport/src/testSetup.ts,setup_test,setup,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,N/A
 /sandbox/repo/testSupport/src/testSetup.ts,teardown_test,teardown,Failed,N/A,N/A,Cannot find module 'vscode-debugadapter-testsupport',Error,
-/sandbox/repo/src/chrome/breakOnLoadHelper.ts,BreakOnLoadHelper.validateStrategy_test,BreakOnLoadHelper.validateStrategy,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/breakOnLoadHelper.ts,BreakOnLoadHelper.setBrowserVersion_test,BreakOnLoadHelper.setBrowserVersion,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/breakOnLoadHelper.ts,BreakOnLoadHelper.handleOnPaused_test,BreakOnLoadHelper.handleOnPaused,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/breakOnLoadHelper.ts,BreakOnLoadHelper.handleAddBreakpoints_test,BreakOnLoadHelper.handleAddBreakpoints,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/breakOnLoadHelper.ts,BreakOnLoadHelper.shouldResolvePendingBPs_test,BreakOnLoadHelper.shouldResolvePendingBPs,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
+/sandbox/repo/src/chrome/breakOnLoadHelper.ts,BreakOnLoadHelper.validateStrategy_test,BreakOnLoadHelper.validateStrategy,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/breakOnLoadHelper.ts,BreakOnLoadHelper.setBrowserVersion_test,BreakOnLoadHelper.setBrowserVersion,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/breakOnLoadHelper.ts,BreakOnLoadHelper.handleOnPaused_test,BreakOnLoadHelper.handleOnPaused,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/breakOnLoadHelper.ts,BreakOnLoadHelper.handleAddBreakpoints_test,BreakOnLoadHelper.handleAddBreakpoints,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/breakOnLoadHelper.ts,BreakOnLoadHelper.handleAddBreakpoints_test,BreakOnLoadHelper.handleAddBreakpoints,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/breakOnLoadHelper.ts,BreakOnLoadHelper.shouldResolvePendingBPs_test,BreakOnLoadHelper.shouldResolvePendingBPs,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
 /sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.reset_test,Breakpoints.reset,Passed,N/A,N/A,N/A,N/A,
 /sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.setBreakpoints_test,Breakpoints.setBreakpoints,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.setBreakpoints_test,Breakpoints.setBreakpoints,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.setBreakpoints_test,Breakpoints.setBreakpoints,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.setBreakpoints_test,Breakpoints.setBreakpoints,Failed,N/A,N/A,Property failed after 1 tests,Error,0
 /sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.getBreakpointsLocations_test,Breakpoints.getBreakpointsLocations,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.onBreakpointResolved_test,Breakpoints.onBreakpointResolved,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.getBreakpointsLocations_test,Breakpoints.getBreakpointsLocations,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.getBreakpointsLocations_test,Breakpoints.getBreakpointsLocations,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.onBreakpointResolved_test,Breakpoints.onBreakpointResolved,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.onBreakpointResolved_test,Breakpoints.onBreakpointResolved,Failed,N/A,N/A,Property failed after 1 tests,Error,false
+/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.handleScriptParsed_test,Breakpoints.handleScriptParsed,Passed,N/A,N/A,N/A,N/A,"X,wM8vDD"
+/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.handleScriptParsed_test,Breakpoints.handleScriptParsed,Passed,N/A,N/A,N/A,N/A,"GIG.*XL1,-2.2233243815170887e-308,true,true,6316850407786221,_T$2,true,-4029803482410985,false"
+/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.handleScriptParsed_test,Breakpoints.handleScriptParsed,Passed,N/A,N/A,N/A,N/A,*  |V^&fF
 /sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.handleScriptParsed_test,Breakpoints.handleScriptParsed,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.resolvePendingBPs_test,Breakpoints.resolvePendingBPs,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.resolvePendingBreakpoint_test,Breakpoints.resolvePendingBreakpoint,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.resolvePendingBPs_test,Breakpoints.resolvePendingBPs,Passed,N/A,N/A,N/A,N/A,L&
+/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.resolvePendingBPs_test,Breakpoints.resolvePendingBPs,Passed,N/A,N/A,N/A,N/A,U1@[xy
+/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.resolvePendingBreakpoint_test,Breakpoints.resolvePendingBreakpoint,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
+/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.resolvePendingBreakpoint_test,Breakpoints.resolvePendingBreakpoint,Failed,N/A,N/A,Property failed after 1 tests,Error,0
 /sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.handleHitCountBreakpoints_test,Breakpoints.handleHitCountBreakpoints,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.setTargetFilter_test,ChromeConnection.setTargetFilter,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.attach_test,ChromeConnection.attach,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.attachToWebsocketUrl_test,ChromeConnection.attachToWebsocketUrl,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.getAllTargets_test,ChromeConnection.getAllTargets,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
+/sandbox/repo/src/chrome/breakpoints.ts,Breakpoints.handleHitCountBreakpoints_test,Breakpoints.handleHitCountBreakpoints,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
+/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.setTargetFilter_test,ChromeConnection.setTargetFilter,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.attach_test,ChromeConnection.attach,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.attach_test,ChromeConnection.attach,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.attach_test,ChromeConnection.attach,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.attach_test,ChromeConnection.attach,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.attach_test,ChromeConnection.attach,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.attachToWebsocketUrl_test,ChromeConnection.attachToWebsocketUrl,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.attachToWebsocketUrl_test,ChromeConnection.attachToWebsocketUrl,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.getAllTargets_test,ChromeConnection.getAllTargets,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.getAllTargets_test,ChromeConnection.getAllTargets,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.getAllTargets_test,ChromeConnection.getAllTargets,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.getAllTargets_test,ChromeConnection.getAllTargets,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
 /sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.run_test,ChromeConnection.run,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
 /sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.close_test,ChromeConnection.close,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.onClose_test,ChromeConnection.onClose,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.initialize_test,ChromeDebugAdapter.initialize,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
+/sandbox/repo/src/chrome/chromeConnection.ts,ChromeConnection.onClose_test,ChromeConnection.onClose,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.initialize_test,ChromeDebugAdapter.initialize,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
 /sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.configurationDone_test,ChromeDebugAdapter.configurationDone,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.launch_test,ChromeDebugAdapter.launch,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.attach_test,ChromeDebugAdapter.attach,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.launch_test,ChromeDebugAdapter.launch,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.launch_test,ChromeDebugAdapter.launch,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.attach_test,ChromeDebugAdapter.attach,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
 /sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.shutdown_test,ChromeDebugAdapter.shutdown,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.doAfterProcessingSourceEvents_test,ChromeDebugAdapter.doAfterProcessingSourceEvents,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.exceptionInfo_test,ChromeDebugAdapter.exceptionInfo,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.getBreakpointsResolvedDefer_test,ChromeDebugAdapter.getBreakpointsResolvedDefer,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.doAfterProcessingSourceEvents_test,ChromeDebugAdapter.doAfterProcessingSourceEvents,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.exceptionInfo_test,ChromeDebugAdapter.exceptionInfo,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.getBreakpointsResolvedDefer_test,ChromeDebugAdapter.getBreakpointsResolvedDefer,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
 /sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.toggleSmartStep_test,ChromeDebugAdapter.toggleSmartStep,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.toggleSkipFileStatus_test,ChromeDebugAdapter.toggleSkipFileStatus,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.toggleSkipFileStatus_test,ChromeDebugAdapter.toggleSkipFileStatus,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
 /sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.loadedSources_test,ChromeDebugAdapter.loadedSources,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.disconnect_test,ChromeDebugAdapter.disconnect,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.setBreakpoints_test,ChromeDebugAdapter.setBreakpoints,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.setExceptionBreakpoints_test,ChromeDebugAdapter.setExceptionBreakpoints,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.continue_test,ChromeDebugAdapter.continue,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.disconnect_test,ChromeDebugAdapter.disconnect,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.setBreakpoints_test,ChromeDebugAdapter.setBreakpoints,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.setBreakpoints_test,ChromeDebugAdapter.setBreakpoints,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.setBreakpoints_test,ChromeDebugAdapter.setBreakpoints,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.setBreakpoints_test,ChromeDebugAdapter.setBreakpoints,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.setExceptionBreakpoints_test,ChromeDebugAdapter.setExceptionBreakpoints,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.continue_test,ChromeDebugAdapter.continue,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
 /sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.next_test,ChromeDebugAdapter.next,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.stepIn_test,ChromeDebugAdapter.stepIn,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.stepIn_test,ChromeDebugAdapter.stepIn,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
 /sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.stepOut_test,ChromeDebugAdapter.stepOut,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
 /sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.stepBack_test,ChromeDebugAdapter.stepBack,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
 /sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.reverseContinue_test,ChromeDebugAdapter.reverseContinue,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
 /sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.pause_test,ChromeDebugAdapter.pause,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.stackTrace_test,ChromeDebugAdapter.stackTrace,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.realPathToDisplayPath_test,ChromeDebugAdapter.realPathToDisplayPath,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.displayPathToRealPath_test,ChromeDebugAdapter.displayPathToRealPath,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.scopes_test,ChromeDebugAdapter.scopes,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.variables_test,ChromeDebugAdapter.variables,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.source_test,ChromeDebugAdapter.source,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.stackTrace_test,ChromeDebugAdapter.stackTrace,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.realPathToDisplayPath_test,ChromeDebugAdapter.realPathToDisplayPath,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.displayPathToRealPath_test,ChromeDebugAdapter.displayPathToRealPath,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.scopes_test,ChromeDebugAdapter.scopes,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.variables_test,ChromeDebugAdapter.variables,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.source_test,ChromeDebugAdapter.source,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
 /sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.threads_test,ChromeDebugAdapter.threads,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.evaluate_test,ChromeDebugAdapter.evaluate,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.setVariable_test,ChromeDebugAdapter.setVariable,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.restartFrame_test,ChromeDebugAdapter.restartFrame,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.completions_test,ChromeDebugAdapter.completions,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.breakpointLocations_test,ChromeDebugAdapter.breakpointLocations,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/chromeDebugSession.ts,ChromeDebugSession.getSession_test,ChromeDebugSession.getSession,Failed,N/A,N/A,Cannot read properties of undefined (reading 'logFilePath'),TypeError,
-/sandbox/repo/src/chrome/chromeDebugSession.ts,ChromeDebugSession.reportTimingsWhileStartingUpIfNeeded_test,ChromeDebugSession.reportTimingsWhileStartingUpIfNeeded,Failed,N/A,N/A,Cannot read properties of undefined (reading 'logFilePath'),TypeError,
-/sandbox/repo/src/chrome/chromeDebugSession.ts,ChromeDebugSession.shutdown_test,ChromeDebugSession.shutdown,Failed,N/A,N/A,Cannot read properties of undefined (reading 'logFilePath'),TypeError,
-/sandbox/repo/src/chrome/chromeDebugSession.ts,ChromeDebugSession.sendResponse_test,ChromeDebugSession.sendResponse,Failed,N/A,N/A,Cannot read properties of undefined (reading 'logFilePath'),TypeError,
-/sandbox/repo/src/chrome/chromeTargetDiscoveryStrategy.ts,removeTitleProperty_test,removeTitleProperty,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.evaluate_test,ChromeDebugAdapter.evaluate,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.setVariable_test,ChromeDebugAdapter.setVariable,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.restartFrame_test,ChromeDebugAdapter.restartFrame,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.completions_test,ChromeDebugAdapter.completions,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.breakpointLocations_test,ChromeDebugAdapter.breakpointLocations,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.breakpointLocations_test,ChromeDebugAdapter.breakpointLocations,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeDebugAdapter.ts,ChromeDebugAdapter.breakpointLocations_test,ChromeDebugAdapter.breakpointLocations,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/chromeDebugSession.ts,ChromeDebugSession.getSession_test,ChromeDebugSession.getSession,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/chrome/chromeDebugSession.ts,ChromeDebugSession.reportTimingsWhileStartingUpIfNeeded_test,ChromeDebugSession.reportTimingsWhileStartingUpIfNeeded,Failed,N/A,N/A,Property failed after 1 tests,Error,false
+/sandbox/repo/src/chrome/chromeDebugSession.ts,ChromeDebugSession.reportTimingsWhileStartingUpIfNeeded_test,ChromeDebugSession.reportTimingsWhileStartingUpIfNeeded,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/chromeDebugSession.ts,ChromeDebugSession.shutdown_test,ChromeDebugSession.shutdown,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/chromeDebugSession.ts,ChromeDebugSession.sendResponse_test,ChromeDebugSession.sendResponse,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/chromeTargetDiscoveryStrategy.ts,removeTitleProperty_test,removeTitleProperty,Passed,N/A,N/A,N/A,N/A,arguments
 /sandbox/repo/src/chrome/chromeTargetDiscoveryStrategy.ts,Version.unknownVersion_test,Version.unknownVersion,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/chrome/chromeTargetDiscoveryStrategy.ts,Version.isAtLeastVersion_test,Version.isAtLeastVersion,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/chromeUtils.ts,applyPathMappingsToTargetUrlPath_test,applyPathMappingsToTargetUrlPath,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/chromeUtils.ts,applyPathMappingsToTargetUrl_test,applyPathMappingsToTargetUrl,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/chromeUtils.ts,targetUrlToClientPath_test,targetUrlToClientPath,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/chromeUtils.ts,remoteObjectToValue_test,remoteObjectToValue,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/chromeTargetDiscoveryStrategy.ts,Version.isAtLeastVersion_test,Version.isAtLeastVersion,Passed,N/A,N/A,N/A,N/A,7
+/sandbox/repo/src/chrome/chromeTargetDiscoveryStrategy.ts,Version.isAtLeastVersion_test,Version.isAtLeastVersion,Passed,N/A,N/A,N/A,N/A,466903550
+/sandbox/repo/src/chrome/chromeUtils.ts,applyPathMappingsToTargetUrlPath_test,applyPathMappingsToTargetUrlPath,Passed,N/A,N/A,N/A,N/A,6-
+/sandbox/repo/src/chrome/chromeUtils.ts,applyPathMappingsToTargetUrlPath_test,applyPathMappingsToTargetUrlPath,Passed,N/A,N/A,N/A,N/A,0.001246180623418717
+/sandbox/repo/src/chrome/chromeUtils.ts,applyPathMappingsToTargetUrl_test,applyPathMappingsToTargetUrl,Passed,N/A,N/A,N/A,N/A,&|#
+/sandbox/repo/src/chrome/chromeUtils.ts,applyPathMappingsToTargetUrl_test,applyPathMappingsToTargetUrl,Passed,N/A,N/A,N/A,N/A,9007199254740985
+/sandbox/repo/src/chrome/chromeUtils.ts,targetUrlToClientPath_test,targetUrlToClientPath,Passed,N/A,N/A,N/A,N/A,G
+/sandbox/repo/src/chrome/chromeUtils.ts,targetUrlToClientPath_test,targetUrlToClientPath,Passed,N/A,N/A,N/A,N/A,[object Object]
+/sandbox/repo/src/chrome/chromeUtils.ts,remoteObjectToValue_test,remoteObjectToValue,Passed,N/A,N/A,N/A,N/A,[object Object]
+/sandbox/repo/src/chrome/chromeUtils.ts,remoteObjectToValue_test,remoteObjectToValue,Passed,N/A,N/A,N/A,N/A,false
+/sandbox/repo/src/chrome/chromeUtils.ts,getMatchingTargets_test,getMatchingTargets,Failed,N/A,N/A,Property failed after 1 tests,Error,0
 /sandbox/repo/src/chrome/chromeUtils.ts,getMatchingTargets_test,getMatchingTargets,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/chrome/chromeUtils.ts,compareVariableNames_test,compareVariableNames,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/chromeUtils.ts,remoteObjectToCallArgument_test,remoteObjectToCallArgument,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/chromeUtils.ts,descriptionFromExceptionDetails_test,descriptionFromExceptionDetails,Failed,N/A,N/A,Property failed after 2 tests,Error,
-/sandbox/repo/src/chrome/chromeUtils.ts,errorMessageFromExceptionDetails_test,errorMessageFromExceptionDetails,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/chromeUtils.ts,getEvaluateName_test,getEvaluateName,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/chromeUtils.ts,selectBreakpointLocation_test,selectBreakpointLocation,Failed,N/A,N/A,Property failed after 6 tests,Error,
-/sandbox/repo/src/chrome/chromeUtils.ts,isEvalScript_test,isEvalScript,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/chromeUtils.ts,getUrlRegexForBreakOnLoad_test,getUrlRegexForBreakOnLoad,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/chromeUtils.ts,compareVariableNames_test,compareVariableNames,Passed,N/A,N/A,N/A,N/A,$ndisP
+/sandbox/repo/src/chrome/chromeUtils.ts,compareVariableNames_test,compareVariableNames,Passed,N/A,N/A,N/A,N/A,5}-
+/sandbox/repo/src/chrome/chromeUtils.ts,remoteObjectToCallArgument_test,remoteObjectToCallArgument,Passed,N/A,N/A,N/A,N/A,[object Object]
+/sandbox/repo/src/chrome/chromeUtils.ts,descriptionFromExceptionDetails_test,descriptionFromExceptionDetails,Passed,N/A,N/A,N/A,N/A,r;Gx-~SEK
+/sandbox/repo/src/chrome/chromeUtils.ts,errorMessageFromExceptionDetails_test,errorMessageFromExceptionDetails,Passed,N/A,N/A,N/A,N/A,[object Object]
+/sandbox/repo/src/chrome/chromeUtils.ts,getEvaluateName_test,getEvaluateName,Passed,N/A,N/A,N/A,N/A,/nE8
+/sandbox/repo/src/chrome/chromeUtils.ts,getEvaluateName_test,getEvaluateName,Passed,N/A,N/A,N/A,N/A,",="
+/sandbox/repo/src/chrome/chromeUtils.ts,selectBreakpointLocation_test,selectBreakpointLocation,Passed,N/A,N/A,N/A,N/A,2147483621
+/sandbox/repo/src/chrome/chromeUtils.ts,selectBreakpointLocation_test,selectBreakpointLocation,Passed,N/A,N/A,N/A,N/A,-2147483629
+/sandbox/repo/src/chrome/chromeUtils.ts,selectBreakpointLocation_test,selectBreakpointLocation,Passed,N/A,N/A,N/A,N/A,$u
+/sandbox/repo/src/chrome/chromeUtils.ts,isEvalScript_test,isEvalScript,Passed,N/A,N/A,N/A,N/A,.n
+/sandbox/repo/src/chrome/chromeUtils.ts,getUrlRegexForBreakOnLoad_test,getUrlRegexForBreakOnLoad,Passed,N/A,N/A,N/A,N/A,xKs
+/sandbox/repo/src/chrome/chromeUtils.ts,isPortInUse_test,isPortInUse,Failed,N/A,N/A,Property failed after 1 tests,Error,0
 /sandbox/repo/src/chrome/chromeUtils.ts,isPortInUse_test,isPortInUse,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/chromeUtils.ts,isPortInUse_test,isPortInUse,Failed,N/A,N/A,Property failed after 1 tests,Error,0
 /sandbox/repo/src/chrome/chromeUtils.ts,getLaunchedPort_test,getLaunchedPort,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/chrome/consoleHelper.ts,formatExceptionDetails_test,formatExceptionDetails,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/consoleHelper.ts,formatConsoleArguments_test,formatConsoleArguments,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/consoleHelper.ts,formatExceptionDetails_test,formatExceptionDetails,Passed,N/A,N/A,N/A,N/A,M2
+/sandbox/repo/src/chrome/consoleHelper.ts,formatConsoleArguments_test,formatConsoleArguments,Passed,N/A,N/A,N/A,N/A,[object Object]
+/sandbox/repo/src/chrome/consoleHelper.ts,formatConsoleArguments_test,formatConsoleArguments,Passed,N/A,N/A,N/A,N/A,true
+/sandbox/repo/src/chrome/consoleHelper.ts,formatConsoleArguments_test,formatConsoleArguments,Passed,N/A,N/A,N/A,N/A,"false,-7934917507280078,,6947300155769963,true,2.1594519583044953e-153,-5419457163051917"
 /sandbox/repo/src/chrome/internalSourceBreakpoint.ts,stackTraceWithoutLogpointFrame_test,stackTraceWithoutLogpointFrame,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.getScriptByUrl_test,ScriptContainer.getScriptByUrl,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
+/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.getScriptByUrl_test,ScriptContainer.getScriptByUrl,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
 /sandbox/repo/src/chrome/scripts.ts,ScriptContainer.reset_test,ScriptContainer.reset,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.add_test,ScriptContainer.add,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.getScriptById_test,ScriptContainer.getScriptById,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.getAllScriptsString_test,ScriptContainer.getAllScriptsString,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.getOneScriptString_test,ScriptContainer.getOneScriptString,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.getSourceReferenceForScriptId_test,ScriptContainer.getSourceReferenceForScriptId,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.getSourceReferenceForScriptPath_test,ScriptContainer.getSourceReferenceForScriptPath,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.scriptToSource_test,ScriptContainer.scriptToSource,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.getSource_test,ScriptContainer.getSource,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.fakeUrlForSourceReference_test,ScriptContainer.fakeUrlForSourceReference,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.displayNameForSourceReference_test,ScriptContainer.displayNameForSourceReference,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.displayNameForScriptId_test,ScriptContainer.displayNameForScriptId,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.realPathToDisplayPath_test,ScriptContainer.realPathToDisplayPath,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
-/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.displayPathToRealPath_test,ScriptContainer.displayPathToRealPath,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,
+/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.add_test,ScriptContainer.add,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.getScriptById_test,ScriptContainer.getScriptById,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.getAllScriptsString_test,ScriptContainer.getAllScriptsString,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.getAllScriptsString_test,ScriptContainer.getAllScriptsString,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.getOneScriptString_test,ScriptContainer.getOneScriptString,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.getOneScriptString_test,ScriptContainer.getOneScriptString,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.getOneScriptString_test,ScriptContainer.getOneScriptString,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.getSourceReferenceForScriptId_test,ScriptContainer.getSourceReferenceForScriptId,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.getSourceReferenceForScriptPath_test,ScriptContainer.getSourceReferenceForScriptPath,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.getSourceReferenceForScriptPath_test,ScriptContainer.getSourceReferenceForScriptPath,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.scriptToSource_test,ScriptContainer.scriptToSource,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.scriptToSource_test,ScriptContainer.scriptToSource,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.scriptToSource_test,ScriptContainer.scriptToSource,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.getSource_test,ScriptContainer.getSource,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.fakeUrlForSourceReference_test,ScriptContainer.fakeUrlForSourceReference,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.displayNameForSourceReference_test,ScriptContainer.displayNameForSourceReference,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.displayNameForScriptId_test,ScriptContainer.displayNameForScriptId,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.realPathToDisplayPath_test,ScriptContainer.realPathToDisplayPath,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
+/sandbox/repo/src/chrome/scripts.ts,ScriptContainer.displayPathToRealPath_test,ScriptContainer.displayPathToRealPath,Failed,N/A,N/A,Class extends value [object Object] is not a constructor or null,TypeError,N/A
 /sandbox/repo/src/chrome/scriptSkipping.ts,ScriptSkipper.init_test,ScriptSkipper.init,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/scriptSkipping.ts,ScriptSkipper.init_test,ScriptSkipper.init,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
+/sandbox/repo/src/chrome/scriptSkipping.ts,ScriptSkipper.toggleSkipFileStatus_test,ScriptSkipper.toggleSkipFileStatus,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
 /sandbox/repo/src/chrome/scriptSkipping.ts,ScriptSkipper.toggleSkipFileStatus_test,ScriptSkipper.toggleSkipFileStatus,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/chrome/scriptSkipping.ts,ScriptSkipper.resolveSkipFiles_test,ScriptSkipper.resolveSkipFiles,Failed,N/A,N/A,Property failed after 3 tests,Error,
+/sandbox/repo/src/chrome/scriptSkipping.ts,ScriptSkipper.toggleSkipFileStatus_test,ScriptSkipper.toggleSkipFileStatus,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/scriptSkipping.ts,ScriptSkipper.resolveSkipFiles_test,ScriptSkipper.resolveSkipFiles,Failed,N/A,N/A,Property failed after 2 tests,Error,null
+/sandbox/repo/src/chrome/scriptSkipping.ts,ScriptSkipper.resolveSkipFiles_test,ScriptSkipper.resolveSkipFiles,Failed,N/A,N/A,Property failed after 2 tests,Error,
+/sandbox/repo/src/chrome/scriptSkipping.ts,ScriptSkipper.resolveSkipFiles_test,ScriptSkipper.resolveSkipFiles,Failed,N/A,N/A,Property failed after 2 tests,Error,
+/sandbox/repo/src/chrome/scriptSkipping.ts,ScriptSkipper.resolveSkipFiles_test,ScriptSkipper.resolveSkipFiles,Failed,N/A,N/A,Property failed after 2 tests,Error,false
 /sandbox/repo/src/chrome/scriptSkipping.ts,ScriptSkipper.shouldSkipSource_test,ScriptSkipper.shouldSkipSource,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/smartStep.ts,SmartStepper.shouldSmartStep_test,SmartStepper.shouldSmartStep,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/smartStep.ts,SmartStepper.shouldSmartStep_test,SmartStepper.shouldSmartStep,Passed,N/A,N/A,N/A,N/A,"3670536251090569,[e@Uk30y,false,5871275400247373,1.0281966494394863e+224,2.6868187266720096e-220"
+/sandbox/repo/src/chrome/smartStep.ts,SmartStepper.shouldSmartStep_test,SmartStepper.shouldSmartStep,Passed,N/A,N/A,N/A,N/A,[object Object]
+/sandbox/repo/src/chrome/smartStep.ts,SmartStepper.shouldSmartStep_test,SmartStepper.shouldSmartStep,Passed,N/A,N/A,N/A,N/A,"2J\I,7.834525641549217e+231,-7065586421210566,6523655249837973,-3069545246890323"
 /sandbox/repo/src/chrome/stackFrames.ts,StackFrames.reset_test,StackFrames.reset,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/stackFrames.ts,StackFrames.getFrame_test,StackFrames.getFrame,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/stackFrames.ts,StackFrames.getFrame_test,StackFrames.getFrame,Passed,N/A,N/A,N/A,N/A,1245072618
 /sandbox/repo/src/chrome/stackFrames.ts,StackFrames.getStackTrace_test,StackFrames.getStackTrace,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/src/chrome/stackFrames.ts,StackFrames.getScopes_test,StackFrames.getScopes,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/src/chrome/stackFrames.ts,StackFrames.mapCallFrame_test,StackFrames.mapCallFrame,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/chrome/stackFrames.ts,StackFrames.mapFormattedException_test,StackFrames.mapFormattedException,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/stackFrames.ts,StackFrames.mapCallFrame_test,StackFrames.mapCallFrame,Failed,N/A,N/A,Property failed after 1 tests,Error,false
+/sandbox/repo/src/chrome/stackFrames.ts,StackFrames.mapCallFrame_test,StackFrames.mapCallFrame,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/stackFrames.ts,StackFrames.mapCallFrame_test,StackFrames.mapCallFrame,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/stackFrames.ts,StackFrames.mapFormattedException_test,StackFrames.mapFormattedException,Passed,N/A,N/A,N/A,N/A,V23o
+/sandbox/repo/src/chrome/stackFrames.ts,StackFrames.mapFormattedException_test,StackFrames.mapFormattedException,Passed,N/A,N/A,N/A,N/A,[object Object]
+/sandbox/repo/src/chrome/stackFrames.ts,StackFrames.callFrameToStackFrame_test,StackFrames.callFrameToStackFrame,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/chrome/stackFrames.ts,StackFrames.callFrameToStackFrame_test,StackFrames.callFrameToStackFrame,Failed,N/A,N/A,Property failed after 1 tests,Error,0
 /sandbox/repo/src/chrome/stackFrames.ts,StackFrames.callFrameToStackFrame_test,StackFrames.callFrameToStackFrame,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/chrome/stackFrames.ts,StackFrames.lookupFrameIndex_test,StackFrames.lookupFrameIndex,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/variables.ts,isIndexedPropName_test,isIndexedPropName,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/variables.ts,getRemoteObjectPreview_test,getRemoteObjectPreview,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/variables.ts,getRemoteObjectPreview_object_test,getRemoteObjectPreview_object,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/variables.ts,getRemoteObjectPreview_primitive_test,getRemoteObjectPreview_primitive,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/stackFrames.ts,StackFrames.lookupFrameIndex_test,StackFrames.lookupFrameIndex,Passed,N/A,N/A,N/A,N/A,-96107288
+/sandbox/repo/src/chrome/stackFrames.ts,StackFrames.lookupFrameIndex_test,StackFrames.lookupFrameIndex,Passed,N/A,N/A,N/A,N/A,6ktW%
+/sandbox/repo/src/chrome/variables.ts,isIndexedPropName_test,isIndexedPropName,Passed,N/A,N/A,N/A,N/A,]$`
+/sandbox/repo/src/chrome/variables.ts,getRemoteObjectPreview_test,getRemoteObjectPreview,Passed,N/A,N/A,N/A,N/A,[object Object]
+/sandbox/repo/src/chrome/variables.ts,getRemoteObjectPreview_test,getRemoteObjectPreview,Passed,N/A,N/A,N/A,N/A,false
+/sandbox/repo/src/chrome/variables.ts,getRemoteObjectPreview_test,getRemoteObjectPreview,Passed,N/A,N/A,N/A,N/A,~/
+/sandbox/repo/src/chrome/variables.ts,getRemoteObjectPreview_object_test,getRemoteObjectPreview_object,Failed,N/A,N/A,Property failed after 1 tests,Error,null
+/sandbox/repo/src/chrome/variables.ts,getRemoteObjectPreview_object_test,getRemoteObjectPreview_object,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variables.ts,getRemoteObjectPreview_primitive_test,getRemoteObjectPreview_primitive,Failed,N/A,N/A,Property failed after 5 tests,Error,null
+/sandbox/repo/src/chrome/variables.ts,getRemoteObjectPreview_primitive_test,getRemoteObjectPreview_primitive,Failed,N/A,N/A,Property failed after 5 tests,Error,false
+/sandbox/repo/src/chrome/variables.ts,getRemoteObjectPreview_function_test,getRemoteObjectPreview_function,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/src/chrome/variables.ts,getRemoteObjectPreview_function_test,getRemoteObjectPreview_function,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/src/chrome/variables.ts,getCollectionNumPropsByPreview_test,getCollectionNumPropsByPreview,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/chrome/variables.ts,getArrayNumPropsByPreview_test,getArrayNumPropsByPreview,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/chrome/variables.ts,createPrimitiveVariableWithValue_test,createPrimitiveVariableWithValue,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/variables.ts,createPropertyContainer_test,createPropertyContainer,Failed,N/A,N/A,Property failed after 3 tests,Error,
-/sandbox/repo/src/chrome/variables.ts,createPrimitiveVariable_test,createPrimitiveVariable,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/variables.ts,getArrayNumPropsByPreview_test,getArrayNumPropsByPreview,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
+/sandbox/repo/src/chrome/variables.ts,createPrimitiveVariableWithValue_test,createPrimitiveVariableWithValue,Passed,N/A,N/A,N/A,N/A,xV
+/sandbox/repo/src/chrome/variables.ts,createPrimitiveVariableWithValue_test,createPrimitiveVariableWithValue,Passed,N/A,N/A,N/A,N/A,4fuYnE<
+/sandbox/repo/src/chrome/variables.ts,createPrimitiveVariableWithValue_test,createPrimitiveVariableWithValue,Passed,N/A,N/A,N/A,N/A,s6
+/sandbox/repo/src/chrome/variables.ts,createPropertyContainer_test,createPropertyContainer,Passed,N/A,N/A,N/A,N/A,w%D8I x
+/sandbox/repo/src/chrome/variables.ts,createPropertyContainer_test,createPropertyContainer,Passed,N/A,N/A,N/A,N/A,=.zw
+/sandbox/repo/src/chrome/variables.ts,createPrimitiveVariable_test,createPrimitiveVariable,Failed,N/A,N/A,Property failed after 6 tests,Error,
+/sandbox/repo/src/chrome/variables.ts,createPrimitiveVariable_test,createPrimitiveVariable,Failed,N/A,N/A,Property failed after 6 tests,Error,null
+/sandbox/repo/src/chrome/variables.ts,createPrimitiveVariable_test,createPrimitiveVariable,Failed,N/A,N/A,Property failed after 6 tests,Error,
+/sandbox/repo/src/chrome/variables.ts,createPrimitiveVariable_test,createPrimitiveVariable,Failed,N/A,N/A,Property failed after 6 tests,Error,false
 /sandbox/repo/src/chrome/variables.ts,createFunctionVariable_test,createFunctionVariable,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variables.ts,createFunctionVariable_test,createFunctionVariable,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
+/sandbox/repo/src/chrome/variables.ts,createFunctionVariable_test,createFunctionVariable,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variables.ts,createFunctionVariable_test,createFunctionVariable,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/chrome/variables.ts,createFunctionVariable_test,createFunctionVariable,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variables.ts,BaseVariableContainer.expand_test,BaseVariableContainer.expand,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
 /sandbox/repo/src/chrome/variables.ts,BaseVariableContainer.expand_test,BaseVariableContainer.expand,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variables.ts,BaseVariableContainer.expand_test,BaseVariableContainer.expand,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/chrome/variables.ts,BaseVariableContainer.expand_test,BaseVariableContainer.expand,Failed,N/A,N/A,Property failed after 1 tests,Error,0
 /sandbox/repo/src/chrome/variables.ts,BaseVariableContainer.setValue_test,BaseVariableContainer.setValue,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variables.ts,BaseVariableContainer.setValue_test,BaseVariableContainer.setValue,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variables.ts,BaseVariableContainer.setValue_test,BaseVariableContainer.setValue,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variables.ts,PropertyContainer.setValue_test,PropertyContainer.setValue,Failed,N/A,N/A,Property failed after 1 tests,Error,0
 /sandbox/repo/src/chrome/variables.ts,PropertyContainer.setValue_test,PropertyContainer.setValue,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variables.ts,PropertyContainer.setValue_test,PropertyContainer.setValue,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variables.ts,LoggedObjects.expand_test,LoggedObjects.expand,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
 /sandbox/repo/src/chrome/variables.ts,LoggedObjects.expand_test,LoggedObjects.expand,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variables.ts,LoggedObjects.expand_test,LoggedObjects.expand,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/chrome/variables.ts,LoggedObjects.expand_test,LoggedObjects.expand,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/chrome/variables.ts,ScopeContainer.expand_test,ScopeContainer.expand,Failed,N/A,N/A,Property failed after 1 tests,Error,false
 /sandbox/repo/src/chrome/variables.ts,ScopeContainer.expand_test,ScopeContainer.expand,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variables.ts,ScopeContainer.expand_test,ScopeContainer.expand,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/chrome/variables.ts,ScopeContainer.expand_test,ScopeContainer.expand,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/chrome/variables.ts,ScopeContainer.setValue_test,ScopeContainer.setValue,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
 /sandbox/repo/src/chrome/variables.ts,ScopeContainer.setValue_test,ScopeContainer.setValue,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/chrome/variables.ts,ExceptionContainer.create_test,ExceptionContainer.create,Failed,N/A,N/A,Cannot read properties of undefined (reading 'objectId'),TypeError,
-/sandbox/repo/src/chrome/variables.ts,ExceptionValueContainer.expand_test,ExceptionValueContainer.expand,Failed,N/A,N/A,Cannot read properties of undefined (reading 'objectId'),TypeError,
+/sandbox/repo/src/chrome/variables.ts,ScopeContainer.setValue_test,ScopeContainer.setValue,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variables.ts,ExceptionContainer.create_test,ExceptionContainer.create,Failed,N/A,N/A,Property failed after 1 tests,Error,false
+/sandbox/repo/src/chrome/variables.ts,ExceptionValueContainer.expand_test,ExceptionValueContainer.expand,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/chrome/variables.ts,ExceptionValueContainer.expand_test,ExceptionValueContainer.expand,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variables.ts,ExceptionValueContainer.expand_test,ExceptionValueContainer.expand,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/chrome/variables.ts,ExceptionValueContainer.expand_test,ExceptionValueContainer.expand,Failed,N/A,N/A,Property failed after 1 tests,Error,0
 /sandbox/repo/src/chrome/variables.ts,VariableHandles.onPaused_test,VariableHandles.onPaused,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/variables.ts,VariableHandles.create_test,VariableHandles.create,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/variables.ts,VariableHandles.get_test,VariableHandles.get,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.getVariables_test,VariablesManager.getVariables,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variables.ts,VariableHandles.create_test,VariableHandles.create,Passed,N/A,N/A,N/A,N/A,null
+/sandbox/repo/src/chrome/variables.ts,VariableHandles.create_test,VariableHandles.create,Passed,N/A,N/A,N/A,N/A,5e-324
+/sandbox/repo/src/chrome/variables.ts,VariableHandles.get_test,VariableHandles.get,Passed,N/A,N/A,N/A,N/A,24
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.getVariables_test,VariablesManager.getVariables,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
 /sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.getVariablesForObjectId_test,VariablesManager.getVariablesForObjectId,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.getVariablesForObjectId_test,VariablesManager.getVariablesForObjectId,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.getVariablesForObjectId_test,VariablesManager.getVariablesForObjectId,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.getVariablesForObjectId_test,VariablesManager.getVariablesForObjectId,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.getVariablesForObjectId_test,VariablesManager.getVariablesForObjectId,Failed,N/A,N/A,Property failed after 1 tests,Error,0
 /sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.onPaused_test,VariablesManager.onPaused,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.createHandle_test,VariablesManager.createHandle,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.createHandle_test,VariablesManager.createHandle,Passed,N/A,N/A,N/A,N/A,"-8.474726380193283e+260,-3754723932920403,-3083904316206632,-4345933000777173,u`h#,1817267936843969,-1.8279335697994433e+155,@}|Kq4,false,6.0358763839502885e+175,false,,false,-4023301494969064,true,@$,"
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.createHandle_test,VariablesManager.createHandle,Passed,N/A,N/A,N/A,N/A,[object Object]
 /sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.setPropertyValue_test,VariablesManager.setPropertyValue,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.setVariable_test,VariablesManager.setVariable,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.setPropertyValue_test,VariablesManager.setPropertyValue,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.setPropertyValue_test,VariablesManager.setPropertyValue,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.setVariable_test,VariablesManager.setVariable,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.setVariableValue_test,VariablesManager.setVariableValue,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.setVariableValue_test,VariablesManager.setVariableValue,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.setVariableValue_test,VariablesManager.setVariableValue,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.setVariableValue_test,VariablesManager.setVariableValue,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.createObjectVariable_test,VariablesManager.createObjectVariable,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.propertyDescriptorToVariable_test,VariablesManager.propertyDescriptorToVariable,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.remoteObjectToVariable_test,VariablesManager.remoteObjectToVariable,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/sourceMaps/sourceMap.ts,SourceMap.generatedPath_test,SourceMap.generatedPath,Failed,N/A,N/A,"""undefined"" is not valid JSON",SyntaxError,
-/sandbox/repo/src/sourceMaps/sourceMap.ts,SourceMap.doesOriginateFrom_test,SourceMap.doesOriginateFrom,Failed,N/A,N/A,"""undefined"" is not valid JSON",SyntaxError,
-/sandbox/repo/src/sourceMaps/sourceMap.ts,SourceMap.authoredPositionFor_test,SourceMap.authoredPositionFor,Failed,N/A,N/A,"""undefined"" is not valid JSON",SyntaxError,
-/sandbox/repo/src/sourceMaps/sourceMap.ts,SourceMap.generatedPositionFor_test,SourceMap.generatedPositionFor,Failed,N/A,N/A,"""undefined"" is not valid JSON",SyntaxError,
-/sandbox/repo/src/sourceMaps/sourceMap.ts,SourceMap.sourceContentFor_test,SourceMap.sourceContentFor,Failed,N/A,N/A,"""undefined"" is not valid JSON",SyntaxError,
-/sandbox/repo/src/sourceMaps/sourceMapFactory.ts,SourceMapFactory.getMapForGeneratedPath_test,SourceMapFactory.getMapForGeneratedPath,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.getGeneratedPathFromAuthoredPath_test,SourceMaps.getGeneratedPathFromAuthoredPath,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.mapToGenerated_test,SourceMaps.mapToGenerated,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.mapToAuthored_test,SourceMaps.mapToAuthored,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.allMappedSources_test,SourceMaps.allMappedSources,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.allSourcePathDetails_test,SourceMaps.allSourcePathDetails,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.createObjectVariable_test,VariablesManager.createObjectVariable,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.createObjectVariable_test,VariablesManager.createObjectVariable,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.createObjectVariable_test,VariablesManager.createObjectVariable,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.propertyDescriptorToVariable_test,VariablesManager.propertyDescriptorToVariable,Failed,N/A,N/A,Property failed after 9 tests,Error,null
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.propertyDescriptorToVariable_test,VariablesManager.propertyDescriptorToVariable,Failed,N/A,N/A,Property failed after 9 tests,Error,
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.propertyDescriptorToVariable_test,VariablesManager.propertyDescriptorToVariable,Failed,N/A,N/A,Property failed after 9 tests,Error,
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.remoteObjectToVariable_test,VariablesManager.remoteObjectToVariable,Passed,N/A,N/A,N/A,N/A,$wc|6R%}]%
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.remoteObjectToVariable_test,VariablesManager.remoteObjectToVariable,Passed,N/A,N/A,N/A,N/A,1769306370821725
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.remoteObjectToVariable_test,VariablesManager.remoteObjectToVariable,Passed,N/A,N/A,N/A,N/A,3#<|TEd
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.remoteObjectToVariable_test,VariablesManager.remoteObjectToVariable,Passed,N/A,N/A,N/A,N/A,false
+/sandbox/repo/src/chrome/variablesManager.ts,VariablesManager.remoteObjectToVariable_test,VariablesManager.remoteObjectToVariable,Passed,N/A,N/A,N/A,N/A,[object Object]
+/sandbox/repo/src/sourceMaps/sourceMap.ts,SourceMap.generatedPath_test,SourceMap.generatedPath,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/sourceMaps/sourceMap.ts,SourceMap.doesOriginateFrom_test,SourceMap.doesOriginateFrom,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/sourceMaps/sourceMap.ts,SourceMap.authoredPositionFor_test,SourceMap.authoredPositionFor,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/sourceMaps/sourceMap.ts,SourceMap.authoredPositionFor_test,SourceMap.authoredPositionFor,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/sourceMaps/sourceMap.ts,SourceMap.generatedPositionFor_test,SourceMap.generatedPositionFor,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/sourceMaps/sourceMap.ts,SourceMap.generatedPositionFor_test,SourceMap.generatedPositionFor,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/sourceMaps/sourceMap.ts,SourceMap.generatedPositionFor_test,SourceMap.generatedPositionFor,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/sourceMaps/sourceMap.ts,SourceMap.sourceContentFor_test,SourceMap.sourceContentFor,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/sourceMaps/sourceMapFactory.ts,SourceMapFactory.getMapForGeneratedPath_test,SourceMapFactory.getMapForGeneratedPath,Passed,N/A,N/A,N/A,N/A,Z|trG@rC)b
+/sandbox/repo/src/sourceMaps/sourceMapFactory.ts,SourceMapFactory.getMapForGeneratedPath_test,SourceMapFactory.getMapForGeneratedPath,Passed,N/A,N/A,N/A,N/A,W`f
+/sandbox/repo/src/sourceMaps/sourceMapFactory.ts,SourceMapFactory.getMapForGeneratedPath_test,SourceMapFactory.getMapForGeneratedPath,Passed,N/A,N/A,N/A,N/A,Zne4Q
+/sandbox/repo/src/sourceMaps/sourceMapFactory.ts,SourceMapFactory.getMapForGeneratedPath_test,SourceMapFactory.getMapForGeneratedPath,Passed,N/A,N/A,N/A,N/A,false
+/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.getGeneratedPathFromAuthoredPath_test,SourceMaps.getGeneratedPathFromAuthoredPath,Passed,N/A,N/A,N/A,N/A,"2qs"";UwT%"
+/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.mapToGenerated_test,SourceMaps.mapToGenerated,Passed,N/A,N/A,N/A,N/A,)}#'CX/4
+/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.mapToGenerated_test,SourceMaps.mapToGenerated,Passed,N/A,N/A,N/A,N/A,-594771355
+/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.mapToGenerated_test,SourceMaps.mapToGenerated,Passed,N/A,N/A,N/A,N/A,-1142701608
+/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.mapToAuthored_test,SourceMaps.mapToAuthored,Passed,N/A,N/A,N/A,N/A,FryR[^-WeC
+/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.mapToAuthored_test,SourceMaps.mapToAuthored,Passed,N/A,N/A,N/A,N/A,-1923136612
+/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.mapToAuthored_test,SourceMaps.mapToAuthored,Passed,N/A,N/A,N/A,N/A,9
+/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.allMappedSources_test,SourceMaps.allMappedSources,Passed,N/A,N/A,N/A,N/A,O*fUJ$?
+/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.allSourcePathDetails_test,SourceMaps.allSourcePathDetails,Passed,N/A,N/A,N/A,N/A,{yPO _~ P>
 /sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.sourceContentFor_test,SourceMaps.sourceContentFor,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.processNewSourceMap_test,SourceMaps.processNewSourceMap,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,resolveRelativeToFile_test,resolveRelativeToFile,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,getComputedSourceRoot_test,getComputedSourceRoot,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.processNewSourceMap_test,SourceMaps.processNewSourceMap,Passed,N/A,N/A,N/A,N/A,@HOqnbl
+/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.processNewSourceMap_test,SourceMaps.processNewSourceMap,Passed,N/A,N/A,N/A,N/A,Ro4Qm
+/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.processNewSourceMap_test,SourceMaps.processNewSourceMap,Passed,N/A,N/A,N/A,N/A,kV1tm
+/sandbox/repo/src/sourceMaps/sourceMaps.ts,SourceMaps.processNewSourceMap_test,SourceMaps.processNewSourceMap,Passed,N/A,N/A,N/A,N/A,true
+/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,resolveRelativeToFile_test,resolveRelativeToFile,Passed,N/A,N/A,N/A,N/A,#a^
+/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,resolveRelativeToFile_test,resolveRelativeToFile,Passed,N/A,N/A,N/A,N/A,[Uh'lHkU
+/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,getComputedSourceRoot_test,getComputedSourceRoot,Passed,N/A,N/A,N/A,N/A,$LcO9
+/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,getComputedSourceRoot_test,getComputedSourceRoot,Passed,N/A,N/A,N/A,N/A,jfKR$
+/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,getComputedSourceRoot_test,getComputedSourceRoot,Passed,N/A,N/A,N/A,N/A,[object Object]
 /sandbox/repo/src/sourceMaps/sourceMapUtils.ts,getAspNetFallbackCount_test,getAspNetFallbackCount,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,applySourceMapPathOverrides_test,applySourceMapPathOverrides,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,resolveMapPath_test,resolveMapPath,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,getFullSourceEntry_test,getFullSourceEntry,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.launch_test,BasePathTransformer.launch,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.attach_test,BasePathTransformer.attach,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.setBreakpoints_test,BasePathTransformer.setBreakpoints,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,applySourceMapPathOverrides_test,applySourceMapPathOverrides,Failed,N/A,N/A,Property failed after 2 tests,Error,
+/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,applySourceMapPathOverrides_test,applySourceMapPathOverrides,Failed,N/A,N/A,Property failed after 2 tests,Error,
+/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,applySourceMapPathOverrides_test,applySourceMapPathOverrides,Failed,N/A,N/A,Property failed after 2 tests,Error,false
+/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,resolveMapPath_test,resolveMapPath,Passed,N/A,N/A,N/A,N/A,"m|8|d7"""
+/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,resolveMapPath_test,resolveMapPath,Passed,N/A,N/A,N/A,N/A,?
+/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,resolveMapPath_test,resolveMapPath,Passed,N/A,N/A,N/A,N/A,"1.4917786447000746e+183,2.6983046810587167e-282,-6456126848451076,-137154465205926,false,,5"
+/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,getFullSourceEntry_test,getFullSourceEntry,Passed,N/A,N/A,N/A,N/A,o@{`iY~jot
+/sandbox/repo/src/sourceMaps/sourceMapUtils.ts,getFullSourceEntry_test,getFullSourceEntry,Passed,N/A,N/A,N/A,N/A,y=`Bv
+/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.launch_test,BasePathTransformer.launch,Passed,N/A,N/A,N/A,N/A,"68?v(3,-2350695580768410,,-3924356220450823,,,-6.491887357030977e-83,false,,true"
+/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.attach_test,BasePathTransformer.attach,Passed,N/A,N/A,N/A,N/A,false
+/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.setBreakpoints_test,BasePathTransformer.setBreakpoints,Passed,N/A,N/A,N/A,N/A,Hi>
 /sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.clearTargetContext_test,BasePathTransformer.clearTargetContext,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.scriptParsed_test,BasePathTransformer.scriptParsed,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.breakpointResolved_test,BasePathTransformer.breakpointResolved,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.stackTraceResponse_test,BasePathTransformer.stackTraceResponse,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.fixSource_test,BasePathTransformer.fixSource,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.getTargetPathFromClientPath_test,BasePathTransformer.getTargetPathFromClientPath,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.getClientPathFromTargetPath_test,BasePathTransformer.getClientPathFromTargetPath,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.launch_test,BaseSourceMapTransformer.launch,Failed,N/A,N/A,Property failed after 4 tests,Error,
-/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.attach_test,BaseSourceMapTransformer.attach,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.scriptParsed_test,BasePathTransformer.scriptParsed,Passed,N/A,N/A,N/A,N/A,2
+/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.breakpointResolved_test,BasePathTransformer.breakpointResolved,Passed,N/A,N/A,N/A,N/A,[object Object]
+/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.breakpointResolved_test,BasePathTransformer.breakpointResolved,Passed,N/A,N/A,N/A,N/A,C
+/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.stackTraceResponse_test,BasePathTransformer.stackTraceResponse,Passed,N/A,N/A,N/A,N/A,1530017624
+/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.fixSource_test,BasePathTransformer.fixSource,Passed,N/A,N/A,N/A,N/A,")Zic,UkVvu"
+/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.getTargetPathFromClientPath_test,BasePathTransformer.getTargetPathFromClientPath,Passed,N/A,N/A,N/A,N/A,W1BoS#D@xs
+/sandbox/repo/src/transformers/basePathTransformer.ts,BasePathTransformer.getClientPathFromTargetPath_test,BasePathTransformer.getClientPathFromTargetPath,Passed,N/A,N/A,N/A,N/A,1^-M
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.launch_test,BaseSourceMapTransformer.launch,Passed,N/A,N/A,N/A,N/A,[object Object]
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.attach_test,BaseSourceMapTransformer.attach,Failed,N/A,N/A,Property failed after 1 tests,Error,null
 /sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.clearTargetContext_test,BaseSourceMapTransformer.clearTargetContext,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.setBreakpoints_test,BaseSourceMapTransformer.setBreakpoints,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.setBreakpointsResponse_test,BaseSourceMapTransformer.setBreakpointsResponse,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.stackTraceResponse_test,BaseSourceMapTransformer.stackTraceResponse,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.fixSourceLocation_test,BaseSourceMapTransformer.fixSourceLocation,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.setBreakpoints_test,BaseSourceMapTransformer.setBreakpoints,Passed,N/A,N/A,N/A,N/A,DdHyBcxb 
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.setBreakpoints_test,BaseSourceMapTransformer.setBreakpoints,Passed,N/A,N/A,N/A,N/A,7
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.setBreakpoints_test,BaseSourceMapTransformer.setBreakpoints,Passed,N/A,N/A,N/A,N/A,360931555
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.setBreakpointsResponse_test,BaseSourceMapTransformer.setBreakpointsResponse,Passed,N/A,N/A,N/A,N/A,"-1.186525582732611e-238,7.296193956645411e+275,true,-6230685562372404,true,false,true"
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.setBreakpointsResponse_test,BaseSourceMapTransformer.setBreakpointsResponse,Passed,N/A,N/A,N/A,N/A,false
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.setBreakpointsResponse_test,BaseSourceMapTransformer.setBreakpointsResponse,Passed,N/A,N/A,N/A,N/A,-1576118051
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.stackTraceResponse_test,BaseSourceMapTransformer.stackTraceResponse,Passed,N/A,N/A,N/A,N/A,",1.6401606661339545e+78,1.7114465222571591e+127,,-4622074506324772,f,false,false,-8.755124157590006e-72,3.807622802886468e-22,,u<:ideO5"
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.fixSourceLocation_test,BaseSourceMapTransformer.fixSourceLocation,Passed,N/A,N/A,N/A,N/A,"[object Object],"
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.scriptParsed_test,BaseSourceMapTransformer.scriptParsed,Passed,N/A,N/A,N/A,N/A, $
 /sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.scriptParsed_test,BaseSourceMapTransformer.scriptParsed,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.breakpointResolved_test,BaseSourceMapTransformer.breakpointResolved,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.scriptParsed_test,BaseSourceMapTransformer.scriptParsed,Passed,N/A,N/A,N/A,N/A,u(n{hjIA&=
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.breakpointResolved_test,BaseSourceMapTransformer.breakpointResolved,Passed,N/A,N/A,N/A,N/A,[object Object]
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.breakpointResolved_test,BaseSourceMapTransformer.breakpointResolved,Passed,N/A,N/A,N/A,N/A,=!zq
 /sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.scopesResponse_test,BaseSourceMapTransformer.scopesResponse,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.scopesResponse_test,BaseSourceMapTransformer.scopesResponse,Passed,N/A,N/A,N/A,N/A,true
 /sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.mapToGenerated_test,BaseSourceMapTransformer.mapToGenerated,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.mapToAuthored_test,BaseSourceMapTransformer.mapToAuthored,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.getGeneratedPathFromAuthoredPath_test,BaseSourceMapTransformer.getGeneratedPathFromAuthoredPath,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.allSources_test,BaseSourceMapTransformer.allSources,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.allSourcePathDetails_test,BaseSourceMapTransformer.allSourcePathDetails,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.setBreakpoints_test,LineColTransformer.setBreakpoints,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.setBreakpointsResponse_test,LineColTransformer.setBreakpointsResponse,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.stackTraceResponse_test,LineColTransformer.stackTraceResponse,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.breakpointResolved_test,LineColTransformer.breakpointResolved,Failed,N/A,N/A,Property failed after 3 tests,Error,
-/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.scopeResponse_test,LineColTransformer.scopeResponse,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.mappedExceptionStack_test,LineColTransformer.mappedExceptionStack,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.convertClientLocationToDebugger_test,LineColTransformer.convertClientLocationToDebugger,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.convertDebuggerLocationToClient_test,LineColTransformer.convertDebuggerLocationToClient,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.convertClientLineToDebugger_test,LineColTransformer.convertClientLineToDebugger,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.convertDebuggerLineToClient_test,LineColTransformer.convertDebuggerLineToClient,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.convertClientColumnToDebugger_test,LineColTransformer.convertClientColumnToDebugger,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.convertDebuggerColumnToClient_test,LineColTransformer.convertDebuggerColumnToClient,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/transformers/remotePathTransformer.ts,RemotePathTransformer.launch_test,RemotePathTransformer.launch,Failed,N/A,N/A,Property failed after 5 tests,Error,
-/sandbox/repo/src/transformers/remotePathTransformer.ts,RemotePathTransformer.attach_test,RemotePathTransformer.attach,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.mapToGenerated_test,BaseSourceMapTransformer.mapToGenerated,Passed,N/A,N/A,N/A,N/A,1059088418
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.mapToGenerated_test,BaseSourceMapTransformer.mapToGenerated,Passed,N/A,N/A,N/A,N/A,538428123
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.mapToAuthored_test,BaseSourceMapTransformer.mapToAuthored,Passed,N/A,N/A,N/A,N/A,Sf
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.mapToAuthored_test,BaseSourceMapTransformer.mapToAuthored,Passed,N/A,N/A,N/A,N/A,1622111616
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.mapToAuthored_test,BaseSourceMapTransformer.mapToAuthored,Passed,N/A,N/A,N/A,N/A,18
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.getGeneratedPathFromAuthoredPath_test,BaseSourceMapTransformer.getGeneratedPathFromAuthoredPath,Passed,N/A,N/A,N/A,N/A,","
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.allSources_test,BaseSourceMapTransformer.allSources,Passed,N/A,N/A,N/A,N/A,applykeyre
+/sandbox/repo/src/transformers/baseSourceMapTransformer.ts,BaseSourceMapTransformer.allSourcePathDetails_test,BaseSourceMapTransformer.allSourcePathDetails,Passed,N/A,N/A,N/A,N/A,6Y}L
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.setBreakpoints_test,LineColTransformer.setBreakpoints,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.setBreakpointsResponse_test,LineColTransformer.setBreakpointsResponse,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.stackTraceResponse_test,LineColTransformer.stackTraceResponse,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.breakpointResolved_test,LineColTransformer.breakpointResolved,Failed,N/A,N/A,Property failed after 3 tests,Error,false
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.scopeResponse_test,LineColTransformer.scopeResponse,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.mappedExceptionStack_test,LineColTransformer.mappedExceptionStack,Passed,N/A,N/A,N/A,N/A,-28828715
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.convertClientLocationToDebugger_test,LineColTransformer.convertClientLocationToDebugger,Passed,N/A,N/A,N/A,N/A,1707418638
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.convertDebuggerLocationToClient_test,LineColTransformer.convertDebuggerLocationToClient,Passed,N/A,N/A,N/A,N/A,-1087860771
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.convertClientLineToDebugger_test,LineColTransformer.convertClientLineToDebugger,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.convertDebuggerLineToClient_test,LineColTransformer.convertDebuggerLineToClient,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.convertClientColumnToDebugger_test,LineColTransformer.convertClientColumnToDebugger,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/transformers/lineNumberTransformer.ts,LineColTransformer.convertDebuggerColumnToClient_test,LineColTransformer.convertDebuggerColumnToClient,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/transformers/remotePathTransformer.ts,RemotePathTransformer.launch_test,RemotePathTransformer.launch,Passed,N/A,N/A,N/A,N/A,construct
+/sandbox/repo/src/transformers/remotePathTransformer.ts,RemotePathTransformer.attach_test,RemotePathTransformer.attach,Failed,N/A,N/A,Property failed after 3 tests,Error,null
 /sandbox/repo/src/transformers/remotePathTransformer.ts,RemotePathTransformer.scriptParsed_test,RemotePathTransformer.scriptParsed,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/remotePathTransformer.ts,RemotePathTransformer.stackTraceResponse_test,RemotePathTransformer.stackTraceResponse,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/transformers/remotePathTransformer.ts,RemotePathTransformer.stackTraceResponse_test,RemotePathTransformer.stackTraceResponse,Failed,N/A,N/A,Property failed after 1 tests,Error,0
 /sandbox/repo/src/transformers/remotePathTransformer.ts,RemotePathTransformer.fixSource_test,RemotePathTransformer.fixSource,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/remotePathTransformer.ts,RemotePathTransformer.getClientPathFromTargetPath_test,RemotePathTransformer.getClientPathFromTargetPath,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/remotePathTransformer.ts,RemotePathTransformer.getTargetPathFromClientPath_test,RemotePathTransformer.getTargetPathFromClientPath,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.launch_test,UrlPathTransformer.launch,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.attach_test,UrlPathTransformer.attach,Failed,N/A,N/A,Property failed after 6 tests,Error,
-/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.setBreakpoints_test,UrlPathTransformer.setBreakpoints,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/remotePathTransformer.ts,RemotePathTransformer.getClientPathFromTargetPath_test,RemotePathTransformer.getClientPathFromTargetPath,Passed,N/A,N/A,N/A,N/A,"&|52"""
+/sandbox/repo/src/transformers/remotePathTransformer.ts,RemotePathTransformer.getTargetPathFromClientPath_test,RemotePathTransformer.getTargetPathFromClientPath,Passed,N/A,N/A,N/A,N/A,Z
+/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.launch_test,UrlPathTransformer.launch,Failed,N/A,N/A,Property failed after 2 tests,Error,null
+/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.attach_test,UrlPathTransformer.attach,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.setBreakpoints_test,UrlPathTransformer.setBreakpoints,Failed,N/A,N/A,Property failed after 4 tests,Error,null
 /sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.clearTargetContext_test,UrlPathTransformer.clearTargetContext,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.scriptParsed_test,UrlPathTransformer.scriptParsed,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.stackTraceResponse_test,UrlPathTransformer.stackTraceResponse,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.fixSource_test,UrlPathTransformer.fixSource,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.getTargetPathFromClientPath_test,UrlPathTransformer.getTargetPathFromClientPath,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.getClientPathFromTargetPath_test,UrlPathTransformer.getClientPathFromTargetPath,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.scriptParsed_test,UrlPathTransformer.scriptParsed,Passed,N/A,N/A,N/A,N/A,v
+/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.stackTraceResponse_test,UrlPathTransformer.stackTraceResponse,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.fixSource_test,UrlPathTransformer.fixSource,Passed,N/A,N/A,N/A,N/A,"true,QrR3,false,true,,1.797693134862313e+308,-5748202105362434,true,false"
+/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.getTargetPathFromClientPath_test,UrlPathTransformer.getTargetPathFromClientPath,Passed,N/A,N/A,N/A,N/A,"""a@OE:zy"""
+/sandbox/repo/src/transformers/urlPathTransformer.ts,UrlPathTransformer.getClientPathFromTargetPath_test,UrlPathTransformer.getClientPathFromTargetPath,Passed,N/A,N/A,N/A,N/A,>8Jhr<Q'0v
 /sandbox/repo/test/mocks/debugProtocolMocks.ts,getMockChromeConnectionApi_test,getMockChromeConnectionApi,Passed,N/A,N/A,N/A,N/A,
 /sandbox/repo/test/mocks/transformerMocks.ts,getMockLineNumberTransformer_test,getMockLineNumberTransformer,Passed,N/A,N/A,N/A,N/A,
 /sandbox/repo/test/mocks/transformerMocks.ts,getMockSourceMapTransformer_test,getMockSourceMapTransformer,Passed,N/A,N/A,N/A,N/A,
 /sandbox/repo/test/mocks/transformerMocks.ts,getMockPathTransformer_test,getMockPathTransformer,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPMultiplexor.addChannel_test,CRDPMultiplexor.addChannel,Failed,N/A,N/A,Cannot read properties of undefined (reading 'on'),TypeError,
-/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPMultiplexor.send_test,CRDPMultiplexor.send,Failed,N/A,N/A,Cannot read properties of undefined (reading 'on'),TypeError,
-/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPMultiplexor.addListenerOfNonMultiplexedEvent_test,CRDPMultiplexor.addListenerOfNonMultiplexedEvent,Failed,N/A,N/A,Cannot read properties of undefined (reading 'on'),TypeError,
-/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPMultiplexor.removeListenerOfNonMultiplexedEvent_test,CRDPMultiplexor.removeListenerOfNonMultiplexedEvent,Failed,N/A,N/A,Cannot read properties of undefined (reading 'on'),TypeError,
-/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPChannel.callMessageCallbacks_test,CRDPChannel.callMessageCallbacks,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPChannel.callDomainMessageCallbacks_test,CRDPChannel.callDomainMessageCallbacks,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPMultiplexor.addChannel_test,CRDPMultiplexor.addChannel,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPMultiplexor.send_test,CRDPMultiplexor.send,Failed,N/A,N/A,Property failed after 1 tests,Error,false
+/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPMultiplexor.send_test,CRDPMultiplexor.send,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPMultiplexor.addListenerOfNonMultiplexedEvent_test,CRDPMultiplexor.addListenerOfNonMultiplexedEvent,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPMultiplexor.addListenerOfNonMultiplexedEvent_test,CRDPMultiplexor.addListenerOfNonMultiplexedEvent,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
+/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPMultiplexor.removeListenerOfNonMultiplexedEvent_test,CRDPMultiplexor.removeListenerOfNonMultiplexedEvent,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPMultiplexor.removeListenerOfNonMultiplexedEvent_test,CRDPMultiplexor.removeListenerOfNonMultiplexedEvent,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPChannel.callMessageCallbacks_test,CRDPChannel.callMessageCallbacks,Passed,N/A,N/A,N/A,N/A,|@
+/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPChannel.callDomainMessageCallbacks_test,CRDPChannel.callDomainMessageCallbacks,Passed,N/A,N/A,N/A,N/A,-O$Cf
+/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPChannel.callDomainMessageCallbacks_test,CRDPChannel.callDomainMessageCallbacks,Passed,N/A,N/A,N/A,N/A,gVf1ATOO_
 /sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPChannel.send_test,CRDPChannel.send,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPChannel.on_test,CRDPChannel.on,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPChannel.on_test,CRDPChannel.on,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPChannel.removeListener_test,CRDPChannel.removeListener,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/src/chrome/crdpMultiplexing/crdpMultiplexor.ts,CRDPChannel.removeListener_test,CRDPChannel.removeListener,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/src/chrome/crdpMultiplexing/webSocketToLikeSocketProxy.ts,WebSocketToLikeSocketProxy.start_test,WebSocketToLikeSocketProxy.start,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/src/extension.ts,activate_test,activate,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/src/extension.ts,deactivate_test,deactivate,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/jestRunner.ts,JestRunner.runTestsOnPath_test,JestRunner.runTestsOnPath,Failed,N/A,N/A,Cannot read properties of undefined (reading 'onDidCloseTerminal'),TypeError,
-/sandbox/repo/src/jestRunner.ts,JestRunner.runCurrentTest_test,JestRunner.runCurrentTest,Failed,N/A,N/A,Cannot read properties of undefined (reading 'onDidCloseTerminal'),TypeError,
-/sandbox/repo/src/jestRunner.ts,JestRunner.runCurrentFile_test,JestRunner.runCurrentFile,Failed,N/A,N/A,Cannot read properties of undefined (reading 'onDidCloseTerminal'),TypeError,
-/sandbox/repo/src/jestRunner.ts,JestRunner.runPreviousTest_test,JestRunner.runPreviousTest,Failed,N/A,N/A,Cannot read properties of undefined (reading 'onDidCloseTerminal'),TypeError,
-/sandbox/repo/src/jestRunner.ts,JestRunner.debugTestsOnPath_test,JestRunner.debugTestsOnPath,Failed,N/A,N/A,Cannot read properties of undefined (reading 'onDidCloseTerminal'),TypeError,
-/sandbox/repo/src/jestRunner.ts,JestRunner.debugCurrentTest_test,JestRunner.debugCurrentTest,Failed,N/A,N/A,Cannot read properties of undefined (reading 'onDidCloseTerminal'),TypeError,
-/sandbox/repo/src/JestRunnerCodeLensProvider.ts,JestRunnerCodeLensProvider.provideCodeLenses_test,JestRunnerCodeLensProvider.provideCodeLenses,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/jestRunner.ts,JestRunner.runTestsOnPath_test,JestRunner.runTestsOnPath,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/jestRunner.ts,JestRunner.runCurrentTest_test,JestRunner.runCurrentTest,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/jestRunner.ts,JestRunner.runCurrentTest_test,JestRunner.runCurrentTest,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/jestRunner.ts,JestRunner.runCurrentTest_test,JestRunner.runCurrentTest,Failed,N/A,N/A,Property failed after 1 tests,Error,false
+/sandbox/repo/src/jestRunner.ts,JestRunner.runCurrentFile_test,JestRunner.runCurrentFile,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/jestRunner.ts,JestRunner.runPreviousTest_test,JestRunner.runPreviousTest,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/jestRunner.ts,JestRunner.debugTestsOnPath_test,JestRunner.debugTestsOnPath,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/jestRunner.ts,JestRunner.debugCurrentTest_test,JestRunner.debugCurrentTest,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/JestRunnerCodeLensProvider.ts,JestRunnerCodeLensProvider.provideCodeLenses_test,JestRunnerCodeLensProvider.provideCodeLenses,Passed,N/A,N/A,N/A,N/A,[object Object]
 /sandbox/repo/src/jestRunnerConfig.ts,JestRunnerConfig.getJestConfigPath_test,JestRunnerConfig.getJestConfigPath,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/src/util.ts,getDirName_test,getDirName,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/util.ts,getFileName_test,getFileName,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/util.ts,getFileName_test,getFileName,Passed,N/A,N/A,N/A,N/A,&%)bOYi#W3
 /sandbox/repo/src/util.ts,isWindows_test,isWindows,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/util.ts,normalizePath_test,normalizePath,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/util.ts,escapeRegExp_test,escapeRegExp,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/util.ts,escapeRegExpForPath_test,escapeRegExpForPath,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/util.ts,findFullTestName_test,findFullTestName,Failed,N/A,N/A,Property failed after 1 tests,Error,
-/sandbox/repo/src/util.ts,escapeSingleQuotes_test,escapeSingleQuotes,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/util.ts,quote_test,quote,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/util.ts,unquote_test,unquote,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/util.ts,pushMany_test,pushMany,Failed,N/A,N/A,Property failed after 4 tests,Error,
-/sandbox/repo/src/util.ts,validateCodeLensOptions_test,validateCodeLensOptions,Passed,N/A,N/A,N/A,N/A,
-/sandbox/repo/src/util.ts,isNodeExecuteAbleFile_test,isNodeExecuteAbleFile,Passed,N/A,N/A,N/A,N/A,
+/sandbox/repo/src/util.ts,normalizePath_test,normalizePath,Passed,N/A,N/A,N/A,N/A,y'
+/sandbox/repo/src/util.ts,escapeRegExp_test,escapeRegExp,Passed,N/A,N/A,N/A,N/A,"trK,EN2o"
+/sandbox/repo/src/util.ts,escapeRegExpForPath_test,escapeRegExpForPath,Passed,N/A,N/A,N/A,N/A,Y8<ZAPGy\
+/sandbox/repo/src/util.ts,findFullTestName_test,findFullTestName,Failed,N/A,N/A,Property failed after 1 tests,Error,0
+/sandbox/repo/src/util.ts,findFullTestName_test,findFullTestName,Failed,N/A,N/A,Property failed after 1 tests,Error,[object Object]
+/sandbox/repo/src/util.ts,escapeSingleQuotes_test,escapeSingleQuotes,Passed,N/A,N/A,N/A,N/A,#|g}n:8#U
+/sandbox/repo/src/util.ts,quote_test,quote,Passed,N/A,N/A,N/A,N/A,Wam
+/sandbox/repo/src/util.ts,unquote_test,unquote,Passed,N/A,N/A,N/A,N/A,@+6N2N4
+/sandbox/repo/src/util.ts,pushMany_test,pushMany,Failed,N/A,N/A,Property failed after 3 tests,Error,[object Object]
+/sandbox/repo/src/util.ts,pushMany_test,pushMany,Failed,N/A,N/A,Property failed after 3 tests,Error,0
+/sandbox/repo/src/util.ts,validateCodeLensOptions_test,validateCodeLensOptions,Passed,N/A,N/A,N/A,N/A,"@w,CJVideuO,7:0,y7#a5.,j9G@>2<Z,q<nIy,7,,1Ab,l|"
+/sandbox/repo/src/util.ts,isNodeExecuteAbleFile_test,isNodeExecuteAbleFile,Passed,N/A,N/A,N/A,N/A,`;ma+pL
 /sandbox/repo/src/util.ts,updateTestNameIfUsingProperties_test,updateTestNameIfUsingProperties,Passed,N/A,N/A,N/A,N/A,
 /sandbox/repo/src/test/__mocks__/vscode.ts,WorkspaceConfiguration.get_test,WorkspaceConfiguration.get,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/src/test/__mocks__/vscode.ts,WorkspaceConfiguration.has_test,WorkspaceConfiguration.has,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/src/test/__mocks__/vscode.ts,WorkspaceConfiguration.inspect_test,WorkspaceConfiguration.inspect,Failed,N/A,N/A,Property failed after 1 tests,Error,
+/sandbox/repo/src/test/__mocks__/vscode.ts,WorkspaceConfiguration.update_test,WorkspaceConfiguration.update,Failed,N/A,N/A,Property failed after 1 tests,Error,
 /sandbox/repo/src/test/__mocks__/vscode.ts,WorkspaceConfiguration.update_test,WorkspaceConfiguration.update,Failed,N/A,N/A,Property failed after 1 tests,Error,

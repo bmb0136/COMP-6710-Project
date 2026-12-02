@@ -37,47 +37,33 @@ export function generateTestCode(func: FunctionInfo, mode: TestMode): string {
     ? `const instance = new ${func.className}();` 
     : "";
 
-  let property = "";
-  if (mode === "task4") {
-    property = `fc.asyncProperty(${propertyGenerators}, async (${propertyArgs.join(", ")}) => {
+  const property = `fc.asyncProperty(${propertyGenerators}, async (${propertyArgs.join(", ")}) => {
+    currentParams = [${argNames.join(", ")}];
     ${classInstantiation}
-    const s = fc.scheduler();
+    ${mode === 'task4' ? 
+      `const s = fc.scheduler();
     const calls = [];
     for (let i = 0; i < numCalls; i++) {
       calls.push(s.scheduleFunction(async () => {
         ${callExpression}
       }));
     }
-    await s.waitFor(Promise.allSettled(calls));
+    await s.waitFor(Promise.allSettled(calls));` 
+      : 
+      `${callExpression}`
+    }
   })`;
-  } else {
-    property = `fc.asyncProperty(${propertyGenerators}, async (${propertyArgs.join(", ")}) => {
-    ${classInstantiation}
-    ${callExpression}
-  })`;
-  }
 
   return `
   {
+    let currentParams: any[] = [];
     try {
       ${importStatement}
-      ${classInstantiation}
       const property = ${property};
       await fc.assert(property, { numRuns: 10 });
-      console.log(JSON.stringify({ status: "Passed", filePath: "${func.filePath}", testCaseName: "${func.functionName}_test", functionName: "${func.functionName}", expectedValue: "N/A", providedValue: "N/A", errorMessage: "N/A", failureCategory: "N/A", parameters: [] }));
+      console.log(JSON.stringify({ status: "Passed", filePath: "${func.filePath}", testCaseName: "${func.functionName}_test", functionName: "${func.functionName}", expectedValue: "N/A", providedValue: "N/A", errorMessage: "N/A", failureCategory: "N/A", parameters: currentParams }));
     } catch (e: any) {
-      console.log(JSON.stringify({ 
-        status: "Failed", 
-        filePath: "${func.filePath}", 
-        testCaseName: "${func.functionName}_test", 
-        functionName: "${func.functionName}", 
-        expectedValue: "N/A", 
-        providedValue: "N/A", 
-        errorMessage: e.message, 
-        stack: e.stack,
-        failureCategory: e.name, 
-        parameters: [] 
-      }));
+      console.log(JSON.stringify({ status: "Failed", filePath: "${func.filePath}", testCaseName: "${func.functionName}_test", functionName: "${func.functionName}", expectedValue: "N/A", providedValue: "N/A", errorMessage: e.message.split('\\n')[0], failureCategory: e.name, parameters: currentParams }));
     }
   }
   `;
